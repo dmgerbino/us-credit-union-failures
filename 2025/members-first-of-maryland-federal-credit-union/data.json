@@ -1,0 +1,4190 @@
+{
+ "generated": "2026-12-18T01:56:58+00:00",
+ "basis": "NCUA 5300 call report, whole dollars as filed; shown in $ millions",
+ "credit_union": {
+  "name": "Members First of Maryland Federal Credit Union",
+  "charter": 24855,
+  "city": "Baltimore",
+  "state": "MD",
+  "name_in_call_report": "MEMBERS FIRST OF MARYLAND"
+ },
+ "failure": {
+  "credit_union": "Members First of Maryland Federal Credit Union",
+  "charter": 24855,
+  "city": "Baltimore",
+  "state": "MD",
+  "closed": "2025-08-29",
+  "kind": "closure",
+  "slug": "members-first-of-maryland-federal-credit-union",
+  "last_call_report": "2025-06",
+  "est_loss_m": 0.231,
+  "assets_m": null,
+  "cause": "Poor records, weak earnings, high expenses and falling net worth",
+  "source": "https://ncua.gov/files/oig/semiannual-report-congress-september-2025.pdf",
+  "source2": null,
+  "ncua_confirmed": true,
+  "acquirer": "Aberdeen Proving Ground Federal Credit Union"
+ },
+ "prior_period": "2020-06",
+ "prior_raw": {
+  "name": "MEMBERS FIRST OF MARYLAND",
+  "city": "Baltimore",
+  "state": "MD",
+  "cu_type": "1",
+  "tom_code": "49",
+  "limited_inc": "1",
+  "year_opened": "1969",
+  "ACCT_010": 27684867.0,
+  "ACCT_018": 25188273.0,
+  "ACCT_025B": 13813816.0,
+  "ACCT_041B": 326250.0,
+  "ACCT_719": 133611.0,
+  "ACCT_671": 634157.0,
+  "ACCT_300": 50560.0,
+  "ACCT_550": 87348.0,
+  "ACCT_551": 21870.0,
+  "ACCT_083": 3222.0,
+  "ACCT_860C": 0.0,
+  "ACCT_880": 0.0,
+  "ACCT_902": 3259014.0,
+  "ACCT_068": 0.0,
+  "ACCT_703": 4612876.0,
+  "ACCT_400A": 0.0,
+  "ACCT_997": 2457177.0,
+  "ACCT_998": 887.0,
+  "ACCT_115": 485124.0,
+  "ACCT_350": 34738.0,
+  "ACCT_117": 160578.0,
+  "ACCT_661A": -73753.0,
+  "ACCT_798A": 0.0,
+  "ACCT_730A": 508888.0,
+  "ACCT_730B": 3757020.0,
+  "ACCT_385": 1277494.0,
+  "ACCT_370": 4205110.0,
+  "ACCT_396": 1360553.0,
+  "ACCT_397": 1412137.0,
+  "ACCT_618A": 315992.0,
+  "ACCT_619": 0.0,
+  "ACCT_009D2": 0.0,
+  "ACCT_397A": 0.0,
+  "ACCT_698A": 0.0,
+  "ACCT_703A": 4612876.0,
+  "ACCT_386A": 803031.0,
+  "ACCT_386B": 0.0,
+  "ACCT_400T1": 0.0,
+  "ACCT_AS0048": 0.0,
+  "ACCT_IS0017": 0.0
+ },
+ "quarters": [
+  {
+   "quarter": "Q3 2020",
+   "period": "2020-09",
+   "prev_period": "2020-06",
+   "raw": {
+    "name": "MEMBERS FIRST OF MARYLAND",
+    "city": "Baltimore",
+    "state": "MD",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "year_opened": "1969",
+    "ACCT_010": 27137031.0,
+    "ACCT_018": 24659630.0,
+    "ACCT_025B": 13255729.0,
+    "ACCT_041B": 252423.0,
+    "ACCT_719": 134902.0,
+    "ACCT_671": 968809.0,
+    "ACCT_300": 50560.0,
+    "ACCT_550": 136255.0,
+    "ACCT_551": 72496.0,
+    "ACCT_083": 3177.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 3062377.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 4782900.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 2384387.0,
+    "ACCT_998": 878.0,
+    "ACCT_115": 745943.0,
+    "ACCT_350": 40951.0,
+    "ACCT_117": 241839.0,
+    "ACCT_661A": -72538.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 735695.0,
+    "ACCT_730B": 2357166.0,
+    "ACCT_385": 1117160.0,
+    "ACCT_370": 3519460.0,
+    "ACCT_396": 1337732.0,
+    "ACCT_397": 1609960.0,
+    "ACCT_618A": 315992.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 4782900.0,
+    "ACCT_386A": 757290.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 260819.0,
+    "ACCT_350": 6213.0,
+    "ACCT_117": 81261.0,
+    "ACCT_671": 334652.0,
+    "ACCT_661A": 1215.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 48907.0,
+    "ACCT_551": 50626.0
+   },
+   "metrics": {
+    "texas_ratio": 10.02,
+    "delinquent_m": 0.252,
+    "allowance_m": 0.135,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 53.44,
+    "delinquency_rate": 1.9,
+    "nim": 3.72,
+    "cost_of_funds": 0.1,
+    "asset_yield": 3.81,
+    "checking_share": 12.42,
+    "outside_share": 0.0,
+    "net_income_m": 0.001,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.335,
+    "net_worth_ratio": 8.79,
+    "net_worth_m": 2.384,
+    "assets_m": 27.137,
+    "loans_m": 13.256,
+    "shares_m": 24.66,
+    "cash_m": 3.093,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 3177
+   }
+  },
+  {
+   "quarter": "Q4 2020",
+   "period": "2020-12",
+   "prev_period": "2020-09",
+   "raw": {
+    "name": "MEMBERS FIRST OF MARYLAND",
+    "city": "Baltimore",
+    "state": "MD",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "year_opened": "1969",
+    "ACCT_010": 27423104.0,
+    "ACCT_018": 25202610.0,
+    "ACCT_025B": 11884490.0,
+    "ACCT_041B": 133087.0,
+    "ACCT_719": 160110.0,
+    "ACCT_671": 1289655.0,
+    "ACCT_300": 95560.0,
+    "ACCT_550": 174722.0,
+    "ACCT_551": 94056.0,
+    "ACCT_083": 4671.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 3381586.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 4040042.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 2308987.0,
+    "ACCT_998": 841.0,
+    "ACCT_115": 967771.0,
+    "ACCT_350": 47138.0,
+    "ACCT_117": 316491.0,
+    "ACCT_661A": -148091.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 693488.0,
+    "ACCT_730B": 3848438.0,
+    "ACCT_385": 902019.0,
+    "ACCT_370": 3192578.0,
+    "ACCT_396": 1314311.0,
+    "ACCT_397": 1667047.0,
+    "ACCT_618A": 221971.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 4040042.0,
+    "ACCT_386A": 647275.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 221828.0,
+    "ACCT_350": 6187.0,
+    "ACCT_117": 74652.0,
+    "ACCT_671": 320846.0,
+    "ACCT_661A": -75553.0,
+    "ACCT_300": 45000.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 38467.0,
+    "ACCT_551": 21560.0
+   },
+   "metrics": {
+    "texas_ratio": 5.39,
+    "delinquent_m": 0.133,
+    "allowance_m": 0.16,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 120.3,
+    "delinquency_rate": 1.12,
+    "nim": 3.16,
+    "cost_of_funds": 0.1,
+    "asset_yield": 3.25,
+    "checking_share": 13.42,
+    "outside_share": 0.0,
+    "net_income_m": -0.076,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.321,
+    "net_worth_ratio": 8.42,
+    "net_worth_m": 2.309,
+    "assets_m": 27.423,
+    "loans_m": 11.884,
+    "shares_m": 25.203,
+    "cash_m": 4.542,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 4671
+   }
+  },
+  {
+   "quarter": "Q1 2021",
+   "period": "2021-03",
+   "prev_period": "2020-12",
+   "raw": {
+    "name": "MEMBERS FIRST OF MARYLAND",
+    "city": "Baltimore",
+    "state": "MD",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "year_opened": "1969",
+    "ACCT_010": 28410914.0,
+    "ACCT_018": 25909148.0,
+    "ACCT_025B": 11180675.0,
+    "ACCT_041B": 159502.0,
+    "ACCT_719": 167205.0,
+    "ACCT_671": 274402.0,
+    "ACCT_300": 27000.0,
+    "ACCT_550": 11565.0,
+    "ACCT_551": 3426.0,
+    "ACCT_083": 4620.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 3664145.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 3817935.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 2280672.0,
+    "ACCT_998": 802.0,
+    "ACCT_115": 203701.0,
+    "ACCT_350": 5936.0,
+    "ACCT_117": 75321.0,
+    "ACCT_661A": -28316.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 680296.0,
+    "ACCT_730B": 6451361.0,
+    "ACCT_385": 776397.0,
+    "ACCT_370": 3110278.0,
+    "ACCT_396": 1386140.0,
+    "ACCT_397": 1446661.0,
+    "ACCT_618A": 154021.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 3817935.0,
+    "ACCT_386A": 532531.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 203701.0,
+    "ACCT_350": 5936.0,
+    "ACCT_117": 75321.0,
+    "ACCT_671": 274402.0,
+    "ACCT_661A": -28316.0,
+    "ACCT_300": 27000.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 11565.0,
+    "ACCT_551": 3426.0
+   },
+   "metrics": {
+    "texas_ratio": 6.52,
+    "delinquent_m": 0.16,
+    "allowance_m": 0.167,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 104.83,
+    "delinquency_rate": 1.43,
+    "nim": 2.83,
+    "cost_of_funds": 0.09,
+    "asset_yield": 2.92,
+    "checking_share": 14.14,
+    "outside_share": 0.0,
+    "net_income_m": -0.028,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.274,
+    "net_worth_ratio": 8.03,
+    "net_worth_m": 2.281,
+    "assets_m": 28.411,
+    "loans_m": 11.181,
+    "shares_m": 25.909,
+    "cash_m": 7.132,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 4620
+   }
+  },
+  {
+   "quarter": "Q2 2021",
+   "period": "2021-06",
+   "prev_period": "2021-03",
+   "raw": {
+    "name": "MEMBERS FIRST OF MARYLAND",
+    "city": "Baltimore",
+    "state": "MD",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "year_opened": "1969",
+    "ACCT_010": 28954569.0,
+    "ACCT_018": 26189416.0,
+    "ACCT_025B": 10476320.0,
+    "ACCT_041B": 376914.0,
+    "ACCT_719": 110608.0,
+    "ACCT_671": 591649.0,
+    "ACCT_300": 27000.0,
+    "ACCT_550": 79136.0,
+    "ACCT_551": 18400.0,
+    "ACCT_083": 3020.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 3595698.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 3584844.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 2218569.0,
+    "ACCT_998": 766.2241,
+    "ACCT_115": 394536.0,
+    "ACCT_350": 11994.0,
+    "ACCT_117": 145689.0,
+    "ACCT_661A": -90418.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 548593.0,
+    "ACCT_730B": 5751853.0,
+    "ACCT_385": 555020.0,
+    "ACCT_370": 3133505.0,
+    "ACCT_396": 1370863.0,
+    "ACCT_397": 1250237.0,
+    "ACCT_618A": 101906.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 3584844.0,
+    "ACCT_386A": 481103.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 190835.0,
+    "ACCT_350": 6058.0,
+    "ACCT_117": 70368.0,
+    "ACCT_671": 317247.0,
+    "ACCT_661A": -62102.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 67571.0,
+    "ACCT_551": 14974.0
+   },
+   "metrics": {
+    "texas_ratio": 16.18,
+    "delinquent_m": 0.377,
+    "allowance_m": 0.111,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 29.35,
+    "delinquency_rate": 3.6,
+    "nim": 2.58,
+    "cost_of_funds": 0.09,
+    "asset_yield": 2.66,
+    "checking_share": 13.73,
+    "outside_share": 0.0,
+    "net_income_m": -0.062,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.317,
+    "net_worth_ratio": 7.66,
+    "net_worth_m": 2.219,
+    "assets_m": 28.955,
+    "loans_m": 10.476,
+    "shares_m": 26.189,
+    "cash_m": 6.3,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 3020
+   }
+  },
+  {
+   "quarter": "Q3 2021",
+   "period": "2021-09",
+   "prev_period": "2021-06",
+   "raw": {
+    "name": "MEMBERS FIRST OF MARYLAND",
+    "city": "Baltimore",
+    "state": "MD",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "year_opened": "1969",
+    "ACCT_010": 28396505.0,
+    "ACCT_018": 25543878.0,
+    "ACCT_025B": 9873855.0,
+    "ACCT_041B": 108101.0,
+    "ACCT_719": 121445.0,
+    "ACCT_671": 906265.0,
+    "ACCT_300": 43814.0,
+    "ACCT_550": 105983.0,
+    "ACCT_551": 44541.0,
+    "ACCT_083": 2951.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 3416795.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 3367897.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 2308988.0,
+    "ACCT_998": 813.124,
+    "ACCT_115": 576667.0,
+    "ACCT_350": 18043.0,
+    "ACCT_117": 229123.0,
+    "ACCT_661A": -162332.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 455610.0,
+    "ACCT_730B": 4815024.0,
+    "ACCT_385": 504354.0,
+    "ACCT_370": 3082728.0,
+    "ACCT_396": 1343761.0,
+    "ACCT_397": 1104059.0,
+    "ACCT_618A": 88136.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 3367897.0,
+    "ACCT_386A": 411970.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 182131.0,
+    "ACCT_350": 6049.0,
+    "ACCT_117": 83434.0,
+    "ACCT_671": 314616.0,
+    "ACCT_661A": -71914.0,
+    "ACCT_300": 16814.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 26847.0,
+    "ACCT_551": 26141.0
+   },
+   "metrics": {
+    "texas_ratio": 4.45,
+    "delinquent_m": 0.108,
+    "allowance_m": 0.121,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 112.34,
+    "delinquency_rate": 1.09,
+    "nim": 2.46,
+    "cost_of_funds": 0.09,
+    "asset_yield": 2.54,
+    "checking_share": 13.38,
+    "outside_share": 0.0,
+    "net_income_m": -0.072,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.315,
+    "net_worth_ratio": 8.13,
+    "net_worth_m": 2.309,
+    "assets_m": 28.397,
+    "loans_m": 9.874,
+    "shares_m": 25.544,
+    "cash_m": 5.271,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 2951
+   }
+  },
+  {
+   "quarter": "Q4 2021",
+   "period": "2021-12",
+   "prev_period": "2021-09",
+   "raw": {
+    "name": "MEMBERS FIRST OF MARYLAND",
+    "city": "Baltimore",
+    "state": "MD",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "year_opened": "1969",
+    "ACCT_010": 27312992.0,
+    "ACCT_018": 24879577.0,
+    "ACCT_025B": 9293131.0,
+    "ACCT_041B": 166634.0,
+    "ACCT_719": 107410.0,
+    "ACCT_671": 1225306.0,
+    "ACCT_300": 300604.0,
+    "ACCT_550": 389250.0,
+    "ACCT_551": 58015.0,
+    "ACCT_083": 3667.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 3636908.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 3457125.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 2308987.0,
+    "ACCT_998": 845.3805,
+    "ACCT_115": 757804.0,
+    "ACCT_350": 23900.0,
+    "ACCT_117": 306903.0,
+    "ACCT_661A": -485103.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 494906.0,
+    "ACCT_730B": 3833253.0,
+    "ACCT_385": 382403.0,
+    "ACCT_370": 2910842.0,
+    "ACCT_396": 1106526.0,
+    "ACCT_397": 961196.0,
+    "ACCT_618A": 73350.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 3457125.0,
+    "ACCT_386A": 396930.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 181137.0,
+    "ACCT_350": 5857.0,
+    "ACCT_117": 77780.0,
+    "ACCT_671": 319041.0,
+    "ACCT_661A": -322771.0,
+    "ACCT_300": 256790.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 283267.0,
+    "ACCT_551": 13474.0
+   },
+   "metrics": {
+    "texas_ratio": 6.9,
+    "delinquent_m": 0.167,
+    "allowance_m": 0.107,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 64.46,
+    "delinquency_rate": 1.79,
+    "nim": 2.52,
+    "cost_of_funds": 0.09,
+    "asset_yield": 2.6,
+    "checking_share": 14.62,
+    "outside_share": 0.0,
+    "net_income_m": -0.323,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.319,
+    "net_worth_ratio": 8.45,
+    "net_worth_m": 2.309,
+    "assets_m": 27.313,
+    "loans_m": 9.293,
+    "shares_m": 24.88,
+    "cash_m": 4.328,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 3667
+   }
+  },
+  {
+   "quarter": "Q1 2022",
+   "period": "2022-03",
+   "prev_period": "2021-12",
+   "raw": {
+    "name": "MEMBERS FIRST OF MARYLAND",
+    "city": "Baltimore",
+    "state": "MD",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1969",
+    "ACCT_010": 27067553.0,
+    "ACCT_018": 25048409.0,
+    "ACCT_025B": 8754329.0,
+    "ACCT_041B": 104537.0,
+    "ACCT_719": 334758.0,
+    "ACCT_671": 302256.0,
+    "ACCT_300": 16278.0,
+    "ACCT_550": 39221.0,
+    "ACCT_551": 12341.0,
+    "ACCT_083": 2859.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 3355315.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 1823884.0,
+    "ACCT_998": 674.0,
+    "ACCT_115": 202670.0,
+    "ACCT_350": 5685.0,
+    "ACCT_117": 77757.0,
+    "ACCT_661A": -43792.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 541697.0,
+    "ACCT_730B": 3301535.0,
+    "ACCT_385": 293036.0,
+    "ACCT_370": 2809896.0,
+    "ACCT_396": 1034446.0,
+    "ACCT_397": 816848.0,
+    "ACCT_618A": 54104.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 3472161.0,
+    "ACCT_386A": 242571.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 3843232.0,
+    "ACCT_AS0013": 13481005.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 202670.0,
+    "ACCT_350": 5685.0,
+    "ACCT_117": 77757.0,
+    "ACCT_671": 302256.0,
+    "ACCT_661A": -43792.0,
+    "ACCT_300": 16278.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 39221.0,
+    "ACCT_551": 12341.0
+   },
+   "metrics": {
+    "texas_ratio": 4.84,
+    "delinquent_m": 0.105,
+    "allowance_m": 0.335,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 320.23,
+    "delinquency_rate": 1.19,
+    "nim": 2.9,
+    "cost_of_funds": 0.09,
+    "asset_yield": 2.98,
+    "checking_share": 13.4,
+    "outside_share": 0.0,
+    "net_income_m": -0.044,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.302,
+    "net_worth_ratio": 6.74,
+    "net_worth_m": 1.824,
+    "assets_m": 27.068,
+    "loans_m": 8.754,
+    "shares_m": 25.048,
+    "cash_m": 3.843,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 2859
+   }
+  },
+  {
+   "quarter": "Q2 2022",
+   "period": "2022-06",
+   "prev_period": "2022-03",
+   "raw": {
+    "name": "MEMBERS FIRST OF MARYLAND",
+    "city": "Baltimore",
+    "state": "MD",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1969",
+    "ACCT_010": 26818044.0,
+    "ACCT_018": 24905781.0,
+    "ACCT_025B": 8674161.0,
+    "ACCT_041B": 122930.0,
+    "ACCT_719": 316651.0,
+    "ACCT_671": 611876.0,
+    "ACCT_300": 16278.0,
+    "ACCT_550": 66855.0,
+    "ACCT_551": 24409.0,
+    "ACCT_083": 2844.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 3149310.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 1721895.0,
+    "ACCT_998": 642.0,
+    "ACCT_115": 366943.0,
+    "ACCT_350": 11470.0,
+    "ACCT_117": 167828.0,
+    "ACCT_661A": -104853.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 458137.0,
+    "ACCT_730B": 2143169.0,
+    "ACCT_385": 247614.0,
+    "ACCT_370": 2997815.0,
+    "ACCT_396": 1010804.0,
+    "ACCT_397": 683594.0,
+    "ACCT_618A": 83061.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 3448170.0,
+    "ACCT_386A": 210347.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 6083306.0,
+    "ACCT_AS0013": 11057856.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 164273.0,
+    "ACCT_350": 5785.0,
+    "ACCT_117": 90071.0,
+    "ACCT_671": 309620.0,
+    "ACCT_661A": -61061.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 27634.0,
+    "ACCT_551": 12068.0
+   },
+   "metrics": {
+    "texas_ratio": 6.03,
+    "delinquent_m": 0.123,
+    "allowance_m": 0.317,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 257.59,
+    "delinquency_rate": 1.42,
+    "nim": 2.35,
+    "cost_of_funds": 0.09,
+    "asset_yield": 2.44,
+    "checking_share": 12.64,
+    "outside_share": 0.0,
+    "net_income_m": -0.061,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.31,
+    "net_worth_ratio": 6.42,
+    "net_worth_m": 1.722,
+    "assets_m": 26.818,
+    "loans_m": 8.674,
+    "shares_m": 24.906,
+    "cash_m": 6.083,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 2844
+   }
+  },
+  {
+   "quarter": "Q3 2022",
+   "period": "2022-09",
+   "prev_period": "2022-06",
+   "raw": {
+    "name": "MEMBERS FIRST OF MARYLAND",
+    "city": "Baltimore",
+    "state": "MD",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1969",
+    "ACCT_010": 26712062.0,
+    "ACCT_018": 24933362.0,
+    "ACCT_025B": 8411549.0,
+    "ACCT_041B": 91320.0,
+    "ACCT_719": 291159.0,
+    "ACCT_671": 937700.0,
+    "ACCT_300": 16278.0,
+    "ACCT_550": 92290.0,
+    "ACCT_551": 27548.0,
+    "ACCT_083": 2823.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 3204807.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 1663801.0,
+    "ACCT_998": 623.0,
+    "ACCT_115": 559118.0,
+    "ACCT_350": 17248.0,
+    "ACCT_117": 249161.0,
+    "ACCT_661A": -162947.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 438387.0,
+    "ACCT_730B": 2288738.0,
+    "ACCT_385": 206567.0,
+    "ACCT_370": 3065166.0,
+    "ACCT_396": 982718.0,
+    "ACCT_397": 608425.0,
+    "ACCT_618A": 66862.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 3293126.0,
+    "ACCT_386A": 175523.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 6458125.0,
+    "ACCT_AS0013": 10844803.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 192175.0,
+    "ACCT_350": 5778.0,
+    "ACCT_117": 81333.0,
+    "ACCT_671": 325824.0,
+    "ACCT_661A": -58094.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 25435.0,
+    "ACCT_551": 3139.0
+   },
+   "metrics": {
+    "texas_ratio": 4.67,
+    "delinquent_m": 0.091,
+    "allowance_m": 0.291,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 318.83,
+    "delinquency_rate": 1.09,
+    "nim": 2.79,
+    "cost_of_funds": 0.09,
+    "asset_yield": 2.87,
+    "checking_share": 12.85,
+    "outside_share": 0.0,
+    "net_income_m": -0.058,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.326,
+    "net_worth_ratio": 6.23,
+    "net_worth_m": 1.664,
+    "assets_m": 26.712,
+    "loans_m": 8.412,
+    "shares_m": 24.933,
+    "cash_m": 6.458,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 2823
+   }
+  },
+  {
+   "quarter": "Q4 2022",
+   "period": "2022-12",
+   "prev_period": "2022-09",
+   "raw": {
+    "name": "MEMBERS FIRST OF MARYLAND",
+    "city": "Baltimore",
+    "state": "MD",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1969",
+    "ACCT_010": 26035710.0,
+    "ACCT_018": 24271863.0,
+    "ACCT_025B": 8221054.0,
+    "ACCT_041B": 73754.0,
+    "ACCT_719": 261713.0,
+    "ACCT_671": 1256265.0,
+    "ACCT_300": 16278.0,
+    "ACCT_550": 123417.0,
+    "ACCT_551": 29245.0,
+    "ACCT_083": 2672.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 3102487.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 1653257.0,
+    "ACCT_998": 635.0,
+    "ACCT_115": 786114.0,
+    "ACCT_350": 22913.0,
+    "ACCT_117": 328785.0,
+    "ACCT_661A": -180557.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 385814.0,
+    "ACCT_730B": 2448408.0,
+    "ACCT_385": 230547.0,
+    "ACCT_370": 3002722.0,
+    "ACCT_396": 973657.0,
+    "ACCT_397": 585977.0,
+    "ACCT_618A": 57050.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 3187415.0,
+    "ACCT_386A": 165119.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 6565222.0,
+    "ACCT_AS0013": 10198557.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 226996.0,
+    "ACCT_350": 5665.0,
+    "ACCT_117": 79624.0,
+    "ACCT_671": 318565.0,
+    "ACCT_661A": -17610.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 31127.0,
+    "ACCT_551": 1697.0
+   },
+   "metrics": {
+    "texas_ratio": 3.85,
+    "delinquent_m": 0.074,
+    "allowance_m": 0.262,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 354.85,
+    "delinquency_rate": 0.9,
+    "nim": 3.36,
+    "cost_of_funds": 0.09,
+    "asset_yield": 3.44,
+    "checking_share": 12.78,
+    "outside_share": 0.0,
+    "net_income_m": -0.018,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.319,
+    "net_worth_ratio": 6.35,
+    "net_worth_m": 1.653,
+    "assets_m": 26.036,
+    "loans_m": 8.221,
+    "shares_m": 24.272,
+    "cash_m": 6.565,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 2672
+   }
+  },
+  {
+   "quarter": "Q1 2023",
+   "period": "2023-03",
+   "prev_period": "2022-12",
+   "raw": {
+    "name": "MEMBERS FIRST OF MARYLAND",
+    "city": "Baltimore",
+    "state": "MD",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1969",
+    "ACCT_010": 26221556.0,
+    "ACCT_018": 24353900.0,
+    "ACCT_025B": 8595253.0,
+    "ACCT_041B": 76205.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 316247.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 10525.0,
+    "ACCT_551": 963.0,
+    "ACCT_083": 2700.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 3343989.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 1674792.0,
+    "ACCT_998": 639.0,
+    "ACCT_115": 227086.0,
+    "ACCT_350": 5396.0,
+    "ACCT_117": 81553.0,
+    "ACCT_661A": 21996.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 431804.0,
+    "ACCT_730B": 2408202.0,
+    "ACCT_385": 243330.0,
+    "ACCT_370": 3204104.0,
+    "ACCT_396": 922896.0,
+    "ACCT_397": 497811.0,
+    "ACCT_618A": 35997.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 3508007.0,
+    "ACCT_386A": 152415.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 215213.0,
+    "ACCT_IS0017": -35000.0,
+    "ACCT_AS0009": 11541006.0,
+    "ACCT_AS0013": 4945546.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 227086.0,
+    "ACCT_350": 5396.0,
+    "ACCT_117": 81553.0,
+    "ACCT_671": 316247.0,
+    "ACCT_661A": 21996.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": -35000.0,
+    "ACCT_550": 10525.0,
+    "ACCT_551": 963.0
+   },
+   "metrics": {
+    "texas_ratio": 4.03,
+    "delinquent_m": 0.076,
+    "allowance_m": 0.215,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 282.41,
+    "delinquency_rate": 0.89,
+    "nim": 3.39,
+    "cost_of_funds": 0.09,
+    "asset_yield": 3.48,
+    "checking_share": 13.73,
+    "outside_share": 0.0,
+    "net_income_m": 0.022,
+    "provision_m": -0.035,
+    "noninterest_expense_m": 0.316,
+    "net_worth_ratio": 6.39,
+    "net_worth_m": 1.675,
+    "assets_m": 26.222,
+    "loans_m": 8.595,
+    "shares_m": 24.354,
+    "cash_m": 11.541,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 2700
+   }
+  },
+  {
+   "quarter": "Q2 2023",
+   "period": "2023-06",
+   "prev_period": "2023-03",
+   "raw": {
+    "name": "MEMBERS FIRST OF MARYLAND",
+    "city": "Baltimore",
+    "state": "MD",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1969",
+    "ACCT_010": 26085421.0,
+    "ACCT_018": 24194804.0,
+    "ACCT_025B": 8614202.0,
+    "ACCT_041B": 91929.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 594123.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 22028.0,
+    "ACCT_551": 9595.0,
+    "ACCT_083": 2677.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 3230542.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 1724475.0,
+    "ACCT_998": 661.0,
+    "ACCT_115": 506293.0,
+    "ACCT_350": 10811.0,
+    "ACCT_117": 165344.0,
+    "ACCT_661A": 71703.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 404756.0,
+    "ACCT_730B": 2937682.0,
+    "ACCT_385": 229529.0,
+    "ACCT_370": 3474595.0,
+    "ACCT_396": 897080.0,
+    "ACCT_397": 499005.0,
+    "ACCT_618A": 29218.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 3308485.0,
+    "ACCT_386A": 141356.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 212207.0,
+    "ACCT_IS0017": -5000.0,
+    "ACCT_AS0009": 11296438.0,
+    "ACCT_AS0013": 5089221.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 279207.0,
+    "ACCT_350": 5415.0,
+    "ACCT_117": 83791.0,
+    "ACCT_671": 277876.0,
+    "ACCT_661A": 49707.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 30000.0,
+    "ACCT_550": 11503.0,
+    "ACCT_551": 8632.0
+   },
+   "metrics": {
+    "texas_ratio": 4.75,
+    "delinquent_m": 0.092,
+    "allowance_m": 0.212,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 230.84,
+    "delinquency_rate": 1.07,
+    "nim": 4.19,
+    "cost_of_funds": 0.09,
+    "asset_yield": 4.27,
+    "checking_share": 13.35,
+    "outside_share": 0.0,
+    "net_income_m": 0.05,
+    "provision_m": 0.03,
+    "noninterest_expense_m": 0.278,
+    "net_worth_ratio": 6.61,
+    "net_worth_m": 1.724,
+    "assets_m": 26.085,
+    "loans_m": 8.614,
+    "shares_m": 24.195,
+    "cash_m": 11.296,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 2677
+   }
+  },
+  {
+   "quarter": "Q3 2023",
+   "period": "2023-09",
+   "prev_period": "2023-06",
+   "raw": {
+    "name": "MEMBERS FIRST OF MARYLAND",
+    "city": "Baltimore",
+    "state": "MD",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1969",
+    "ACCT_010": 24586700.0,
+    "ACCT_018": 23433301.0,
+    "ACCT_025B": 8748233.0,
+    "ACCT_041B": 172469.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 950880.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 27678.0,
+    "ACCT_551": 10981.0,
+    "ACCT_083": 2655.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 3090058.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 1745651.0,
+    "ACCT_998": 710.0,
+    "ACCT_115": 778100.0,
+    "ACCT_350": 16205.0,
+    "ACCT_117": 246840.0,
+    "ACCT_661A": 92855.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 420957.0,
+    "ACCT_730B": 1225847.0,
+    "ACCT_385": 257179.0,
+    "ACCT_370": 3775000.0,
+    "ACCT_396": 891903.0,
+    "ACCT_397": 474604.0,
+    "ACCT_618A": 24025.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 3178548.0,
+    "ACCT_386A": 113401.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 205885.0,
+    "ACCT_IS0017": -35000.0,
+    "ACCT_AS0009": 9600804.0,
+    "ACCT_AS0013": 5207547.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 271807.0,
+    "ACCT_350": 5394.0,
+    "ACCT_117": 81496.0,
+    "ACCT_671": 356757.0,
+    "ACCT_661A": 21152.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": -30000.0,
+    "ACCT_550": 5650.0,
+    "ACCT_551": 1386.0
+   },
+   "metrics": {
+    "texas_ratio": 8.84,
+    "delinquent_m": 0.172,
+    "allowance_m": 0.206,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 119.38,
+    "delinquency_rate": 1.97,
+    "nim": 4.21,
+    "cost_of_funds": 0.09,
+    "asset_yield": 4.29,
+    "checking_share": 13.19,
+    "outside_share": 0.0,
+    "net_income_m": 0.021,
+    "provision_m": -0.03,
+    "noninterest_expense_m": 0.357,
+    "net_worth_ratio": 7.1,
+    "net_worth_m": 1.746,
+    "assets_m": 24.587,
+    "loans_m": 8.748,
+    "shares_m": 23.433,
+    "cash_m": 9.601,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 2655
+   }
+  },
+  {
+   "quarter": "Q4 2023",
+   "period": "2023-12",
+   "prev_period": "2023-09",
+   "raw": {
+    "name": "MEMBERS FIRST OF MARYLAND",
+    "city": "Baltimore",
+    "state": "MD",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1969",
+    "ACCT_010": 24205745.0,
+    "ACCT_018": 23221581.0,
+    "ACCT_025B": 8519243.0,
+    "ACCT_041B": 119773.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 1577251.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 49320.0,
+    "ACCT_551": 13761.0,
+    "ACCT_083": 2589.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 3197518.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 1498298.0,
+    "ACCT_998": 619.0,
+    "ACCT_115": 1086975.0,
+    "ACCT_350": 21399.0,
+    "ACCT_117": 328094.0,
+    "ACCT_661A": -158081.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 374140.0,
+    "ACCT_730B": 1242309.0,
+    "ACCT_385": 272213.0,
+    "ACCT_370": 3785688.0,
+    "ACCT_396": 850123.0,
+    "ACCT_397": 472476.0,
+    "ACCT_618A": 18980.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 3055871.0,
+    "ACCT_386A": 34879.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 198631.0,
+    "ACCT_IS0017": -25500.0,
+    "ACCT_AS0009": 9321449.0,
+    "ACCT_AS0013": 5422405.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 308875.0,
+    "ACCT_350": 5194.0,
+    "ACCT_117": 81254.0,
+    "ACCT_671": 626371.0,
+    "ACCT_661A": -250936.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 9500.0,
+    "ACCT_550": 21642.0,
+    "ACCT_551": 2780.0
+   },
+   "metrics": {
+    "texas_ratio": 7.06,
+    "delinquent_m": 0.12,
+    "allowance_m": 0.199,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 165.84,
+    "delinquency_rate": 1.41,
+    "nim": 4.98,
+    "cost_of_funds": 0.09,
+    "asset_yield": 5.06,
+    "checking_share": 13.77,
+    "outside_share": 0.0,
+    "net_income_m": -0.251,
+    "provision_m": 0.009,
+    "noninterest_expense_m": 0.626,
+    "net_worth_ratio": 6.19,
+    "net_worth_m": 1.498,
+    "assets_m": 24.206,
+    "loans_m": 8.519,
+    "shares_m": 23.222,
+    "cash_m": 9.321,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 2589
+   }
+  },
+  {
+   "quarter": "Q1 2024",
+   "period": "2024-03",
+   "prev_period": "2023-12",
+   "raw": {
+    "name": "MEMBERS FIRST OF MARYLAND",
+    "city": "Baltimore",
+    "state": "MD",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1969",
+    "ACCT_010": 23639834.0,
+    "ACCT_018": 22677902.0,
+    "ACCT_025B": 8492173.0,
+    "ACCT_041B": 143768.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 313429.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 5070.0,
+    "ACCT_551": 1937.0,
+    "ACCT_083": 2558.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 3381311.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 1525371.0,
+    "ACCT_998": 645.0,
+    "ACCT_115": 286297.0,
+    "ACCT_350": 5034.0,
+    "ACCT_117": 59240.0,
+    "ACCT_661A": 27074.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 279344.0,
+    "ACCT_730B": 1140383.0,
+    "ACCT_385": 282735.0,
+    "ACCT_370": 3899838.0,
+    "ACCT_396": 801587.0,
+    "ACCT_397": 467740.0,
+    "ACCT_618A": 13514.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 2963231.0,
+    "ACCT_386A": 34072.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 190326.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 9124727.0,
+    "ACCT_AS0013": 5087655.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 286297.0,
+    "ACCT_350": 5034.0,
+    "ACCT_117": 59240.0,
+    "ACCT_671": 313429.0,
+    "ACCT_661A": 27074.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 5070.0,
+    "ACCT_551": 1937.0
+   },
+   "metrics": {
+    "texas_ratio": 8.38,
+    "delinquent_m": 0.144,
+    "allowance_m": 0.19,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 132.38,
+    "delinquency_rate": 1.69,
+    "nim": 4.7,
+    "cost_of_funds": 0.09,
+    "asset_yield": 4.79,
+    "checking_share": 14.91,
+    "outside_share": 0.0,
+    "net_income_m": 0.027,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.313,
+    "net_worth_ratio": 6.45,
+    "net_worth_m": 1.525,
+    "assets_m": 23.64,
+    "loans_m": 8.492,
+    "shares_m": 22.678,
+    "cash_m": 9.125,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 2558
+   }
+  },
+  {
+   "quarter": "Q2 2024",
+   "period": "2024-06",
+   "prev_period": "2024-03",
+   "raw": {
+    "name": "MEMBERS FIRST OF MARYLAND",
+    "city": "Baltimore",
+    "state": "MD",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1969",
+    "ACCT_010": 23656692.0,
+    "ACCT_018": 22688044.0,
+    "ACCT_025B": 8453867.0,
+    "ACCT_041B": 148857.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 647269.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 14864.0,
+    "ACCT_551": 4556.0,
+    "ACCT_083": 2540.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 3218271.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 1531733.0,
+    "ACCT_998": 647.0,
+    "ACCT_115": 563041.0,
+    "ACCT_350": 10020.0,
+    "ACCT_117": 127682.0,
+    "ACCT_661A": 33434.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 365414.0,
+    "ACCT_730B": 441525.0,
+    "ACCT_385": 267085.0,
+    "ACCT_370": 3791315.0,
+    "ACCT_396": 794996.0,
+    "ACCT_397": 428196.0,
+    "ACCT_618A": 10500.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 3104219.0,
+    "ACCT_386A": 32371.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 183173.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 8760939.0,
+    "ACCT_AS0013": 5508291.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 276744.0,
+    "ACCT_350": 4986.0,
+    "ACCT_117": 68442.0,
+    "ACCT_671": 333840.0,
+    "ACCT_661A": 6360.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 9794.0,
+    "ACCT_551": 2619.0
+   },
+   "metrics": {
+    "texas_ratio": 8.68,
+    "delinquent_m": 0.149,
+    "allowance_m": 0.183,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 123.05,
+    "delinquency_rate": 1.76,
+    "nim": 4.6,
+    "cost_of_funds": 0.09,
+    "asset_yield": 4.68,
+    "checking_share": 14.18,
+    "outside_share": 0.0,
+    "net_income_m": 0.006,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.334,
+    "net_worth_ratio": 6.47,
+    "net_worth_m": 1.532,
+    "assets_m": 23.657,
+    "loans_m": 8.454,
+    "shares_m": 22.688,
+    "cash_m": 8.761,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 2540
+   }
+  },
+  {
+   "quarter": "Q3 2024",
+   "period": "2024-09",
+   "prev_period": "2024-06",
+   "raw": {
+    "name": "MEMBERS FIRST OF MARYLAND",
+    "city": "Baltimore",
+    "state": "MD",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1969",
+    "ACCT_010": 22732847.0,
+    "ACCT_018": 21915872.0,
+    "ACCT_025B": 8640863.0,
+    "ACCT_041B": 232912.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 975471.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 20734.0,
+    "ACCT_551": 22814.0,
+    "ACCT_083": 2494.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 3048878.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 997536.0,
+    "ACCT_998": 439.0,
+    "ACCT_115": 844291.0,
+    "ACCT_350": 14958.0,
+    "ACCT_117": 180248.0,
+    "ACCT_661A": 34110.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 294321.0,
+    "ACCT_730B": 911540.0,
+    "ACCT_385": 226277.0,
+    "ACCT_370": 3543958.0,
+    "ACCT_396": 800490.0,
+    "ACCT_397": 399295.0,
+    "ACCT_618A": 5272.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 3613493.0,
+    "ACCT_386A": 31479.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 189559.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 8661861.0,
+    "ACCT_AS0013": 4757328.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 281250.0,
+    "ACCT_350": 4938.0,
+    "ACCT_117": 52566.0,
+    "ACCT_671": 328202.0,
+    "ACCT_661A": 676.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 5870.0,
+    "ACCT_551": 18258.0
+   },
+   "metrics": {
+    "texas_ratio": 19.62,
+    "delinquent_m": 0.233,
+    "allowance_m": 0.19,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 81.39,
+    "delinquency_rate": 2.7,
+    "nim": 4.77,
+    "cost_of_funds": 0.09,
+    "asset_yield": 4.85,
+    "checking_share": 13.91,
+    "outside_share": 0.0,
+    "net_income_m": 0.001,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.328,
+    "net_worth_ratio": 4.39,
+    "net_worth_m": 0.998,
+    "assets_m": 22.733,
+    "loans_m": 8.641,
+    "shares_m": 21.916,
+    "cash_m": 8.662,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 2494
+   }
+  },
+  {
+   "quarter": "Q4 2024",
+   "period": "2024-12",
+   "prev_period": "2024-09",
+   "raw": {
+    "ACCT_AS0009": 8657082.0,
+    "ACCT_AS0013": 4565469.0,
+    "ACCT_AS0032": 0.0,
+    "ACCT_AS0048": 147990.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_703A": 3936404.0,
+    "ACCT_386A": 2229.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_997": 804110.0,
+    "ACCT_998": 357.0,
+    "ACCT_115": 1102918.0,
+    "ACCT_350": 19834.0,
+    "ACCT_117": 238452.0,
+    "ACCT_661A": 34954.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 344257.0,
+    "ACCT_730B": 856825.0,
+    "ACCT_385": 185891.0,
+    "ACCT_370": 3280560.0,
+    "ACCT_396": 790251.0,
+    "ACCT_397": 410647.0,
+    "ACCT_618A": 3488.0,
+    "ACCT_010": 22538472.0,
+    "ACCT_018": 21804342.0,
+    "ACCT_025B": 8638075.0,
+    "ACCT_041B": 175711.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 1286582.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 60430.0,
+    "ACCT_551": 23022.0,
+    "ACCT_083": 2410.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 3022063.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "name": "MEMBERS FIRST OF MARYLAND",
+    "city": "Baltimore",
+    "state": "MD",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "False",
+    "year_opened": "1969"
+   },
+   "flows": {
+    "ACCT_115": 258627.0,
+    "ACCT_350": 4876.0,
+    "ACCT_117": 58204.0,
+    "ACCT_671": 311111.0,
+    "ACCT_661A": 844.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 39696.0,
+    "ACCT_551": 208.0
+   },
+   "metrics": {
+    "texas_ratio": 18.46,
+    "delinquent_m": 0.176,
+    "allowance_m": 0.148,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 84.22,
+    "delinquency_rate": 2.03,
+    "nim": 4.48,
+    "cost_of_funds": 0.09,
+    "asset_yield": 4.57,
+    "checking_share": 13.86,
+    "outside_share": 0.0,
+    "net_income_m": 0.001,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.311,
+    "net_worth_ratio": 3.57,
+    "net_worth_m": 0.804,
+    "assets_m": 22.538,
+    "loans_m": 8.638,
+    "shares_m": 21.804,
+    "cash_m": 8.657,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 2410
+   }
+  },
+  {
+   "quarter": "Q1 2025",
+   "period": "2025-03",
+   "prev_period": "2024-12",
+   "raw": {
+    "name": "MEMBERS FIRST OF MARYLAND",
+    "city": "Baltimore",
+    "state": "MD",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "False",
+    "year_opened": "1969",
+    "ACCT_010": 22326685.0,
+    "ACCT_018": 21577599.0,
+    "ACCT_025B": 9048911.0,
+    "ACCT_041B": 170960.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 344194.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 17858.0,
+    "ACCT_551": 304.0,
+    "ACCT_083": 3638.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 3102172.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 774810.0,
+    "ACCT_998": 347.0,
+    "ACCT_115": 259757.0,
+    "ACCT_350": 4612.0,
+    "ACCT_117": 59749.0,
+    "ACCT_661A": -29300.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 331582.0,
+    "ACCT_730B": 930015.0,
+    "ACCT_385": 179904.0,
+    "ACCT_370": 3070375.0,
+    "ACCT_396": 757548.0,
+    "ACCT_397": 369594.0,
+    "ACCT_618A": 2130.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 4642949.0,
+    "ACCT_386A": 408.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 129199.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 7223597.0,
+    "ACCT_AS0013": 5243546.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 259757.0,
+    "ACCT_350": 4612.0,
+    "ACCT_117": 59749.0,
+    "ACCT_671": 344194.0,
+    "ACCT_661A": -29300.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 17858.0,
+    "ACCT_551": 304.0
+   },
+   "metrics": {
+    "texas_ratio": 18.91,
+    "delinquent_m": 0.171,
+    "allowance_m": 0.129,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 75.57,
+    "delinquency_rate": 1.89,
+    "nim": 4.55,
+    "cost_of_funds": 0.09,
+    "asset_yield": 4.63,
+    "checking_share": 14.38,
+    "outside_share": 0.0,
+    "net_income_m": -0.029,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.344,
+    "net_worth_ratio": 3.47,
+    "net_worth_m": 0.775,
+    "assets_m": 22.327,
+    "loans_m": 9.049,
+    "shares_m": 21.578,
+    "cash_m": 7.224,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 3638
+   }
+  },
+  {
+   "quarter": "Q2 2025",
+   "period": "2025-06",
+   "prev_period": "2025-03",
+   "raw": {
+    "name": "MEMBERS FIRST OF MARYLAND",
+    "city": "Baltimore",
+    "state": "MD",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "False",
+    "year_opened": "1969",
+    "ACCT_010": 21859266.0,
+    "ACCT_018": 21146503.0,
+    "ACCT_025B": 9866378.0,
+    "ACCT_041B": 0.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 700691.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 3638.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 3164124.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 731980.0,
+    "ACCT_998": 335.0,
+    "ACCT_115": 522141.0,
+    "ACCT_350": 9247.0,
+    "ACCT_117": 115667.0,
+    "ACCT_661A": -72130.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 346552.0,
+    "ACCT_730B": 329911.0,
+    "ACCT_385": 168890.0,
+    "ACCT_370": 2795250.0,
+    "ACCT_396": 742505.0,
+    "ACCT_397": 389620.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 5746335.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 143852.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 6389463.0,
+    "ACCT_AS0013": 4881116.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 262384.0,
+    "ACCT_350": 4635.0,
+    "ACCT_117": 55918.0,
+    "ACCT_671": 356497.0,
+    "ACCT_661A": -42830.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": -17858.0,
+    "ACCT_551": -304.0
+   },
+   "metrics": {
+    "texas_ratio": 0.0,
+    "delinquent_m": 0.0,
+    "allowance_m": 0.144,
+    "intangibles_m": 0.0,
+    "reserve_coverage": null,
+    "delinquency_rate": 0.0,
+    "nim": 4.67,
+    "cost_of_funds": 0.09,
+    "asset_yield": 4.75,
+    "checking_share": 14.96,
+    "outside_share": 0.0,
+    "net_income_m": -0.043,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.356,
+    "net_worth_ratio": 3.35,
+    "net_worth_m": 0.732,
+    "assets_m": 21.859,
+    "loans_m": 9.866,
+    "shares_m": 21.147,
+    "cash_m": 6.389,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 3638
+   }
+  }
+ ],
+ "series": {
+  "texas_ratio": [
+   {
+    "quarter": "Q3 2020",
+    "value": 10.02
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 5.39
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 6.52
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 16.18
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 4.45
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 6.9
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 4.84
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 6.03
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 4.67
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 3.85
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 4.03
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 4.75
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 8.84
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 7.06
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 8.38
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 8.68
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 19.62
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 18.46
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 18.91
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.0
+   }
+  ],
+  "delinquent_m": [
+   {
+    "quarter": "Q3 2020",
+    "value": 0.252
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.133
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.16
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.377
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.108
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.167
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.105
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.123
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.091
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.074
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.076
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.092
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.172
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.12
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.144
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.149
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.233
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.176
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.171
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.0
+   }
+  ],
+  "allowance_m": [
+   {
+    "quarter": "Q3 2020",
+    "value": 0.135
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.16
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.167
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.111
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.121
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.107
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.335
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.317
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.291
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.262
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.215
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.212
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.206
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.199
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.19
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.183
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.19
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.148
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.129
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.144
+   }
+  ],
+  "intangibles_m": [
+   {
+    "quarter": "Q3 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.0
+   }
+  ],
+  "reserve_coverage": [
+   {
+    "quarter": "Q3 2020",
+    "value": 53.44
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 120.3
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 104.83
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 29.35
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 112.34
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 64.46
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 320.23
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 257.59
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 318.83
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 354.85
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 282.41
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 230.84
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 119.38
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 165.84
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 132.38
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 123.05
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 81.39
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 84.22
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 75.57
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": null
+   }
+  ],
+  "delinquency_rate": [
+   {
+    "quarter": "Q3 2020",
+    "value": 1.9
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 1.12
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 1.43
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 3.6
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 1.09
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 1.79
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 1.19
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 1.42
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 1.09
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.9
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.89
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 1.07
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 1.97
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 1.41
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 1.69
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 1.76
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 2.7
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 2.03
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 1.89
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.0
+   }
+  ],
+  "nim": [
+   {
+    "quarter": "Q3 2020",
+    "value": 3.72
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 3.16
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 2.83
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 2.58
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 2.46
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 2.52
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 2.9
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 2.35
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 2.79
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 3.36
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 3.39
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 4.19
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 4.21
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 4.98
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 4.7
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 4.6
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 4.77
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 4.48
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 4.55
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 4.67
+   }
+  ],
+  "cost_of_funds": [
+   {
+    "quarter": "Q3 2020",
+    "value": 0.1
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.1
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.09
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.09
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.09
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.09
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.09
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.09
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.09
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.09
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.09
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.09
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.09
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.09
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.09
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.09
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.09
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.09
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.09
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.09
+   }
+  ],
+  "asset_yield": [
+   {
+    "quarter": "Q3 2020",
+    "value": 3.81
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 3.25
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 2.92
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 2.66
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 2.54
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 2.6
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 2.98
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 2.44
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 2.87
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 3.44
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 3.48
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 4.27
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 4.29
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 5.06
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 4.79
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 4.68
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 4.85
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 4.57
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 4.63
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 4.75
+   }
+  ],
+  "checking_share": [
+   {
+    "quarter": "Q3 2020",
+    "value": 12.42
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 13.42
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 14.14
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 13.73
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 13.38
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 14.62
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 13.4
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 12.64
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 12.85
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 12.78
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 13.73
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 13.35
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 13.19
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 13.77
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 14.91
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 14.18
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 13.91
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 13.86
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 14.38
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 14.96
+   }
+  ],
+  "outside_share": [
+   {
+    "quarter": "Q3 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.0
+   }
+  ],
+  "net_income_m": [
+   {
+    "quarter": "Q3 2020",
+    "value": 0.001
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": -0.076
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": -0.028
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": -0.062
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": -0.072
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": -0.323
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": -0.044
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": -0.061
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": -0.058
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": -0.018
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.022
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.05
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.021
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": -0.251
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.027
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.006
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.001
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.001
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": -0.029
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": -0.043
+   }
+  ],
+  "provision_m": [
+   {
+    "quarter": "Q3 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": -0.035
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.03
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": -0.03
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.009
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.0
+   }
+  ],
+  "noninterest_expense_m": [
+   {
+    "quarter": "Q3 2020",
+    "value": 0.335
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.321
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.274
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.317
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.315
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.319
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.302
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.31
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.326
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.319
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.316
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.278
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.357
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.626
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.313
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.334
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.328
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.311
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.344
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.356
+   }
+  ],
+  "net_worth_ratio": [
+   {
+    "quarter": "Q3 2020",
+    "value": 8.79
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 8.42
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 8.03
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 7.66
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 8.13
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 8.45
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 6.74
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 6.42
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 6.23
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 6.35
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 6.39
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 6.61
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 7.1
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 6.19
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 6.45
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 6.47
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 4.39
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 3.57
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 3.47
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 3.35
+   }
+  ],
+  "net_worth_m": [
+   {
+    "quarter": "Q3 2020",
+    "value": 2.384
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 2.309
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 2.281
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 2.219
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 2.309
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 2.309
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 1.824
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 1.722
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 1.664
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 1.653
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 1.675
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 1.724
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 1.746
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 1.498
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 1.525
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 1.532
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.998
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.804
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.775
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.732
+   }
+  ],
+  "assets_m": [
+   {
+    "quarter": "Q3 2020",
+    "value": 27.137
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 27.423
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 28.411
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 28.955
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 28.397
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 27.313
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 27.068
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 26.818
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 26.712
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 26.036
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 26.222
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 26.085
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 24.587
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 24.206
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 23.64
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 23.657
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 22.733
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 22.538
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 22.327
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 21.859
+   }
+  ],
+  "loans_m": [
+   {
+    "quarter": "Q3 2020",
+    "value": 13.256
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 11.884
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 11.181
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 10.476
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 9.874
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 9.293
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 8.754
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 8.674
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 8.412
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 8.221
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 8.595
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 8.614
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 8.748
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 8.519
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 8.492
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 8.454
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 8.641
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 8.638
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 9.049
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 9.866
+   }
+  ],
+  "shares_m": [
+   {
+    "quarter": "Q3 2020",
+    "value": 24.66
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 25.203
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 25.909
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 26.189
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 25.544
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 24.88
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 25.048
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 24.906
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 24.933
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 24.272
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 24.354
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 24.195
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 23.433
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 23.222
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 22.678
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 22.688
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 21.916
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 21.804
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 21.578
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 21.147
+   }
+  ],
+  "cash_m": [
+   {
+    "quarter": "Q3 2020",
+    "value": 3.093
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 4.542
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 7.132
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 6.3
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 5.271
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 4.328
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 3.843
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 6.083
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 6.458
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 6.565
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 11.541
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 11.296
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 9.601
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 9.321
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 9.125
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 8.761
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 8.662
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 8.657
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 7.224
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 6.389
+   }
+  ],
+  "nonmember_m": [
+   {
+    "quarter": "Q3 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.0
+   }
+  ],
+  "borrowings_m": [
+   {
+    "quarter": "Q3 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.0
+   }
+  ],
+  "members": [
+   {
+    "quarter": "Q3 2020",
+    "value": 3177
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 4671
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 4620
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 3020
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 2951
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 3667
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 2859
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 2844
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 2823
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 2672
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 2700
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 2677
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 2655
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 2589
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 2558
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 2540
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 2494
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 2410
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 3638
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 3638
+   }
+  ]
+ },
+ "facts": {
+  "first_quarter": "Q3 2020",
+  "last_quarter": "Q2 2025",
+  "n_quarters": 20,
+  "texas_first": 10.02,
+  "texas_last": 0.0,
+  "delinquent_first_m": 0.252,
+  "delinquent_last_m": 0.0,
+  "allowance_first_m": 0.135,
+  "allowance_last_m": 0.144,
+  "coverage_first": 53.44,
+  "coverage_last": 75.57,
+  "delinquency_rate_first": 1.9,
+  "delinquency_rate_last": 0.0,
+  "nim_first": 3.72,
+  "nim_last": 4.67,
+  "cof_first": 0.1,
+  "cof_last": 0.09,
+  "yield_first": 3.81,
+  "yield_last": 4.75,
+  "checking_first": 12.42,
+  "checking_last": 14.96,
+  "outside_first": 0.0,
+  "outside_last": 0.0,
+  "nwr_first": 8.79,
+  "nwr_last": 3.35,
+  "net_worth_first_m": 2.384,
+  "net_worth_last_m": 0.732,
+  "assets_first_m": 27.137,
+  "assets_last_m": 21.859,
+  "loans_first_m": 13.256,
+  "loans_last_m": 9.866,
+  "shares_first_m": 24.66,
+  "shares_last_m": 21.147,
+  "cash_first_m": 3.093,
+  "cash_last_m": 6.389,
+  "nonmember_first_m": 0.0,
+  "nonmember_last_m": 0.0,
+  "borrowings_first_m": 0.0,
+  "borrowings_last_m": 0.0,
+  "members_first": 3177,
+  "members_last": 3638,
+  "texas_peak": 19.62,
+  "texas_peak_quarter": "Q3 2024",
+  "outside_peak": 0.0,
+  "outside_peak_quarter": "Q4 2024",
+  "nwr_peak": 8.79,
+  "nwr_peak_quarter": "Q3 2020",
+  "assets_peak_m": 28.955,
+  "assets_peak_quarter": "Q2 2021",
+  "cash_peak_m": 11.541,
+  "cash_peak_quarter": "Q1 2023",
+  "texas_cross_100": null,
+  "texas_last_defined_quarter": "Q2 2025",
+  "worst_quarter": "Q4 2021",
+  "worst_net_income_m": -0.323,
+  "cum_net_income_m": -0.936,
+  "before_worst_quarter": "Q3 2021",
+  "expense_worst_m": 0.319,
+  "expense_before_m": 0.315,
+  "cash_before_m": 5.271,
+  "cash_worst_m": 4.328,
+  "cash_drop_m": 0.943,
+  "loans_before_m": 9.874,
+  "loans_worst_m": 9.293,
+  "assets_before_m": 28.397,
+  "assets_worst_m": 27.313,
+  "nwr_before": 8.13,
+  "nwr_worst": 8.45,
+  "net_worth_before_m": 2.309,
+  "net_worth_worst_m": 2.309,
+  "delinquency_rate_before": 1.09,
+  "texas_before": 4.45,
+  "outside_before": 0.0,
+  "nonmember_before_m": 0.0,
+  "members_before": 2951,
+  "loss_quarters": 12,
+  "profit_quarters_before_worst": 1,
+  "closed": "2025-08-29",
+  "est_loss_m": 0.231,
+  "ncua_assets_m": null,
+  "acquirer": "Aberdeen Proving Ground Federal Credit Union",
+  "kind": "closure",
+  "loss_to_assets": 0.01,
+  "tom_label": "multiple common bond, mostly manufacturing",
+  "year_opened": "1969",
+  "quarters_well": 7,
+  "nwr_first_below7": "Q1 2022",
+  "nwr_first_below2": null,
+  "nwr_min": 3.35,
+  "top_loan_label": "vehicle",
+  "top_loan_share": 36.3,
+  "indirect_share_before": 0.9,
+  "participation_share_before": 0.0,
+  "loans_mix_total_m": 9.874,
+  "fund_assets_m": 24400,
+  "fund_q3_losses_m": 106.9,
+  "fund_ytd_losses_m": 119,
+  "fund_ytd_failures": 8,
+  "fund_q3_net_income_m": 120,
+  "year_failures": 9,
+  "year_losses_m": 19.894,
+  "merger_count": 8,
+  "merger_cost_m": 7.478,
+  "loss_share_of_fund": 0.0
+ },
+ "lenses": {
+  "fom": {
+   "tom_code": "49",
+   "tom_label": "multiple common bond, mostly manufacturing",
+   "low_income": true,
+   "mdi": false,
+   "year_opened": "1969"
+  },
+  "loan_mix_before": {
+   "total_m": 9.874,
+   "rows": [
+    {
+     "label": "Vehicle",
+     "m": 3.587,
+     "share": 36.3
+    },
+    {
+     "label": "First mortgages",
+     "m": 3.368,
+     "share": 34.1
+    },
+    {
+     "label": "Credit cards",
+     "m": 1.344,
+     "share": 13.6
+    },
+    {
+     "label": "Other unsecured",
+     "m": 1.104,
+     "share": 11.2
+    },
+    {
+     "label": "Other real estate",
+     "m": 0.412,
+     "share": 4.2
+    },
+    {
+     "label": "Everything else",
+     "m": 0.059,
+     "share": 0.6
+    }
+   ],
+   "indirect_share": 0.9,
+   "participation_share": 0.0,
+   "quarter": "Q3 2021"
+  },
+  "loan_mix_first": {
+   "total_m": 13.256,
+   "rows": [
+    {
+     "label": "First mortgages",
+     "m": 4.783,
+     "share": 36.1
+    },
+    {
+     "label": "Vehicle",
+     "m": 4.637,
+     "share": 35.0
+    },
+    {
+     "label": "Other unsecured",
+     "m": 1.61,
+     "share": 12.1
+    },
+    {
+     "label": "Credit cards",
+     "m": 1.338,
+     "share": 10.1
+    },
+    {
+     "label": "Other real estate",
+     "m": 0.757,
+     "share": 5.7
+    },
+    {
+     "label": "Everything else",
+     "m": 0.131,
+     "share": 1.0
+    }
+   ],
+   "indirect_share": 2.4,
+   "participation_share": 0.0,
+   "quarter": "Q3 2020"
+  },
+  "net_worth": [
+   {
+    "quarter": "Q3 2020",
+    "value": 8.79
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 8.42
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 8.03
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 7.66
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 8.13
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 8.45
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 6.74
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 6.42
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 6.23
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 6.35
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 6.39
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 6.61
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 7.1
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 6.19
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 6.45
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 6.47
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 4.39
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 3.57
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 3.47
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 3.35
+   }
+  ],
+  "fund": {
+   "as_of": "Q3 2026",
+   "total_assets_m": 24400,
+   "q3_losses_m": 106.9,
+   "q3_failures": 2,
+   "ytd_failures": 8,
+   "ytd_losses_m": 119,
+   "q3_net_income_m": 120,
+   "normal_operating_level": "1.33%",
+   "premium_floor": "1.20%",
+   "url": "https://ncua.gov/newsroom/press-release/2026/ncua-board-briefed-2027-2028-budget-share-insurance-fund-regulatory-updates-and-agency",
+   "url_equity": "https://ncua.gov/support-services/share-insurance-fund/equity-ratio-normal-operating-level/projecting-equity-ratio"
+  },
+  "mergers": [
+   {
+    "credit_union": "WeDevelopment Federal Credit Union",
+    "closed": "2026-09-01",
+    "acquirer": "CommunityAmerica Federal Credit Union",
+    "cost_m": null,
+    "source": "https://ncua.gov/newsroom/press-release/2026/wedevelopment-federal-credit-union-merges-communityamerica-federal-credit-union"
+   },
+   {
+    "credit_union": "Beverly Hills City Employees Federal Credit Union",
+    "closed": "2026-06-01",
+    "acquirer": "Nuvision Federal Credit Union",
+    "cost_m": null,
+    "source": "https://ncua.gov/newsroom/press-release/2026/beverly-hills-city-employees-federal-credit-union-merges-nuvision-federal-credit-union"
+   },
+   {
+    "credit_union": "Noteworthy Federal Credit Union",
+    "closed": "2026-04-21",
+    "acquirer": "Cardinal Credit Union",
+    "cost_m": 0.275,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf"
+   },
+   {
+    "credit_union": "North Bay Credit Union",
+    "closed": "2026-03-02",
+    "acquirer": "Alero Financial Credit Union",
+    "cost_m": 4.24,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Teamsters Local 92 Federal Credit Union",
+    "closed": "2025-12-29",
+    "acquirer": "Seven Seventeen Credit Union",
+    "cost_m": 0.787,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Team Financial Federal Credit Union",
+    "closed": "2025-12-23",
+    "acquirer": "Cy-Fair Federal Credit Union",
+    "cost_m": 0.699,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Eastern Kentucky Federal Credit Union",
+    "closed": "2025-06-05",
+    "acquirer": "Commonwealth Federal Credit Union",
+    "cost_m": 1.472,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-september-2025.pdf"
+   },
+   {
+    "credit_union": "Total Community Action Federal Credit Union",
+    "closed": "2025-03-18",
+    "acquirer": "New Orleans Firemen's Federal Credit Union",
+    "cost_m": 0.00537985,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2025.pdf"
+   }
+  ]
+ },
+ "checks": [
+  {
+   "id": "quarters",
+   "status": "info",
+   "detail": "20 quarters of 5300 call reports."
+  },
+  {
+   "id": "net_worth_ratio",
+   "status": "info",
+   "detail": "Computed net worth ratio matches the ratio filed every quarter."
+  }
+ ],
+ "sources": [
+  {
+   "label": "NCUA 5300 call report data, Q3 2020 to Q2 2025",
+   "url": "https://ncua.gov/analysis/credit-union-corporate-call-report-data/quarterly-data"
+  },
+  {
+   "label": "NCUA Office of Inspector General",
+   "url": "https://ncua.gov/files/oig/semiannual-report-congress-september-2025.pdf"
+  }
+ ]
+}

@@ -1,0 +1,4195 @@
+{
+ "generated": "2026-12-18T01:57:16+00:00",
+ "basis": "NCUA 5300 call report, whole dollars as filed; shown in $ millions",
+ "credit_union": {
+  "name": "Unilever Federal Credit Union",
+  "charter": 5736,
+  "city": "Englewood Cliffs",
+  "state": "NJ",
+  "name_in_call_report": "UNILEVER"
+ },
+ "failure": {
+  "credit_union": "Unilever Federal Credit Union",
+  "charter": 5736,
+  "city": "Englewood Cliffs",
+  "state": "NJ",
+  "closed": "2025-04-30",
+  "kind": "closure",
+  "slug": "unilever-federal-credit-union",
+  "last_call_report": "2025-03",
+  "est_loss_m": 8.44,
+  "assets_m": 46.67,
+  "cause": "Two employees hid borrowings to conceal fraud",
+  "source": "https://ncua.gov/newsroom/press-release/2025/unilever-federal-credit-union-closes",
+  "source2": "https://ncua.gov/files/oig/semiannual-report-congress-september-2025.pdf",
+  "ncua_confirmed": true,
+  "acquirer": null
+ },
+ "prior_period": "2020-03",
+ "prior_raw": {
+  "name": "UNILEVER",
+  "city": "Englewood Cliff",
+  "state": "NJ",
+  "cu_type": "1",
+  "tom_code": "15",
+  "limited_inc": "0",
+  "year_opened": "1948",
+  "ACCT_010": 50683325.0,
+  "ACCT_018": 46862410.0,
+  "ACCT_025B": 38652067.0,
+  "ACCT_041B": 3342.0,
+  "ACCT_719": 187049.0,
+  "ACCT_671": 235686.0,
+  "ACCT_300": 4500.0,
+  "ACCT_550": 3307.0,
+  "ACCT_551": 0.0,
+  "ACCT_083": 1591.0,
+  "ACCT_860C": 0.0,
+  "ACCT_880": 0.0,
+  "ACCT_902": 3591383.0,
+  "ACCT_068": 0.0,
+  "ACCT_703": 30565190.0,
+  "ACCT_400A": 0.0,
+  "ACCT_997": 3622505.0,
+  "ACCT_998": 714.0,
+  "ACCT_115": 382421.0,
+  "ACCT_350": 196972.0,
+  "ACCT_117": 57491.0,
+  "ACCT_661A": 2754.0,
+  "ACCT_798A": 0.0,
+  "ACCT_730A": 142949.0,
+  "ACCT_730B": 7811970.0,
+  "ACCT_385": 462357.0,
+  "ACCT_370": 825410.0,
+  "ACCT_396": 1011238.0,
+  "ACCT_397": 287710.0,
+  "ACCT_618A": 0.0,
+  "ACCT_619": 0.0,
+  "ACCT_009D2": 0.0,
+  "ACCT_397A": 0.0,
+  "ACCT_698A": 2534654.0,
+  "ACCT_703A": 30565190.0,
+  "ACCT_386A": 2965508.0,
+  "ACCT_386B": 0.0,
+  "ACCT_400T1": 0.0,
+  "ACCT_AS0048": 0.0,
+  "ACCT_IS0017": 0.0
+ },
+ "quarters": [
+  {
+   "quarter": "Q2 2020",
+   "period": "2020-06",
+   "prev_period": "2020-03",
+   "raw": {
+    "name": "UNILEVER",
+    "city": "Englewood Cliff",
+    "state": "NJ",
+    "cu_type": "1",
+    "tom_code": "15",
+    "limited_inc": "0",
+    "year_opened": "1948",
+    "ACCT_010": 51579757.0,
+    "ACCT_018": 47583739.0,
+    "ACCT_025B": 37700447.0,
+    "ACCT_041B": 8326.0,
+    "ACCT_719": 185715.0,
+    "ACCT_671": 486179.0,
+    "ACCT_300": 16500.0,
+    "ACCT_550": 16640.0,
+    "ACCT_551": 880.0,
+    "ACCT_083": 1550.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 3860126.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 30101182.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 3633511.0,
+    "ACCT_998": 704.0,
+    "ACCT_115": 742169.0,
+    "ACCT_350": 374267.0,
+    "ACCT_117": 148539.0,
+    "ACCT_661A": 13762.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 132080.0,
+    "ACCT_730B": 8676874.0,
+    "ACCT_385": 415906.0,
+    "ACCT_370": 830737.0,
+    "ACCT_396": 970675.0,
+    "ACCT_397": 314159.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 2306514.0,
+    "ACCT_703A": 30101182.0,
+    "ACCT_386A": 2761274.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 359748.0,
+    "ACCT_350": 177295.0,
+    "ACCT_117": 91048.0,
+    "ACCT_671": 250493.0,
+    "ACCT_661A": 11008.0,
+    "ACCT_300": 12000.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 13333.0,
+    "ACCT_551": 880.0
+   },
+   "metrics": {
+    "texas_ratio": 0.22,
+    "delinquent_m": 0.008,
+    "allowance_m": 0.186,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 2230.54,
+    "delinquency_rate": 0.02,
+    "nim": 1.43,
+    "cost_of_funds": 1.5,
+    "asset_yield": 2.81,
+    "checking_share": 8.11,
+    "outside_share": 0.0,
+    "net_income_m": 0.011,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.25,
+    "net_worth_ratio": 7.04,
+    "net_worth_m": 3.634,
+    "assets_m": 51.58,
+    "loans_m": 37.7,
+    "shares_m": 47.584,
+    "cash_m": 8.809,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1550
+   }
+  },
+  {
+   "quarter": "Q3 2020",
+   "period": "2020-09",
+   "prev_period": "2020-06",
+   "raw": {
+    "name": "UNILEVER",
+    "city": "Englewood Cliff",
+    "state": "NJ",
+    "cu_type": "1",
+    "tom_code": "15",
+    "limited_inc": "0",
+    "year_opened": "1948",
+    "ACCT_010": 51652866.0,
+    "ACCT_018": 47773601.0,
+    "ACCT_025B": 34514069.0,
+    "ACCT_041B": 16.0,
+    "ACCT_719": 185267.0,
+    "ACCT_671": 740156.0,
+    "ACCT_300": 31500.0,
+    "ACCT_550": 32089.0,
+    "ACCT_551": 880.0,
+    "ACCT_083": 1547.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 3573888.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 27203281.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 3698729.0,
+    "ACCT_998": 716.0,
+    "ACCT_115": 1086231.0,
+    "ACCT_350": 539252.0,
+    "ACCT_117": 303655.0,
+    "ACCT_661A": 78978.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 126080.0,
+    "ACCT_730B": 12037362.0,
+    "ACCT_385": 332804.0,
+    "ACCT_370": 752860.0,
+    "ACCT_396": 992477.0,
+    "ACCT_397": 325573.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 2214815.0,
+    "ACCT_703A": 27203281.0,
+    "ACCT_386A": 2692259.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 344062.0,
+    "ACCT_350": 164985.0,
+    "ACCT_117": 155116.0,
+    "ACCT_671": 253977.0,
+    "ACCT_661A": 65216.0,
+    "ACCT_300": 15000.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 15449.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 0.0,
+    "delinquent_m": 0.0,
+    "allowance_m": 0.185,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 1157918.75,
+    "delinquency_rate": 0.0,
+    "nim": 1.39,
+    "cost_of_funds": 1.38,
+    "asset_yield": 2.67,
+    "checking_share": 7.48,
+    "outside_share": 0.0,
+    "net_income_m": 0.065,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.254,
+    "net_worth_ratio": 7.16,
+    "net_worth_m": 3.699,
+    "assets_m": 51.653,
+    "loans_m": 34.514,
+    "shares_m": 47.774,
+    "cash_m": 12.163,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1547
+   }
+  },
+  {
+   "quarter": "Q4 2020",
+   "period": "2020-12",
+   "prev_period": "2020-09",
+   "raw": {
+    "name": "UNILEVER",
+    "city": "Englewood Cliff",
+    "state": "NJ",
+    "cu_type": "1",
+    "tom_code": "15",
+    "limited_inc": "0",
+    "year_opened": "1948",
+    "ACCT_010": 53592026.0,
+    "ACCT_018": 49652838.0,
+    "ACCT_025B": 35046398.0,
+    "ACCT_041B": 19971.0,
+    "ACCT_719": 199533.0,
+    "ACCT_671": 994463.0,
+    "ACCT_300": 46500.0,
+    "ACCT_550": 32839.0,
+    "ACCT_551": 897.0,
+    "ACCT_083": 1516.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 3722359.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 27692392.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 3763825.0,
+    "ACCT_998": 702.0,
+    "ACCT_115": 1419149.0,
+    "ACCT_350": 696229.0,
+    "ACCT_117": 462121.0,
+    "ACCT_661A": 144078.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 125171.0,
+    "ACCT_730B": 13351781.0,
+    "ACCT_385": 291345.0,
+    "ACCT_370": 679922.0,
+    "ACCT_396": 965860.0,
+    "ACCT_397": 275365.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 2170681.0,
+    "ACCT_703A": 27692392.0,
+    "ACCT_386A": 2970833.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 332918.0,
+    "ACCT_350": 156977.0,
+    "ACCT_117": 158466.0,
+    "ACCT_671": 254307.0,
+    "ACCT_661A": 65100.0,
+    "ACCT_300": 15000.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 750.0,
+    "ACCT_551": 17.0
+   },
+   "metrics": {
+    "texas_ratio": 0.5,
+    "delinquent_m": 0.02,
+    "allowance_m": 0.2,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 999.11,
+    "delinquency_rate": 0.06,
+    "nim": 1.34,
+    "cost_of_funds": 1.29,
+    "asset_yield": 2.53,
+    "checking_share": 7.5,
+    "outside_share": 0.0,
+    "net_income_m": 0.065,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.254,
+    "net_worth_ratio": 7.02,
+    "net_worth_m": 3.764,
+    "assets_m": 53.592,
+    "loans_m": 35.046,
+    "shares_m": 49.653,
+    "cash_m": 13.477,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1516
+   }
+  },
+  {
+   "quarter": "Q1 2021",
+   "period": "2021-03",
+   "prev_period": "2020-12",
+   "raw": {
+    "name": "UNILEVER",
+    "city": "Englewood Cliff",
+    "state": "NJ",
+    "cu_type": "1",
+    "tom_code": "15",
+    "limited_inc": "0",
+    "year_opened": "1948",
+    "ACCT_010": 53646487.0,
+    "ACCT_018": 49755760.0,
+    "ACCT_025B": 36148237.0,
+    "ACCT_041B": 28281.0,
+    "ACCT_719": 218469.0,
+    "ACCT_671": 256485.0,
+    "ACCT_300": 15000.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 3936.0,
+    "ACCT_083": 1501.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 4692285.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 29452199.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 3774086.0,
+    "ACCT_998": 703.0,
+    "ACCT_115": 331174.0,
+    "ACCT_350": 131576.0,
+    "ACCT_117": 82144.0,
+    "ACCT_661A": 10257.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 115480.0,
+    "ACCT_730B": 12442135.0,
+    "ACCT_385": 235313.0,
+    "ACCT_370": 614327.0,
+    "ACCT_396": 933604.0,
+    "ACCT_397": 202662.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 2054213.0,
+    "ACCT_703A": 29452199.0,
+    "ACCT_386A": 2655919.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 331174.0,
+    "ACCT_350": 131576.0,
+    "ACCT_117": 82144.0,
+    "ACCT_671": 256485.0,
+    "ACCT_661A": 10257.0,
+    "ACCT_300": 15000.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 3936.0
+   },
+   "metrics": {
+    "texas_ratio": 0.71,
+    "delinquent_m": 0.028,
+    "allowance_m": 0.218,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 772.49,
+    "delinquency_rate": 0.08,
+    "nim": 1.49,
+    "cost_of_funds": 1.06,
+    "asset_yield": 2.47,
+    "checking_share": 9.43,
+    "outside_share": 0.0,
+    "net_income_m": 0.01,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.256,
+    "net_worth_ratio": 7.04,
+    "net_worth_m": 3.774,
+    "assets_m": 53.646,
+    "loans_m": 36.148,
+    "shares_m": 49.756,
+    "cash_m": 12.558,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1501
+   }
+  },
+  {
+   "quarter": "Q2 2021",
+   "period": "2021-06",
+   "prev_period": "2021-03",
+   "raw": {
+    "name": "UNILEVER",
+    "city": "Englewood Cliff",
+    "state": "NJ",
+    "cu_type": "1",
+    "tom_code": "15",
+    "limited_inc": "0",
+    "year_opened": "1948",
+    "ACCT_010": 55334111.0,
+    "ACCT_018": 51272990.0,
+    "ACCT_025B": 36792854.0,
+    "ACCT_041B": 36902.0,
+    "ACCT_719": 233469.0,
+    "ACCT_671": 510254.0,
+    "ACCT_300": 30000.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 3936.0,
+    "ACCT_083": 1497.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 4447649.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 30380729.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 3932107.0,
+    "ACCT_998": 710.6118,
+    "ACCT_115": 664518.0,
+    "ACCT_350": 252908.0,
+    "ACCT_117": 296922.0,
+    "ACCT_661A": 168278.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 117756.0,
+    "ACCT_730B": 13258529.0,
+    "ACCT_385": 238970.0,
+    "ACCT_370": 548747.0,
+    "ACCT_396": 991446.0,
+    "ACCT_397": 166942.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 1906223.0,
+    "ACCT_703A": 30380729.0,
+    "ACCT_386A": 2559797.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 333344.0,
+    "ACCT_350": 121332.0,
+    "ACCT_117": 214778.0,
+    "ACCT_671": 253769.0,
+    "ACCT_661A": 158021.0,
+    "ACCT_300": 15000.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 0.89,
+    "delinquent_m": 0.037,
+    "allowance_m": 0.233,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 632.67,
+    "delinquency_rate": 0.1,
+    "nim": 1.56,
+    "cost_of_funds": 0.96,
+    "asset_yield": 2.45,
+    "checking_share": 8.67,
+    "outside_share": 0.0,
+    "net_income_m": 0.158,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.254,
+    "net_worth_ratio": 7.11,
+    "net_worth_m": 3.932,
+    "assets_m": 55.334,
+    "loans_m": 36.793,
+    "shares_m": 51.273,
+    "cash_m": 13.376,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1497
+   }
+  },
+  {
+   "quarter": "Q3 2021",
+   "period": "2021-09",
+   "prev_period": "2021-06",
+   "raw": {
+    "name": "UNILEVER",
+    "city": "Englewood Cliff",
+    "state": "NJ",
+    "cu_type": "1",
+    "tom_code": "15",
+    "limited_inc": "0",
+    "year_opened": "1948",
+    "ACCT_010": 52260344.0,
+    "ACCT_018": 47828039.0,
+    "ACCT_025B": 37823940.0,
+    "ACCT_041B": 18162.0,
+    "ACCT_719": 243269.0,
+    "ACCT_671": 772409.0,
+    "ACCT_300": 45000.0,
+    "ACCT_550": 5201.0,
+    "ACCT_551": 3936.0,
+    "ACCT_083": 1468.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 5044048.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 31548134.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 4318965.0,
+    "ACCT_998": 826.4326,
+    "ACCT_115": 999164.0,
+    "ACCT_350": 362898.0,
+    "ACCT_117": 736278.0,
+    "ACCT_661A": 555135.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 109285.0,
+    "ACCT_730B": 9465200.0,
+    "ACCT_385": 178836.0,
+    "ACCT_370": 547379.0,
+    "ACCT_396": 910926.0,
+    "ACCT_397": 176327.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 1917666.0,
+    "ACCT_703A": 31548134.0,
+    "ACCT_386A": 2544672.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 334646.0,
+    "ACCT_350": 109990.0,
+    "ACCT_117": 439356.0,
+    "ACCT_671": 262155.0,
+    "ACCT_661A": 386857.0,
+    "ACCT_300": 15000.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 5201.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 0.4,
+    "delinquent_m": 0.018,
+    "allowance_m": 0.243,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 1339.44,
+    "delinquency_rate": 0.05,
+    "nim": 1.67,
+    "cost_of_funds": 0.89,
+    "asset_yield": 2.49,
+    "checking_share": 10.55,
+    "outside_share": 0.0,
+    "net_income_m": 0.387,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.262,
+    "net_worth_ratio": 8.26,
+    "net_worth_m": 4.319,
+    "assets_m": 52.26,
+    "loans_m": 37.824,
+    "shares_m": 47.828,
+    "cash_m": 9.574,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1468
+   }
+  },
+  {
+   "quarter": "Q4 2021",
+   "period": "2021-12",
+   "prev_period": "2021-09",
+   "raw": {
+    "name": "UNILEVER",
+    "city": "Englewood Cliff",
+    "state": "NJ",
+    "cu_type": "1",
+    "tom_code": "15",
+    "limited_inc": "0",
+    "year_opened": "1948",
+    "ACCT_010": 53968217.0,
+    "ACCT_018": 49507612.0,
+    "ACCT_025B": 36936450.0,
+    "ACCT_041B": 136924.0,
+    "ACCT_719": 257534.0,
+    "ACCT_671": 1032312.0,
+    "ACCT_300": 60000.0,
+    "ACCT_550": 5935.0,
+    "ACCT_551": 3936.0,
+    "ACCT_083": 1463.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 4771973.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 30805787.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 4331662.0,
+    "ACCT_998": 802.632,
+    "ACCT_115": 1329181.0,
+    "ACCT_350": 459717.0,
+    "ACCT_117": 790681.0,
+    "ACCT_661A": 567833.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 91369.0,
+    "ACCT_730B": 12287873.0,
+    "ACCT_385": 242704.0,
+    "ACCT_370": 555794.0,
+    "ACCT_396": 935468.0,
+    "ACCT_397": 152102.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 1792600.0,
+    "ACCT_703A": 30805787.0,
+    "ACCT_386A": 2451995.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 330017.0,
+    "ACCT_350": 96819.0,
+    "ACCT_117": 54403.0,
+    "ACCT_671": 259903.0,
+    "ACCT_661A": 12698.0,
+    "ACCT_300": 15000.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 734.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 2.98,
+    "delinquent_m": 0.137,
+    "allowance_m": 0.258,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 188.09,
+    "delinquency_rate": 0.37,
+    "nim": 1.76,
+    "cost_of_funds": 0.8,
+    "asset_yield": 2.49,
+    "checking_share": 9.64,
+    "outside_share": 0.0,
+    "net_income_m": 0.013,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.26,
+    "net_worth_ratio": 8.03,
+    "net_worth_m": 4.332,
+    "assets_m": 53.968,
+    "loans_m": 36.936,
+    "shares_m": 49.508,
+    "cash_m": 12.379,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1463
+   }
+  },
+  {
+   "quarter": "Q1 2022",
+   "period": "2022-03",
+   "prev_period": "2021-12",
+   "raw": {
+    "name": "UNILEVER",
+    "city": "Englewood Cliff",
+    "state": "NJ",
+    "cu_type": "1",
+    "tom_code": "15",
+    "limited_inc": "0",
+    "ismdi": "0",
+    "year_opened": "1948",
+    "ACCT_010": 54782939.0,
+    "ACCT_018": 50228185.0,
+    "ACCT_025B": 37038398.0,
+    "ACCT_041B": 0.0,
+    "ACCT_719": 259539.0,
+    "ACCT_671": 267063.0,
+    "ACCT_300": 9000.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 2696.0,
+    "ACCT_083": 1458.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 5615454.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 4446046.0,
+    "ACCT_998": 812.0,
+    "ACCT_115": 316350.0,
+    "ACCT_350": 92161.0,
+    "ACCT_117": 166258.0,
+    "ACCT_661A": 114384.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 83523.0,
+    "ACCT_730B": 12840602.0,
+    "ACCT_385": 396773.0,
+    "ACCT_370": 505156.0,
+    "ACCT_396": 873342.0,
+    "ACCT_397": 112734.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 1689760.0,
+    "ACCT_703A": 31134846.0,
+    "ACCT_386A": 2325787.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 15924125.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 316350.0,
+    "ACCT_350": 92161.0,
+    "ACCT_117": 166258.0,
+    "ACCT_671": 267063.0,
+    "ACCT_661A": 114384.0,
+    "ACCT_300": 9000.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 2696.0
+   },
+   "metrics": {
+    "texas_ratio": 0.0,
+    "delinquent_m": 0.0,
+    "allowance_m": 0.26,
+    "intangibles_m": 0.0,
+    "reserve_coverage": null,
+    "delinquency_rate": 0.0,
+    "nim": 1.65,
+    "cost_of_funds": 0.74,
+    "asset_yield": 2.33,
+    "checking_share": 11.18,
+    "outside_share": 0.0,
+    "net_income_m": 0.114,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.267,
+    "net_worth_ratio": 8.12,
+    "net_worth_m": 4.446,
+    "assets_m": 54.783,
+    "loans_m": 37.038,
+    "shares_m": 50.228,
+    "cash_m": 15.924,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1458
+   }
+  },
+  {
+   "quarter": "Q2 2022",
+   "period": "2022-06",
+   "prev_period": "2022-03",
+   "raw": {
+    "name": "UNILEVER",
+    "city": "Englewood Cliff",
+    "state": "NJ",
+    "cu_type": "1",
+    "tom_code": "15",
+    "limited_inc": "0",
+    "ismdi": "0",
+    "year_opened": "1948",
+    "ACCT_010": 53445587.0,
+    "ACCT_018": 48891605.0,
+    "ACCT_025B": 41474009.0,
+    "ACCT_041B": 14802.0,
+    "ACCT_719": 261284.0,
+    "ACCT_671": 534585.0,
+    "ACCT_300": 18000.0,
+    "ACCT_550": 16946.0,
+    "ACCT_551": 2696.0,
+    "ACCT_083": 1440.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 5148894.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 4444099.0,
+    "ACCT_998": 832.0,
+    "ACCT_115": 655872.0,
+    "ACCT_350": 189281.0,
+    "ACCT_117": 198429.0,
+    "ACCT_661A": 112435.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 233436.0,
+    "ACCT_730B": 6436157.0,
+    "ACCT_385": 464086.0,
+    "ACCT_370": 544220.0,
+    "ACCT_396": 852695.0,
+    "ACCT_397": 124163.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 1607556.0,
+    "ACCT_703A": 35418227.0,
+    "ACCT_386A": 2463062.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 10219593.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 339522.0,
+    "ACCT_350": 97120.0,
+    "ACCT_117": 32171.0,
+    "ACCT_671": 267522.0,
+    "ACCT_661A": -1949.0,
+    "ACCT_300": 9000.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 16946.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 0.31,
+    "delinquent_m": 0.015,
+    "allowance_m": 0.261,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 1765.19,
+    "delinquency_rate": 0.04,
+    "nim": 1.79,
+    "cost_of_funds": 0.78,
+    "asset_yield": 2.51,
+    "checking_share": 10.53,
+    "outside_share": 0.0,
+    "net_income_m": -0.002,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.268,
+    "net_worth_ratio": 8.32,
+    "net_worth_m": 4.444,
+    "assets_m": 53.446,
+    "loans_m": 41.474,
+    "shares_m": 48.892,
+    "cash_m": 10.22,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1440
+   }
+  },
+  {
+   "quarter": "Q3 2022",
+   "period": "2022-09",
+   "prev_period": "2022-06",
+   "raw": {
+    "name": "UNILEVER",
+    "city": "Englewood Cliff",
+    "state": "NJ",
+    "cu_type": "1",
+    "tom_code": "15",
+    "limited_inc": "0",
+    "ismdi": "0",
+    "year_opened": "1948",
+    "ACCT_010": 53180327.0,
+    "ACCT_018": 48569732.0,
+    "ACCT_025B": 44302494.0,
+    "ACCT_041B": 16290.0,
+    "ACCT_719": 261284.0,
+    "ACCT_671": 802014.0,
+    "ACCT_300": 18000.0,
+    "ACCT_550": 16946.0,
+    "ACCT_551": 2696.0,
+    "ACCT_083": 1442.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 7477976.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 4491038.0,
+    "ACCT_998": 844.0,
+    "ACCT_115": 1047571.0,
+    "ACCT_350": 298264.0,
+    "ACCT_117": 230083.0,
+    "ACCT_661A": 159376.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 212938.0,
+    "ACCT_730B": 1403370.0,
+    "ACCT_385": 627044.0,
+    "ACCT_370": 716148.0,
+    "ACCT_396": 849331.0,
+    "ACCT_397": 119247.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 1485402.0,
+    "ACCT_703A": 38020941.0,
+    "ACCT_386A": 2484381.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 7166308.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 391699.0,
+    "ACCT_350": 108983.0,
+    "ACCT_117": 31654.0,
+    "ACCT_671": 267429.0,
+    "ACCT_661A": 46941.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 0.34,
+    "delinquent_m": 0.016,
+    "allowance_m": 0.261,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 1603.95,
+    "delinquency_rate": 0.04,
+    "nim": 2.12,
+    "cost_of_funds": 0.89,
+    "asset_yield": 2.94,
+    "checking_share": 15.4,
+    "outside_share": 0.0,
+    "net_income_m": 0.047,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.267,
+    "net_worth_ratio": 8.44,
+    "net_worth_m": 4.491,
+    "assets_m": 53.18,
+    "loans_m": 44.302,
+    "shares_m": 48.57,
+    "cash_m": 7.166,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1442
+   }
+  },
+  {
+   "quarter": "Q4 2022",
+   "period": "2022-12",
+   "prev_period": "2022-09",
+   "raw": {
+    "name": "UNILEVER",
+    "city": "Englewood Cliff",
+    "state": "NJ",
+    "cu_type": "1",
+    "tom_code": "15",
+    "limited_inc": "0",
+    "ismdi": "0",
+    "year_opened": "1948",
+    "ACCT_010": 52100496.0,
+    "ACCT_018": 47395389.0,
+    "ACCT_025B": 43480835.0,
+    "ACCT_041B": 0.0,
+    "ACCT_719": 246647.0,
+    "ACCT_671": 1070059.0,
+    "ACCT_300": 18000.0,
+    "ACCT_550": 31583.0,
+    "ACCT_551": 2696.0,
+    "ACCT_083": 1436.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 7165138.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 4515571.0,
+    "ACCT_998": 867.0,
+    "ACCT_115": 1461733.0,
+    "ACCT_350": 452745.0,
+    "ACCT_117": 262980.0,
+    "ACCT_661A": 183909.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 163635.0,
+    "ACCT_730B": 3235776.0,
+    "ACCT_385": 771425.0,
+    "ACCT_370": 842435.0,
+    "ACCT_396": 838365.0,
+    "ACCT_397": 97427.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 1371360.0,
+    "ACCT_703A": 37053694.0,
+    "ACCT_386A": 2506129.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 6899411.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 414162.0,
+    "ACCT_350": 154481.0,
+    "ACCT_117": 32897.0,
+    "ACCT_671": 268045.0,
+    "ACCT_661A": 24533.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 14637.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 0.0,
+    "delinquent_m": 0.0,
+    "allowance_m": 0.247,
+    "intangibles_m": 0.0,
+    "reserve_coverage": null,
+    "delinquency_rate": 0.0,
+    "nim": 1.97,
+    "cost_of_funds": 1.29,
+    "asset_yield": 3.15,
+    "checking_share": 15.12,
+    "outside_share": 0.0,
+    "net_income_m": 0.025,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.268,
+    "net_worth_ratio": 8.67,
+    "net_worth_m": 4.516,
+    "assets_m": 52.1,
+    "loans_m": 43.481,
+    "shares_m": 47.395,
+    "cash_m": 6.899,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1436
+   }
+  },
+  {
+   "quarter": "Q1 2023",
+   "period": "2023-03",
+   "prev_period": "2022-12",
+   "raw": {
+    "name": "UNILEVER",
+    "city": "Englewood Cliff",
+    "state": "NJ",
+    "cu_type": "1",
+    "tom_code": "15",
+    "limited_inc": "0",
+    "ismdi": "0",
+    "year_opened": "1948",
+    "ACCT_010": 52320276.0,
+    "ACCT_018": 47553910.0,
+    "ACCT_025B": 43073139.0,
+    "ACCT_041B": 6815.0,
+    "ACCT_719": 242540.0,
+    "ACCT_671": 256162.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 15955.0,
+    "ACCT_551": 11848.0,
+    "ACCT_083": 1434.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 7590771.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 4517180.0,
+    "ACCT_998": 863.0,
+    "ACCT_115": 420651.0,
+    "ACCT_350": 201315.0,
+    "ACCT_117": 38463.0,
+    "ACCT_661A": 1637.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 126080.0,
+    "ACCT_730B": 3980069.0,
+    "ACCT_385": 974217.0,
+    "ACCT_370": 1008382.0,
+    "ACCT_396": 845406.0,
+    "ACCT_397": 102233.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 1276862.0,
+    "ACCT_703A": 36475567.0,
+    "ACCT_386A": 2390472.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 7456149.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 420651.0,
+    "ACCT_350": 201315.0,
+    "ACCT_117": 38463.0,
+    "ACCT_671": 256162.0,
+    "ACCT_661A": 1637.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 15955.0,
+    "ACCT_551": 11848.0
+   },
+   "metrics": {
+    "texas_ratio": 0.14,
+    "delinquent_m": 0.007,
+    "allowance_m": 0.243,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 3558.91,
+    "delinquency_rate": 0.02,
+    "nim": 1.68,
+    "cost_of_funds": 1.7,
+    "asset_yield": 3.22,
+    "checking_share": 15.96,
+    "outside_share": 0.0,
+    "net_income_m": 0.002,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.256,
+    "net_worth_ratio": 8.63,
+    "net_worth_m": 4.517,
+    "assets_m": 52.32,
+    "loans_m": 43.073,
+    "shares_m": 47.554,
+    "cash_m": 7.456,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1434
+   }
+  },
+  {
+   "quarter": "Q2 2023",
+   "period": "2023-06",
+   "prev_period": "2023-03",
+   "raw": {
+    "name": "UNILEVER",
+    "city": "Englewood Cliff",
+    "state": "NJ",
+    "cu_type": "1",
+    "tom_code": "15",
+    "limited_inc": "0",
+    "ismdi": "0",
+    "year_opened": "1948",
+    "ACCT_010": 51327738.0,
+    "ACCT_018": 46446790.0,
+    "ACCT_025B": 41930231.0,
+    "ACCT_041B": 0.0,
+    "ACCT_719": 241834.0,
+    "ACCT_671": 508382.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 16661.0,
+    "ACCT_551": 11848.0,
+    "ACCT_083": 1438.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 7463084.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 4499133.0,
+    "ACCT_998": 877.0,
+    "ACCT_115": 857053.0,
+    "ACCT_350": 448344.0,
+    "ACCT_117": 83263.0,
+    "ACCT_661A": -16410.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 85177.0,
+    "ACCT_730B": 2978891.0,
+    "ACCT_385": 1153893.0,
+    "ACCT_370": 1111913.0,
+    "ACCT_396": 858816.0,
+    "ACCT_397": 121816.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 1303524.0,
+    "ACCT_703A": 34930438.0,
+    "ACCT_386A": 2449831.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 6864068.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 436402.0,
+    "ACCT_350": 247029.0,
+    "ACCT_117": 44800.0,
+    "ACCT_671": 252220.0,
+    "ACCT_661A": -18047.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 706.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 0.0,
+    "delinquent_m": 0.0,
+    "allowance_m": 0.242,
+    "intangibles_m": 0.0,
+    "reserve_coverage": null,
+    "delinquency_rate": 0.0,
+    "nim": 1.46,
+    "cost_of_funds": 2.1,
+    "asset_yield": 3.37,
+    "checking_share": 16.07,
+    "outside_share": 0.0,
+    "net_income_m": -0.018,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.252,
+    "net_worth_ratio": 8.77,
+    "net_worth_m": 4.499,
+    "assets_m": 51.328,
+    "loans_m": 41.93,
+    "shares_m": 46.447,
+    "cash_m": 6.864,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1438
+   }
+  },
+  {
+   "quarter": "Q3 2023",
+   "period": "2023-09",
+   "prev_period": "2023-06",
+   "raw": {
+    "name": "UNILEVER",
+    "city": "Englewood Cliff",
+    "state": "NJ",
+    "cu_type": "1",
+    "tom_code": "15",
+    "limited_inc": "0",
+    "ismdi": "0",
+    "year_opened": "1948",
+    "ACCT_010": 49543589.0,
+    "ACCT_018": 44759405.0,
+    "ACCT_025B": 40902406.0,
+    "ACCT_041B": 2500.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 757339.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 16661.0,
+    "ACCT_551": 11848.0,
+    "ACCT_083": 1447.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 6042076.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 4614583.0,
+    "ACCT_998": 930.0,
+    "ACCT_115": 1299975.0,
+    "ACCT_350": 720775.0,
+    "ACCT_117": 119961.0,
+    "ACCT_661A": -58178.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 74842.0,
+    "ACCT_730B": 3083058.0,
+    "ACCT_385": 1213548.0,
+    "ACCT_370": 1275473.0,
+    "ACCT_396": 909886.0,
+    "ACCT_397": 139784.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 1236002.0,
+    "ACCT_703A": 33800878.0,
+    "ACCT_386A": 2326835.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 163225.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 6757900.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 442922.0,
+    "ACCT_350": 272431.0,
+    "ACCT_117": 36698.0,
+    "ACCT_671": 248957.0,
+    "ACCT_661A": -41768.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 0.05,
+    "delinquent_m": 0.003,
+    "allowance_m": 0.163,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 6529.0,
+    "delinquency_rate": 0.01,
+    "nim": 1.35,
+    "cost_of_funds": 2.39,
+    "asset_yield": 3.51,
+    "checking_share": 13.5,
+    "outside_share": 0.0,
+    "net_income_m": -0.042,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.249,
+    "net_worth_ratio": 9.31,
+    "net_worth_m": 4.615,
+    "assets_m": 49.544,
+    "loans_m": 40.902,
+    "shares_m": 44.759,
+    "cash_m": 6.758,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1447
+   }
+  },
+  {
+   "quarter": "Q4 2023",
+   "period": "2023-12",
+   "prev_period": "2023-09",
+   "raw": {
+    "name": "UNILEVER",
+    "city": "Englewood Cliff",
+    "state": "NJ",
+    "cu_type": "1",
+    "tom_code": "15",
+    "limited_inc": "0",
+    "ismdi": "0",
+    "year_opened": "1948",
+    "ACCT_010": 48782952.0,
+    "ACCT_018": 44046371.0,
+    "ACCT_025B": 40926004.0,
+    "ACCT_041B": 26107.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 1015221.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 22089.0,
+    "ACCT_551": 11848.0,
+    "ACCT_083": 1449.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 6141287.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 4537869.0,
+    "ACCT_998": 929.0,
+    "ACCT_115": 1744613.0,
+    "ACCT_350": 1018053.0,
+    "ACCT_117": 153770.0,
+    "ACCT_661A": -134891.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 72781.0,
+    "ACCT_730B": 2013374.0,
+    "ACCT_385": 1505638.0,
+    "ACCT_370": 1369123.0,
+    "ACCT_396": 992888.0,
+    "ACCT_397": 159311.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 1148663.0,
+    "ACCT_703A": 33358963.0,
+    "ACCT_386A": 2391418.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 157797.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 5986155.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 444638.0,
+    "ACCT_350": 297278.0,
+    "ACCT_117": 33809.0,
+    "ACCT_671": 257882.0,
+    "ACCT_661A": -76713.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 5428.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 0.56,
+    "delinquent_m": 0.026,
+    "allowance_m": 0.158,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 604.42,
+    "delinquency_rate": 0.06,
+    "nim": 1.2,
+    "cost_of_funds": 2.68,
+    "asset_yield": 3.62,
+    "checking_share": 13.94,
+    "outside_share": 0.0,
+    "net_income_m": -0.077,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.258,
+    "net_worth_ratio": 9.3,
+    "net_worth_m": 4.538,
+    "assets_m": 48.783,
+    "loans_m": 40.926,
+    "shares_m": 44.046,
+    "cash_m": 5.986,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1449
+   }
+  },
+  {
+   "quarter": "Q1 2024",
+   "period": "2024-03",
+   "prev_period": "2023-12",
+   "raw": {
+    "name": "UNILEVER",
+    "city": "Englewood Cliff",
+    "state": "NJ",
+    "cu_type": "1",
+    "tom_code": "15",
+    "limited_inc": "0",
+    "ismdi": "0",
+    "year_opened": "1948",
+    "ACCT_010": 49022279.0,
+    "ACCT_018": 44354537.0,
+    "ACCT_025B": 41023669.0,
+    "ACCT_041B": 0.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 274393.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 2320.0,
+    "ACCT_083": 1416.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 6359260.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 4440558.0,
+    "ACCT_998": 904.0,
+    "ACCT_115": 440507.0,
+    "ACCT_350": 298367.0,
+    "ACCT_117": 34943.0,
+    "ACCT_661A": -97310.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 45436.0,
+    "ACCT_730B": 2421634.0,
+    "ACCT_385": 1432092.0,
+    "ACCT_370": 1509273.0,
+    "ACCT_396": 1032235.0,
+    "ACCT_397": 145467.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 1028619.0,
+    "ACCT_703A": 33455936.0,
+    "ACCT_386A": 2420047.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 160116.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 6017070.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 440507.0,
+    "ACCT_350": 298367.0,
+    "ACCT_117": 34943.0,
+    "ACCT_671": 274393.0,
+    "ACCT_661A": -97310.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 2320.0
+   },
+   "metrics": {
+    "texas_ratio": 0.0,
+    "delinquent_m": 0.0,
+    "allowance_m": 0.16,
+    "intangibles_m": 0.0,
+    "reserve_coverage": null,
+    "delinquency_rate": 0.0,
+    "nim": 1.16,
+    "cost_of_funds": 2.7,
+    "asset_yield": 3.6,
+    "checking_share": 14.34,
+    "outside_share": 0.0,
+    "net_income_m": -0.097,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.274,
+    "net_worth_ratio": 9.06,
+    "net_worth_m": 4.441,
+    "assets_m": 49.022,
+    "loans_m": 41.024,
+    "shares_m": 44.355,
+    "cash_m": 6.017,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1416
+   }
+  },
+  {
+   "quarter": "Q2 2024",
+   "period": "2024-06",
+   "prev_period": "2024-03",
+   "raw": {
+    "name": "UNILEVER",
+    "city": "Englewood Cliff",
+    "state": "NJ",
+    "cu_type": "1",
+    "tom_code": "15",
+    "limited_inc": "0",
+    "ismdi": "0",
+    "year_opened": "1948",
+    "ACCT_010": 47217699.0,
+    "ACCT_018": 42627708.0,
+    "ACCT_025B": 40676769.0,
+    "ACCT_041B": 1322.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 538593.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 4506.0,
+    "ACCT_083": 1435.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 5766752.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 4339486.0,
+    "ACCT_998": 918.0,
+    "ACCT_115": 896782.0,
+    "ACCT_350": 599404.0,
+    "ACCT_117": 68773.0,
+    "ACCT_661A": -172442.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 80406.0,
+    "ACCT_730B": 1198859.0,
+    "ACCT_385": 1370442.0,
+    "ACCT_370": 1586012.0,
+    "ACCT_396": 1116035.0,
+    "ACCT_397": 160523.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 949602.0,
+    "ACCT_703A": 32879327.0,
+    "ACCT_386A": 2614828.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 161425.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 4629265.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 456275.0,
+    "ACCT_350": 301037.0,
+    "ACCT_117": 33830.0,
+    "ACCT_671": 264200.0,
+    "ACCT_661A": -75132.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 2186.0
+   },
+   "metrics": {
+    "texas_ratio": 0.03,
+    "delinquent_m": 0.001,
+    "allowance_m": 0.161,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 12210.67,
+    "delinquency_rate": 0.0,
+    "nim": 1.29,
+    "cost_of_funds": 2.77,
+    "asset_yield": 3.79,
+    "checking_share": 13.53,
+    "outside_share": 0.0,
+    "net_income_m": -0.075,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.264,
+    "net_worth_ratio": 9.19,
+    "net_worth_m": 4.339,
+    "assets_m": 47.218,
+    "loans_m": 40.677,
+    "shares_m": 42.628,
+    "cash_m": 4.629,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1435
+   }
+  },
+  {
+   "quarter": "Q3 2024",
+   "period": "2024-09",
+   "prev_period": "2024-06",
+   "raw": {
+    "name": "UNILEVER",
+    "city": "Englewood Cliff",
+    "state": "NJ",
+    "cu_type": "1",
+    "tom_code": "15",
+    "limited_inc": "0",
+    "ismdi": "0",
+    "year_opened": "1948",
+    "ACCT_010": 46898153.0,
+    "ACCT_018": 42659143.0,
+    "ACCT_025B": 39662389.0,
+    "ACCT_041B": 1321.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 794094.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 1691.0,
+    "ACCT_551": 7303.0,
+    "ACCT_083": 1442.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 5661278.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 4260600.0,
+    "ACCT_998": 907.0,
+    "ACCT_115": 1339731.0,
+    "ACCT_350": 900805.0,
+    "ACCT_117": 103838.0,
+    "ACCT_661A": -251330.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 44017.0,
+    "ACCT_730B": 2569395.0,
+    "ACCT_385": 1224201.0,
+    "ACCT_370": 1553156.0,
+    "ACCT_396": 1103323.0,
+    "ACCT_397": 166869.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 1019087.0,
+    "ACCT_703A": 31992282.0,
+    "ACCT_386A": 2603470.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 163408.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 5363412.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 442949.0,
+    "ACCT_350": 301401.0,
+    "ACCT_117": 35065.0,
+    "ACCT_671": 255501.0,
+    "ACCT_661A": -78888.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 1691.0,
+    "ACCT_551": 2797.0
+   },
+   "metrics": {
+    "texas_ratio": 0.03,
+    "delinquent_m": 0.001,
+    "allowance_m": 0.163,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 12370.02,
+    "delinquency_rate": 0.0,
+    "nim": 1.2,
+    "cost_of_funds": 2.83,
+    "asset_yield": 3.77,
+    "checking_share": 13.27,
+    "outside_share": 0.0,
+    "net_income_m": -0.079,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.256,
+    "net_worth_ratio": 9.08,
+    "net_worth_m": 4.261,
+    "assets_m": 46.898,
+    "loans_m": 39.662,
+    "shares_m": 42.659,
+    "cash_m": 5.363,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1442
+   }
+  },
+  {
+   "quarter": "Q4 2024",
+   "period": "2024-12",
+   "prev_period": "2024-09",
+   "raw": {
+    "ACCT_AS0009": 5540206.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0,
+    "ACCT_AS0048": 162975.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_703A": 31641626.0,
+    "ACCT_386A": 2675387.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 948826.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_997": 4175437.0,
+    "ACCT_998": 894.0,
+    "ACCT_115": 1804530.0,
+    "ACCT_350": 1199362.0,
+    "ACCT_117": 111089.0,
+    "ACCT_661A": -336490.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 113865.0,
+    "ACCT_730B": 2676341.0,
+    "ACCT_385": 786292.0,
+    "ACCT_370": 1933991.0,
+    "ACCT_396": 1134650.0,
+    "ACCT_397": 192506.0,
+    "ACCT_618A": 0.0,
+    "ACCT_010": 46669599.0,
+    "ACCT_018": 42570547.0,
+    "ACCT_025B": 39313278.0,
+    "ACCT_041B": 21746.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 1052747.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 3916.0,
+    "ACCT_551": 9883.0,
+    "ACCT_083": 1448.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 5399515.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "name": "UNILEVER",
+    "city": "Englewood Cliff",
+    "state": "NJ",
+    "cu_type": "1",
+    "tom_code": "15",
+    "limited_inc": "0",
+    "ismdi": "False",
+    "year_opened": "1948"
+   },
+   "flows": {
+    "ACCT_115": 464799.0,
+    "ACCT_350": 298557.0,
+    "ACCT_117": 7251.0,
+    "ACCT_671": 258653.0,
+    "ACCT_661A": -85160.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 2225.0,
+    "ACCT_551": 2580.0
+   },
+   "metrics": {
+    "texas_ratio": 0.5,
+    "delinquent_m": 0.022,
+    "allowance_m": 0.163,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 749.45,
+    "delinquency_rate": 0.06,
+    "nim": 1.42,
+    "cost_of_funds": 2.8,
+    "asset_yield": 3.97,
+    "checking_share": 12.68,
+    "outside_share": 0.0,
+    "net_income_m": -0.085,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.259,
+    "net_worth_ratio": 8.95,
+    "net_worth_m": 4.175,
+    "assets_m": 46.67,
+    "loans_m": 39.313,
+    "shares_m": 42.571,
+    "cash_m": 5.54,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1448
+   }
+  },
+  {
+   "quarter": "Q1 2025",
+   "period": "2025-03",
+   "prev_period": "2024-12",
+   "raw": {
+    "name": "UNILEVER",
+    "city": "Englewood Cliff",
+    "state": "NJ",
+    "cu_type": "1",
+    "tom_code": "15",
+    "limited_inc": "0",
+    "ismdi": "False",
+    "year_opened": "1948",
+    "ACCT_010": 49022279.0,
+    "ACCT_018": 44354537.0,
+    "ACCT_025B": 41023669.0,
+    "ACCT_041B": 0.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 274393.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 2320.0,
+    "ACCT_083": 1416.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 6359260.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 4414617.0,
+    "ACCT_998": 900.0,
+    "ACCT_115": 440507.0,
+    "ACCT_350": 298367.0,
+    "ACCT_117": 34943.0,
+    "ACCT_661A": -97310.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 45436.0,
+    "ACCT_730B": 2421634.0,
+    "ACCT_385": 1432092.0,
+    "ACCT_370": 1509273.0,
+    "ACCT_396": 1032235.0,
+    "ACCT_397": 145467.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 1028619.0,
+    "ACCT_703A": 33455936.0,
+    "ACCT_386A": 2420047.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 160116.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 6017070.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 440507.0,
+    "ACCT_350": 298367.0,
+    "ACCT_117": 34943.0,
+    "ACCT_671": 274393.0,
+    "ACCT_661A": -97310.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 2320.0
+   },
+   "metrics": {
+    "texas_ratio": 0.0,
+    "delinquent_m": 0.0,
+    "allowance_m": 0.16,
+    "intangibles_m": 0.0,
+    "reserve_coverage": null,
+    "delinquency_rate": 0.0,
+    "nim": 1.19,
+    "cost_of_funds": 2.75,
+    "asset_yield": 3.68,
+    "checking_share": 14.34,
+    "outside_share": 0.0,
+    "net_income_m": -0.097,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.274,
+    "net_worth_ratio": 9.01,
+    "net_worth_m": 4.415,
+    "assets_m": 49.022,
+    "loans_m": 41.024,
+    "shares_m": 44.355,
+    "cash_m": 6.017,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1416
+   }
+  }
+ ],
+ "series": {
+  "texas_ratio": [
+   {
+    "quarter": "Q2 2020",
+    "value": 0.22
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.5
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.71
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.89
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.4
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 2.98
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.31
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.34
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.14
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.05
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.56
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.03
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.03
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.5
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   }
+  ],
+  "delinquent_m": [
+   {
+    "quarter": "Q2 2020",
+    "value": 0.008
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.02
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.028
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.037
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.018
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.137
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.015
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.016
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.007
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.003
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.026
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.001
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.001
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.022
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   }
+  ],
+  "allowance_m": [
+   {
+    "quarter": "Q2 2020",
+    "value": 0.186
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 0.185
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.2
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.218
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.233
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.243
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.258
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.26
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.261
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.261
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.247
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.243
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.242
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.163
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.158
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.16
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.161
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.163
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.163
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.16
+   }
+  ],
+  "intangibles_m": [
+   {
+    "quarter": "Q2 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   }
+  ],
+  "reserve_coverage": [
+   {
+    "quarter": "Q2 2020",
+    "value": 2230.54
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 1157918.75
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 999.11
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 772.49
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 632.67
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 1339.44
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 188.09
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": null
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 1765.19
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 1603.95
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": null
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 3558.91
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": null
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 6529.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 604.42
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": null
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 12210.67
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 12370.02
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 749.45
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": null
+   }
+  ],
+  "delinquency_rate": [
+   {
+    "quarter": "Q2 2020",
+    "value": 0.02
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.06
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.08
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.1
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.05
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.37
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.04
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.04
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.02
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.01
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.06
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.06
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   }
+  ],
+  "nim": [
+   {
+    "quarter": "Q2 2020",
+    "value": 1.43
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 1.39
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 1.34
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 1.49
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 1.56
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 1.67
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 1.76
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 1.65
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 1.79
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 2.12
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 1.97
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 1.68
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 1.46
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 1.35
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 1.2
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 1.16
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 1.29
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 1.2
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 1.42
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 1.19
+   }
+  ],
+  "cost_of_funds": [
+   {
+    "quarter": "Q2 2020",
+    "value": 1.5
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 1.38
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 1.29
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 1.06
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.96
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.89
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.8
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.74
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.78
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.89
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 1.29
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 1.7
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 2.1
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 2.39
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 2.68
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 2.7
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 2.77
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 2.83
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 2.8
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 2.75
+   }
+  ],
+  "asset_yield": [
+   {
+    "quarter": "Q2 2020",
+    "value": 2.81
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 2.67
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 2.53
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 2.47
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 2.45
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 2.49
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 2.49
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 2.33
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 2.51
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 2.94
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 3.15
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 3.22
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 3.37
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 3.51
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 3.62
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 3.6
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 3.79
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 3.77
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 3.97
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 3.68
+   }
+  ],
+  "checking_share": [
+   {
+    "quarter": "Q2 2020",
+    "value": 8.11
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 7.48
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 7.5
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 9.43
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 8.67
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 10.55
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 9.64
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 11.18
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 10.53
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 15.4
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 15.12
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 15.96
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 16.07
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 13.5
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 13.94
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 14.34
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 13.53
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 13.27
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 12.68
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 14.34
+   }
+  ],
+  "outside_share": [
+   {
+    "quarter": "Q2 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   }
+  ],
+  "net_income_m": [
+   {
+    "quarter": "Q2 2020",
+    "value": 0.011
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 0.065
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.065
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.01
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.158
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.387
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.013
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.114
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": -0.002
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.047
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.025
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.002
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": -0.018
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": -0.042
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": -0.077
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": -0.097
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": -0.075
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": -0.079
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": -0.085
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": -0.097
+   }
+  ],
+  "provision_m": [
+   {
+    "quarter": "Q2 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   }
+  ],
+  "noninterest_expense_m": [
+   {
+    "quarter": "Q2 2020",
+    "value": 0.25
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 0.254
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.254
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.256
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.254
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.262
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.26
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.267
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.268
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.267
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.268
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.256
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.252
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.249
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.258
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.274
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.264
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.256
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.259
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.274
+   }
+  ],
+  "net_worth_ratio": [
+   {
+    "quarter": "Q2 2020",
+    "value": 7.04
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 7.16
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 7.02
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 7.04
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 7.11
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 8.26
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 8.03
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 8.12
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 8.32
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 8.44
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 8.67
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 8.63
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 8.77
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 9.31
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 9.3
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 9.06
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 9.19
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 9.08
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 8.95
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 9.01
+   }
+  ],
+  "net_worth_m": [
+   {
+    "quarter": "Q2 2020",
+    "value": 3.634
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 3.699
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 3.764
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 3.774
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 3.932
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 4.319
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 4.332
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 4.446
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 4.444
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 4.491
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 4.516
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 4.517
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 4.499
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 4.615
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 4.538
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 4.441
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 4.339
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 4.261
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 4.175
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 4.415
+   }
+  ],
+  "assets_m": [
+   {
+    "quarter": "Q2 2020",
+    "value": 51.58
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 51.653
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 53.592
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 53.646
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 55.334
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 52.26
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 53.968
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 54.783
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 53.446
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 53.18
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 52.1
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 52.32
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 51.328
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 49.544
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 48.783
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 49.022
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 47.218
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 46.898
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 46.67
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 49.022
+   }
+  ],
+  "loans_m": [
+   {
+    "quarter": "Q2 2020",
+    "value": 37.7
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 34.514
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 35.046
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 36.148
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 36.793
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 37.824
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 36.936
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 37.038
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 41.474
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 44.302
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 43.481
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 43.073
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 41.93
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 40.902
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 40.926
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 41.024
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 40.677
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 39.662
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 39.313
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 41.024
+   }
+  ],
+  "shares_m": [
+   {
+    "quarter": "Q2 2020",
+    "value": 47.584
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 47.774
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 49.653
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 49.756
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 51.273
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 47.828
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 49.508
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 50.228
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 48.892
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 48.57
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 47.395
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 47.554
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 46.447
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 44.759
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 44.046
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 44.355
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 42.628
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 42.659
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 42.571
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 44.355
+   }
+  ],
+  "cash_m": [
+   {
+    "quarter": "Q2 2020",
+    "value": 8.809
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 12.163
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 13.477
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 12.558
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 13.376
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 9.574
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 12.379
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 15.924
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 10.22
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 7.166
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 6.899
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 7.456
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 6.864
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 6.758
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 5.986
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 6.017
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 4.629
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 5.363
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 5.54
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 6.017
+   }
+  ],
+  "nonmember_m": [
+   {
+    "quarter": "Q2 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   }
+  ],
+  "borrowings_m": [
+   {
+    "quarter": "Q2 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   }
+  ],
+  "members": [
+   {
+    "quarter": "Q2 2020",
+    "value": 1550
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 1547
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 1516
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 1501
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 1497
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 1468
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 1463
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 1458
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 1440
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 1442
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 1436
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 1434
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 1438
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 1447
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 1449
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 1416
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 1435
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 1442
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 1448
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 1416
+   }
+  ]
+ },
+ "facts": {
+  "first_quarter": "Q2 2020",
+  "last_quarter": "Q1 2025",
+  "n_quarters": 20,
+  "texas_first": 0.22,
+  "texas_last": 0.0,
+  "delinquent_first_m": 0.008,
+  "delinquent_last_m": 0.0,
+  "allowance_first_m": 0.186,
+  "allowance_last_m": 0.16,
+  "coverage_first": 2230.54,
+  "coverage_last": 749.45,
+  "delinquency_rate_first": 0.02,
+  "delinquency_rate_last": 0.0,
+  "nim_first": 1.43,
+  "nim_last": 1.19,
+  "cof_first": 1.5,
+  "cof_last": 2.75,
+  "yield_first": 2.81,
+  "yield_last": 3.68,
+  "checking_first": 8.11,
+  "checking_last": 14.34,
+  "outside_first": 0.0,
+  "outside_last": 0.0,
+  "nwr_first": 7.04,
+  "nwr_last": 9.01,
+  "net_worth_first_m": 3.634,
+  "net_worth_last_m": 4.415,
+  "assets_first_m": 51.58,
+  "assets_last_m": 49.022,
+  "loans_first_m": 37.7,
+  "loans_last_m": 41.024,
+  "shares_first_m": 47.584,
+  "shares_last_m": 44.355,
+  "cash_first_m": 8.809,
+  "cash_last_m": 6.017,
+  "nonmember_first_m": 0.0,
+  "nonmember_last_m": 0.0,
+  "borrowings_first_m": 0.0,
+  "borrowings_last_m": 0.0,
+  "members_first": 1550,
+  "members_last": 1416,
+  "texas_peak": 2.98,
+  "texas_peak_quarter": "Q4 2021",
+  "outside_peak": 0.0,
+  "outside_peak_quarter": "Q4 2024",
+  "nwr_peak": 9.31,
+  "nwr_peak_quarter": "Q3 2023",
+  "assets_peak_m": 55.334,
+  "assets_peak_quarter": "Q2 2021",
+  "cash_peak_m": 15.924,
+  "cash_peak_quarter": "Q1 2022",
+  "texas_cross_100": null,
+  "texas_last_defined_quarter": "Q1 2025",
+  "worst_quarter": "Q1 2024",
+  "worst_net_income_m": -0.097,
+  "cum_net_income_m": 0.325,
+  "before_worst_quarter": "Q4 2023",
+  "expense_worst_m": 0.274,
+  "expense_before_m": 0.258,
+  "cash_before_m": 5.986,
+  "cash_worst_m": 6.017,
+  "cash_drop_m": -0.031,
+  "loans_before_m": 40.926,
+  "loans_worst_m": 41.024,
+  "assets_before_m": 48.783,
+  "assets_worst_m": 49.022,
+  "nwr_before": 9.3,
+  "nwr_worst": 9.06,
+  "net_worth_before_m": 4.538,
+  "net_worth_worst_m": 4.441,
+  "delinquency_rate_before": 0.06,
+  "texas_before": 0.56,
+  "outside_before": 0.0,
+  "nonmember_before_m": 0.0,
+  "members_before": 1449,
+  "loss_quarters": 9,
+  "profit_quarters_before_worst": 11,
+  "closed": "2025-04-30",
+  "est_loss_m": 8.44,
+  "ncua_assets_m": 46.67,
+  "acquirer": null,
+  "kind": "closure",
+  "loss_to_assets": 0.17,
+  "tom_label": "single employer group, manufacturing",
+  "year_opened": "1948",
+  "quarters_well": 20,
+  "nwr_first_below7": null,
+  "nwr_first_below2": null,
+  "nwr_min": 7.02,
+  "top_loan_label": "first mortgages",
+  "top_loan_share": 81.5,
+  "indirect_share_before": 0.0,
+  "participation_share_before": 0.0,
+  "loans_mix_total_m": 40.926,
+  "fund_assets_m": 24400,
+  "fund_q3_losses_m": 106.9,
+  "fund_ytd_losses_m": 119,
+  "fund_ytd_failures": 8,
+  "fund_q3_net_income_m": 120,
+  "year_failures": 9,
+  "year_losses_m": 19.894,
+  "merger_count": 8,
+  "merger_cost_m": 7.478,
+  "loss_share_of_fund": 0.03
+ },
+ "lenses": {
+  "fom": {
+   "tom_code": "15",
+   "tom_label": "single employer group, manufacturing",
+   "low_income": false,
+   "mdi": false,
+   "year_opened": "1948"
+  },
+  "loan_mix_before": {
+   "total_m": 40.926,
+   "rows": [
+    {
+     "label": "First mortgages",
+     "m": 33.359,
+     "share": 81.5
+    },
+    {
+     "label": "Vehicle",
+     "m": 2.875,
+     "share": 7.0
+    },
+    {
+     "label": "Other real estate",
+     "m": 2.391,
+     "share": 5.8
+    },
+    {
+     "label": "Student",
+     "m": 1.149,
+     "share": 2.8
+    },
+    {
+     "label": "Credit cards",
+     "m": 0.993,
+     "share": 2.4
+    },
+    {
+     "label": "Other unsecured",
+     "m": 0.159,
+     "share": 0.4
+    }
+   ],
+   "indirect_share": 0.0,
+   "participation_share": 0.0,
+   "quarter": "Q4 2023"
+  },
+  "loan_mix_first": {
+   "total_m": 37.7,
+   "rows": [
+    {
+     "label": "First mortgages",
+     "m": 30.101,
+     "share": 79.8
+    },
+    {
+     "label": "Other real estate",
+     "m": 2.761,
+     "share": 7.3
+    },
+    {
+     "label": "Student",
+     "m": 2.307,
+     "share": 6.1
+    },
+    {
+     "label": "Vehicle",
+     "m": 1.247,
+     "share": 3.3
+    },
+    {
+     "label": "Credit cards",
+     "m": 0.971,
+     "share": 2.6
+    },
+    {
+     "label": "Other unsecured",
+     "m": 0.314,
+     "share": 0.8
+    }
+   ],
+   "indirect_share": 0.0,
+   "participation_share": 0.0,
+   "quarter": "Q2 2020"
+  },
+  "net_worth": [
+   {
+    "quarter": "Q2 2020",
+    "value": 7.04
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 7.16
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 7.02
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 7.04
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 7.11
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 8.26
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 8.03
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 8.12
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 8.32
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 8.44
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 8.67
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 8.63
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 8.77
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 9.31
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 9.3
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 9.06
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 9.19
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 9.08
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 8.95
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 9.01
+   }
+  ],
+  "fund": {
+   "as_of": "Q3 2026",
+   "total_assets_m": 24400,
+   "q3_losses_m": 106.9,
+   "q3_failures": 2,
+   "ytd_failures": 8,
+   "ytd_losses_m": 119,
+   "q3_net_income_m": 120,
+   "normal_operating_level": "1.33%",
+   "premium_floor": "1.20%",
+   "url": "https://ncua.gov/newsroom/press-release/2026/ncua-board-briefed-2027-2028-budget-share-insurance-fund-regulatory-updates-and-agency",
+   "url_equity": "https://ncua.gov/support-services/share-insurance-fund/equity-ratio-normal-operating-level/projecting-equity-ratio"
+  },
+  "mergers": [
+   {
+    "credit_union": "WeDevelopment Federal Credit Union",
+    "closed": "2026-09-01",
+    "acquirer": "CommunityAmerica Federal Credit Union",
+    "cost_m": null,
+    "source": "https://ncua.gov/newsroom/press-release/2026/wedevelopment-federal-credit-union-merges-communityamerica-federal-credit-union"
+   },
+   {
+    "credit_union": "Beverly Hills City Employees Federal Credit Union",
+    "closed": "2026-06-01",
+    "acquirer": "Nuvision Federal Credit Union",
+    "cost_m": null,
+    "source": "https://ncua.gov/newsroom/press-release/2026/beverly-hills-city-employees-federal-credit-union-merges-nuvision-federal-credit-union"
+   },
+   {
+    "credit_union": "Noteworthy Federal Credit Union",
+    "closed": "2026-04-21",
+    "acquirer": "Cardinal Credit Union",
+    "cost_m": 0.275,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf"
+   },
+   {
+    "credit_union": "North Bay Credit Union",
+    "closed": "2026-03-02",
+    "acquirer": "Alero Financial Credit Union",
+    "cost_m": 4.24,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Teamsters Local 92 Federal Credit Union",
+    "closed": "2025-12-29",
+    "acquirer": "Seven Seventeen Credit Union",
+    "cost_m": 0.787,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Team Financial Federal Credit Union",
+    "closed": "2025-12-23",
+    "acquirer": "Cy-Fair Federal Credit Union",
+    "cost_m": 0.699,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Eastern Kentucky Federal Credit Union",
+    "closed": "2025-06-05",
+    "acquirer": "Commonwealth Federal Credit Union",
+    "cost_m": 1.472,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-september-2025.pdf"
+   },
+   {
+    "credit_union": "Total Community Action Federal Credit Union",
+    "closed": "2025-03-18",
+    "acquirer": "New Orleans Firemen's Federal Credit Union",
+    "cost_m": 0.00537985,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2025.pdf"
+   }
+  ]
+ },
+ "checks": [
+  {
+   "id": "quarters",
+   "status": "info",
+   "detail": "20 quarters of 5300 call reports."
+  },
+  {
+   "id": "net_worth_ratio",
+   "status": "info",
+   "detail": "Computed net worth ratio matches the ratio filed every quarter."
+  },
+  {
+   "id": "assets_two_sources",
+   "status": "info",
+   "detail": "Total assets: about $47 million in the NCUA announcement, $49.0 million in the Q1 2025 call report."
+  }
+ ],
+ "sources": [
+  {
+   "label": "NCUA 5300 call report data, Q2 2020 to Q1 2025",
+   "url": "https://ncua.gov/analysis/credit-union-corporate-call-report-data/quarterly-data"
+  },
+  {
+   "label": "NCUA announcement",
+   "url": "https://ncua.gov/newsroom/press-release/2025/unilever-federal-credit-union-closes"
+  },
+  {
+   "label": "NCUA Office of Inspector General semiannual report",
+   "url": "https://ncua.gov/files/oig/semiannual-report-congress-september-2025.pdf"
+  }
+ ]
+}

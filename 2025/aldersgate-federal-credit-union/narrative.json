@@ -1,0 +1,152 @@
+{
+  "title": "How Aldersgate Federal Credit Union failed",
+  "headline": "Aldersgate Federal Credit Union's CU Texas ratio passed the 100% warning line in {texas_cross_100}, and its net worth ratio fell to {nwr_last:pct1} before the NCUA closed it.",
+  "dek": "The NCUA liquidated Aldersgate Federal Credit Union of Marion, Illinois on {closed:date}. The inspector general says management's fraud across several loans and share accounts left it insolvent. The NCUA's inspector general estimates an {est_loss_m:usd} loss to the Share Insurance Fund.",
+  "sections": {
+    "texas": {
+      "p": "The CU Texas ratio rose from {texas_first:pct1} in {first_quarter} past the 100% warning line in {texas_cross_100}, and peaked at {texas_peak:pct1} in {texas_peak_quarter}."
+    },
+    "credit": {
+      "h2": "Late loans rose to {delinquency_rate_last:pct1} of the loan book",
+      "p": "Loans two or more months delinquent went from {delinquent_first_m:usdk} to {delinquent_last_m:usd}, or from {delinquency_rate_first:pct1} to {delinquency_rate_last:pct1} of loans. Reserves covered {coverage_last:pct0} of them at the end. The loan book went from {loans_first_m:usd} to {loans_last_m:usd}."
+    },
+    "margin": {
+      "h2": "The margin widened from {nim_first:pct2} to {nim_last:pct2}",
+      "p": "Cost of funds went from {cof_first:pct2} to {cof_last:pct2} of shares, deposits and borrowings, and the net interest margin on assets went from {nim_first:pct2} to {nim_last:pct2}. The margin alone does not explain the failure."
+    },
+    "funding": {
+      "h2": "Members' shares funded nearly all of it",
+      "p": "Members' shares went from {shares_first_m:usd} to {shares_last_m:usd}, and membership from {members_first:int} to {members_last:int}. Non-member deposits and borrowings stayed small, at {outside_last:pct1} of funding at the end."
+    },
+    "income": {
+      "h2": "Its worst quarter, {worst_quarter}, brought a {worst_net_income_m:usdabs} loss",
+      "p": "Across the {n_quarters:int} quarters charted it lost a combined {cum_net_income_m:usdabs}. Its worst quarter was {worst_quarter}, a net loss of {worst_net_income_m:usdabs}, after {profit_quarters_before_worst:int} profitable quarters before it."
+    },
+    "capital": {
+      "h2": "The net worth ratio fell from {nwr_peak:pct1} to {nwr_last:pct1}",
+      "p": "The NCUA treats a credit union as well capitalized at a 7% net worth ratio and adequately capitalized at 6%. Aldersgate was at 7% or more in {quarters_well:int} of {n_quarters:int} quarters and first fell below it in {nwr_first_below7}. It fell below 2%, the NCUA's lowest band, in {nwr_first_below2}. Net worth went from {net_worth_first_m:usdk} to {net_worth_last_m:usd}."
+    },
+    "resolution": {
+      "h2": "The estimated loss to the insurance fund is {est_loss_m:usd}",
+      "p": "The NCUA liquidated Aldersgate on {closed:date}. The inspector general puts the estimated loss to the Share Insurance Fund at {est_loss_m:usd}, {loss_to_assets:x} the assets in its last call report. Members kept their insured accounts."
+    }
+  },
+  "annotations": [],
+  "timeline_h2": "How regulators responded",
+  "timeline": [
+    {
+      "date": "2025-07-01",
+      "text": "The NCUA liquidates the credit union.",
+      "url": "https://ncua.gov/newsroom/press-release/2025/aldersgate-federal-credit-union-closes"
+    },
+    {
+      "date": "2025",
+      "text": "The NCUA inspector general reports an estimated loss of {est_loss_m:usd} to the Share Insurance Fund.",
+      "url": "https://ncua.gov/files/oig/semiannual-report-congress-september-2025.pdf"
+    }
+  ],
+  "notes": [
+    "The estimated loss to the Share Insurance Fund comes from the NCUA inspector general's semiannual report; it can change as the NCUA sells assets."
+  ],
+  "external": {
+    "premium_floor": {
+      "value": "1.20%",
+      "label": "Equity ratio below which the NCUA must charge a premium or adopt a restoration plan",
+      "url": "https://ncua.gov/support-services/share-insurance-fund/equity-ratio-normal-operating-level/projecting-equity-ratio"
+    }
+  },
+  "lenses_h2": "Credit union measures",
+  "lenses_intro": "Six measures that matter for credit unions in particular. The tag on each says how well sourced it is here.",
+  "lenses": [
+    {
+      "key": "nwr",
+      "widget": "nwr",
+      "trust": "Call report, checked against the filed ratio",
+      "h3": "Net worth ratio over time",
+      "p": "Credit unions build capital only from retained earnings, so the net worth ratio is their core health measure. Aldersgate was well capitalized, at 7% or more, in {quarters_well:int} of {n_quarters:int} quarters, first fell below 7% in {nwr_first_below7}, fell below 2%, the NCUA's lowest band, in {nwr_first_below2}, and bottomed at {nwr_min:pct1}.",
+      "sources": [
+        {
+          "label": "NCUA 5300 call reports",
+          "url": "https://ncua.gov/analysis/credit-union-corporate-call-report-data/quarterly-data"
+        },
+        {
+          "label": "NCUA prompt corrective action bands",
+          "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/net-worth-ratio-plan-and-prompt-corrective-action-resources/prompt-corrective-action-faqs"
+        }
+      ]
+    },
+    {
+      "key": "fraud",
+      "widget": null,
+      "trust": "Inspector general finding",
+      "h3": "Fraud or insider misconduct: named by the inspector general",
+      "p": "The inspector general says Aldersgate failed because of management's fraudulent activity involving several loans and share accounts. The NCUA liquidated it for insolvency. We have not found court records on the people involved.",
+      "sources": [
+        {
+          "label": "NCUA inspector general",
+          "url": "https://ncua.gov/files/oig/semiannual-report-congress-september-2025.pdf"
+        }
+      ]
+    },
+    {
+      "key": "fom",
+      "widget": "fom",
+      "trust": "Call report codes; code meanings from one outside source",
+      "h3": "Field of membership: who could join",
+      "p": "The call report codes Aldersgate as a {tom_label} credit union, chartered in {year_opened}. Call reports do not say how many members come from one employer or town, so a true concentration figure is not available.",
+      "sources": [
+        {
+          "label": "NCUA 5300 call reports",
+          "url": "https://ncua.gov/analysis/credit-union-corporate-call-report-data/quarterly-data"
+        },
+        {
+          "label": "Callahan, meaning of the membership codes",
+          "url": "https://callahan-associates-inc.helpscoutdocs.com/article/292-understanding-tom-codes"
+        }
+      ]
+    },
+    {
+      "key": "fund",
+      "widget": "fund",
+      "trust": "Inspector general estimate plus NCUA briefing",
+      "h3": "Cost to the credit unions' own insurance fund",
+      "p": "Losses come out of the National Credit Union Share Insurance Fund, which insured credit unions fund themselves. The estimated {est_loss_m:usd} loss is {loss_share_of_fund:pct2} of the fund's {fund_assets_m:usd} in assets. The {year_failures:int} failures in 2025 listed here cost the fund an estimated {year_losses_m:usd} in all. If the fund's equity ratio falls below {ext.premium_floor}, the NCUA must charge every insured credit union a premium or adopt a restoration plan.",
+      "sources": [
+        {
+          "label": "NCUA Board briefing, Dec 17, 2026",
+          "url": "https://ncua.gov/newsroom/press-release/2026/ncua-board-briefed-2027-2028-budget-share-insurance-fund-regulatory-updates-and-agency"
+        },
+        {
+          "label": "NCUA, projecting the equity ratio",
+          "url": "https://ncua.gov/support-services/share-insurance-fund/equity-ratio-normal-operating-level/projecting-equity-ratio"
+        }
+      ]
+    },
+    {
+      "key": "mergers",
+      "widget": "mergers",
+      "trust": "Inspector general estimates; one source each",
+      "h3": "Forced mergers and what the NCUA paid",
+      "p": "Aldersgate was liquidated, not merged. Forced mergers are easy to miss because the credit union simply disappears into another. The NCUA and its inspector general list {merger_count:int} in 2025 and 2026, and the ones with a published cost come to {merger_cost_m:usd}.",
+      "sources": [
+        {
+          "label": "NCUA inspector general semiannual reports",
+          "url": "https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf"
+        }
+      ]
+    },
+    {
+      "key": "loans",
+      "widget": "loans",
+      "trust": "Call report",
+      "h3": "Loan concentration: mostly other unsecured loans",
+      "p": "In {before_worst_quarter}, {top_loan_share:pct0} of its {loans_mix_total_m:usd} in loans were other unsecured loans. Indirect loans made through dealers were {indirect_share_before:pct0} of the book, and loans bought from other lenders {participation_share_before:pct0}. It reported little or no business lending.",
+      "sources": [
+        {
+          "label": "NCUA 5300 call reports",
+          "url": "https://ncua.gov/analysis/credit-union-corporate-call-report-data/quarterly-data"
+        }
+      ]
+    }
+  ]
+}

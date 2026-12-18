@@ -1,0 +1,4209 @@
+{
+ "generated": "2026-12-18T01:57:19+00:00",
+ "basis": "NCUA 5300 call report, whole dollars as filed; shown in $ millions",
+ "credit_union": {
+  "name": "Beverly Hills City Employees Federal Credit Union",
+  "charter": 9823,
+  "city": "Beverly Hills",
+  "state": "CA",
+  "name_in_call_report": "BEVERLY HILLS CITY EMPLOYEES"
+ },
+ "failure": {
+  "credit_union": "Beverly Hills City Employees Federal Credit Union",
+  "charter": 9823,
+  "city": "Beverly Hills",
+  "state": "CA",
+  "closed": "2026-06-01",
+  "kind": "merger",
+  "slug": "beverly-hills-city-employees-federal-credit-union",
+  "last_call_report": "2026-03",
+  "est_loss_m": null,
+  "assets_m": 14.9,
+  "cause": "Unsafe and unsound practices; conserved January 22, 2026",
+  "source": "https://ncua.gov/newsroom/press-release/2026/beverly-hills-city-employees-federal-credit-union-merges-nuvision-federal-credit-union",
+  "source2": "https://ncua.gov/newsroom/press-release/2026/beverly-hills-city-employees-federal-credit-union-conserved",
+  "ncua_confirmed": true,
+  "acquirer": "Nuvision Federal Credit Union"
+ },
+ "prior_period": "2021-03",
+ "prior_raw": {
+  "name": "BEVERLY HILLS CITY EMPLOYEES",
+  "city": "BEVERLY HILLS",
+  "state": "CA",
+  "cu_type": "1",
+  "tom_code": "36",
+  "limited_inc": "0",
+  "year_opened": "1954",
+  "ACCT_010": 22565569.0,
+  "ACCT_018": 19569965.0,
+  "ACCT_025B": 7198543.0,
+  "ACCT_041B": 96853.0,
+  "ACCT_719": 81545.0,
+  "ACCT_671": 166816.0,
+  "ACCT_300": 0.0,
+  "ACCT_550": 0.0,
+  "ACCT_551": 1116.0,
+  "ACCT_083": 1596.0,
+  "ACCT_860C": 0.0,
+  "ACCT_880": 0.0,
+  "ACCT_902": 3690199.0,
+  "ACCT_068": 0.0,
+  "ACCT_703": 1823189.0,
+  "ACCT_400A": 0.0,
+  "ACCT_997": 2879917.0,
+  "ACCT_998": 1276.0,
+  "ACCT_115": 179557.0,
+  "ACCT_350": 15561.0,
+  "ACCT_117": 13418.0,
+  "ACCT_661A": 10598.0,
+  "ACCT_798A": 0.0,
+  "ACCT_730A": 290.0,
+  "ACCT_730B": 4919066.0,
+  "ACCT_385": 667421.0,
+  "ACCT_370": 1443884.0,
+  "ACCT_396": 575978.0,
+  "ACCT_397": 900292.0,
+  "ACCT_618A": 0.0,
+  "ACCT_619": 0.0,
+  "ACCT_009D2": 0.0,
+  "ACCT_397A": 0.0,
+  "ACCT_698A": 0.0,
+  "ACCT_703A": 1493431.0,
+  "ACCT_386A": 1644606.0,
+  "ACCT_386B": 0.0,
+  "ACCT_400T1": 0.0,
+  "ACCT_AS0048": 0.0,
+  "ACCT_IS0017": 0.0
+ },
+ "quarters": [
+  {
+   "quarter": "Q2 2021",
+   "period": "2021-06",
+   "prev_period": "2021-03",
+   "raw": {
+    "name": "BEVERLY HILLS CITY EMPLOYEES",
+    "city": "BEVERLY HILLS",
+    "state": "CA",
+    "cu_type": "1",
+    "tom_code": "36",
+    "limited_inc": "0",
+    "year_opened": "1954",
+    "ACCT_010": 22659522.0,
+    "ACCT_018": 19590046.0,
+    "ACCT_025B": 7401793.0,
+    "ACCT_041B": 93713.0,
+    "ACCT_719": 81916.0,
+    "ACCT_671": 318963.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 1487.0,
+    "ACCT_083": 3.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 3678583.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 2029923.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 2878080.0,
+    "ACCT_998": 1270.1415,
+    "ACCT_115": 324115.0,
+    "ACCT_350": 26158.0,
+    "ACCT_117": 29767.0,
+    "ACCT_661A": 8761.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 13215.0,
+    "ACCT_730B": 5028362.0,
+    "ACCT_385": 600229.0,
+    "ACCT_370": 1691583.0,
+    "ACCT_396": 602165.0,
+    "ACCT_397": 838872.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 1726093.0,
+    "ACCT_386A": 1524282.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 144558.0,
+    "ACCT_350": 10597.0,
+    "ACCT_117": 16349.0,
+    "ACCT_671": 152147.0,
+    "ACCT_661A": -1837.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 371.0
+   },
+   "metrics": {
+    "texas_ratio": 3.17,
+    "delinquent_m": 0.094,
+    "allowance_m": 0.082,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 87.41,
+    "delinquency_rate": 1.27,
+    "nim": 2.37,
+    "cost_of_funds": 0.22,
+    "asset_yield": 2.56,
+    "checking_share": 18.78,
+    "outside_share": 0.0,
+    "net_income_m": -0.002,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.152,
+    "net_worth_ratio": 12.7,
+    "net_worth_m": 2.878,
+    "assets_m": 22.66,
+    "loans_m": 7.402,
+    "shares_m": 19.59,
+    "cash_m": 5.042,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 3
+   }
+  },
+  {
+   "quarter": "Q3 2021",
+   "period": "2021-09",
+   "prev_period": "2021-06",
+   "raw": {
+    "name": "BEVERLY HILLS CITY EMPLOYEES",
+    "city": "BEVERLY HILLS",
+    "state": "CA",
+    "cu_type": "1",
+    "tom_code": "36",
+    "limited_inc": "0",
+    "year_opened": "1954",
+    "ACCT_010": 22921529.0,
+    "ACCT_018": 19899232.0,
+    "ACCT_025B": 7398032.0,
+    "ACCT_041B": 103494.0,
+    "ACCT_719": 82261.0,
+    "ACCT_671": 474773.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 1832.0,
+    "ACCT_083": 1536.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 3872959.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 2001679.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 2860541.0,
+    "ACCT_998": 1247.9713,
+    "ACCT_115": 451388.0,
+    "ACCT_350": 32245.0,
+    "ACCT_117": 46854.0,
+    "ACCT_661A": -8776.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 1370.0,
+    "ACCT_730B": 4961708.0,
+    "ACCT_385": 564104.0,
+    "ACCT_370": 1889620.0,
+    "ACCT_396": 568212.0,
+    "ACCT_397": 865867.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 1702061.0,
+    "ACCT_386A": 1385056.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 127273.0,
+    "ACCT_350": 6087.0,
+    "ACCT_117": 17087.0,
+    "ACCT_671": 155810.0,
+    "ACCT_661A": -17537.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 345.0
+   },
+   "metrics": {
+    "texas_ratio": 3.52,
+    "delinquent_m": 0.103,
+    "allowance_m": 0.082,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 79.48,
+    "delinquency_rate": 1.4,
+    "nim": 2.13,
+    "cost_of_funds": 0.12,
+    "asset_yield": 2.23,
+    "checking_share": 19.46,
+    "outside_share": 0.0,
+    "net_income_m": -0.018,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.156,
+    "net_worth_ratio": 12.48,
+    "net_worth_m": 2.861,
+    "assets_m": 22.922,
+    "loans_m": 7.398,
+    "shares_m": 19.899,
+    "cash_m": 4.963,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1536
+   }
+  },
+  {
+   "quarter": "Q4 2021",
+   "period": "2021-12",
+   "prev_period": "2021-09",
+   "raw": {
+    "name": "BEVERLY HILLS CITY EMPLOYEES",
+    "city": "BEVERLY HILLS",
+    "state": "CA",
+    "cu_type": "1",
+    "tom_code": "36",
+    "limited_inc": "0",
+    "year_opened": "1954",
+    "ACCT_010": 22848140.0,
+    "ACCT_018": 19871534.0,
+    "ACCT_025B": 7188198.0,
+    "ACCT_041B": 134068.0,
+    "ACCT_719": 82806.0,
+    "ACCT_671": 648707.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 2376.0,
+    "ACCT_083": 1532.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 4086763.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 1978057.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 2825431.0,
+    "ACCT_998": 1236.6131,
+    "ACCT_115": 581409.0,
+    "ACCT_350": 39348.0,
+    "ACCT_117": 62759.0,
+    "ACCT_661A": -43887.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 6940.0,
+    "ACCT_730B": 5118992.0,
+    "ACCT_385": 498249.0,
+    "ACCT_370": 1861619.0,
+    "ACCT_396": 572758.0,
+    "ACCT_397": 848926.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 1675293.0,
+    "ACCT_386A": 1324179.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 130021.0,
+    "ACCT_350": 7103.0,
+    "ACCT_117": 15905.0,
+    "ACCT_671": 173934.0,
+    "ACCT_661A": -35111.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 544.0
+   },
+   "metrics": {
+    "texas_ratio": 4.61,
+    "delinquent_m": 0.134,
+    "allowance_m": 0.083,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 61.76,
+    "delinquency_rate": 1.87,
+    "nim": 2.15,
+    "cost_of_funds": 0.14,
+    "asset_yield": 2.27,
+    "checking_share": 20.57,
+    "outside_share": 0.0,
+    "net_income_m": -0.035,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.174,
+    "net_worth_ratio": 12.37,
+    "net_worth_m": 2.825,
+    "assets_m": 22.848,
+    "loans_m": 7.188,
+    "shares_m": 19.872,
+    "cash_m": 5.126,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1532
+   }
+  },
+  {
+   "quarter": "Q1 2022",
+   "period": "2022-03",
+   "prev_period": "2021-12",
+   "raw": {
+    "name": "BEVERLY HILLS CITY EMPLOYEES",
+    "city": "BEVERLY HILLS",
+    "state": "CA",
+    "cu_type": "1",
+    "tom_code": "36",
+    "limited_inc": "0",
+    "ismdi": "0",
+    "year_opened": "1954",
+    "ACCT_010": 23162898.0,
+    "ACCT_018": 20329320.0,
+    "ACCT_025B": 6999649.0,
+    "ACCT_041B": 110690.0,
+    "ACCT_719": 70857.0,
+    "ACCT_671": 176259.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 11949.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 1532.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 3890883.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 2798786.0,
+    "ACCT_998": 1208.0,
+    "ACCT_115": 139833.0,
+    "ACCT_350": 6539.0,
+    "ACCT_117": 16319.0,
+    "ACCT_661A": -26646.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 17370.0,
+    "ACCT_730B": 4958872.0,
+    "ACCT_385": 453158.0,
+    "ACCT_370": 1759032.0,
+    "ACCT_396": 531821.0,
+    "ACCT_397": 867229.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 1945067.0,
+    "ACCT_386A": 1036423.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 13086242.0,
+    "ACCT_AS0013": 2790413.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 139833.0,
+    "ACCT_350": 6539.0,
+    "ACCT_117": 16319.0,
+    "ACCT_671": 176259.0,
+    "ACCT_661A": -26646.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 11949.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 3.86,
+    "delinquent_m": 0.111,
+    "allowance_m": 0.071,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 64.01,
+    "delinquency_rate": 1.58,
+    "nim": 2.32,
+    "cost_of_funds": 0.13,
+    "asset_yield": 2.43,
+    "checking_share": 19.14,
+    "outside_share": 0.0,
+    "net_income_m": -0.027,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.176,
+    "net_worth_ratio": 12.08,
+    "net_worth_m": 2.799,
+    "assets_m": 23.163,
+    "loans_m": 7.0,
+    "shares_m": 20.329,
+    "cash_m": 13.086,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1532
+   }
+  },
+  {
+   "quarter": "Q2 2022",
+   "period": "2022-06",
+   "prev_period": "2022-03",
+   "raw": {
+    "name": "BEVERLY HILLS CITY EMPLOYEES",
+    "city": "BEVERLY HILLS",
+    "state": "CA",
+    "cu_type": "1",
+    "tom_code": "36",
+    "limited_inc": "0",
+    "ismdi": "0",
+    "year_opened": "1954",
+    "ACCT_010": 22239206.0,
+    "ACCT_018": 19600242.0,
+    "ACCT_025B": 6979442.0,
+    "ACCT_041B": 138769.0,
+    "ACCT_719": 64142.0,
+    "ACCT_671": 326555.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 18665.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 1525.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 3626390.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 2800932.0,
+    "ACCT_998": 1259.0,
+    "ACCT_115": 285807.0,
+    "ACCT_350": 13272.0,
+    "ACCT_117": 29516.0,
+    "ACCT_661A": -24504.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 290.0,
+    "ACCT_730B": 2693038.0,
+    "ACCT_385": 434548.0,
+    "ACCT_370": 1761409.0,
+    "ACCT_396": 557601.0,
+    "ACCT_397": 808061.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 1620144.0,
+    "ACCT_386A": 1429185.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 12243328.0,
+    "ACCT_AS0013": 2710862.0,
+    "ACCT_AS0032": 81884.0
+   },
+   "flows": {
+    "ACCT_115": 145974.0,
+    "ACCT_350": 6733.0,
+    "ACCT_117": 13197.0,
+    "ACCT_671": 150296.0,
+    "ACCT_661A": 2142.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 6716.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 4.99,
+    "delinquent_m": 0.139,
+    "allowance_m": 0.064,
+    "intangibles_m": 0.082,
+    "reserve_coverage": 46.22,
+    "delinquency_rate": 1.99,
+    "nim": 2.45,
+    "cost_of_funds": 0.13,
+    "asset_yield": 2.57,
+    "checking_share": 18.5,
+    "outside_share": 0.0,
+    "net_income_m": 0.002,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.15,
+    "net_worth_ratio": 12.59,
+    "net_worth_m": 2.801,
+    "assets_m": 22.239,
+    "loans_m": 6.979,
+    "shares_m": 19.6,
+    "cash_m": 12.243,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1525
+   }
+  },
+  {
+   "quarter": "Q3 2022",
+   "period": "2022-09",
+   "prev_period": "2022-06",
+   "raw": {
+    "name": "BEVERLY HILLS CITY EMPLOYEES",
+    "city": "BEVERLY HILLS",
+    "state": "CA",
+    "cu_type": "1",
+    "tom_code": "36",
+    "limited_inc": "0",
+    "ismdi": "0",
+    "year_opened": "1954",
+    "ACCT_010": 22376067.0,
+    "ACCT_018": 19818527.0,
+    "ACCT_025B": 6955508.0,
+    "ACCT_041B": 130799.0,
+    "ACCT_719": 64319.0,
+    "ACCT_671": 484659.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 18664.0,
+    "ACCT_551": 80.0,
+    "ACCT_083": 1326.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 4234425.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 2814902.0,
+    "ACCT_998": 1258.0,
+    "ACCT_115": 444882.0,
+    "ACCT_350": 18994.0,
+    "ACCT_117": 48238.0,
+    "ACCT_661A": -10533.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 9390.0,
+    "ACCT_730B": 2725160.0,
+    "ACCT_385": 484468.0,
+    "ACCT_370": 1680790.0,
+    "ACCT_396": 574499.0,
+    "ACCT_397": 828889.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 1886293.0,
+    "ACCT_386A": 1145153.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 12617550.0,
+    "ACCT_AS0013": 2518971.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 159075.0,
+    "ACCT_350": 5722.0,
+    "ACCT_117": 18722.0,
+    "ACCT_671": 158104.0,
+    "ACCT_661A": 13971.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": -1.0,
+    "ACCT_551": 80.0
+   },
+   "metrics": {
+    "texas_ratio": 4.54,
+    "delinquent_m": 0.131,
+    "allowance_m": 0.064,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 49.17,
+    "delinquency_rate": 1.88,
+    "nim": 2.75,
+    "cost_of_funds": 0.12,
+    "asset_yield": 2.85,
+    "checking_share": 21.37,
+    "outside_share": 0.0,
+    "net_income_m": 0.014,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.158,
+    "net_worth_ratio": 12.58,
+    "net_worth_m": 2.815,
+    "assets_m": 22.376,
+    "loans_m": 6.956,
+    "shares_m": 19.819,
+    "cash_m": 12.618,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1326
+   }
+  },
+  {
+   "quarter": "Q4 2022",
+   "period": "2022-12",
+   "prev_period": "2022-09",
+   "raw": {
+    "name": "BEVERLY HILLS CITY EMPLOYEES",
+    "city": "BEVERLY HILLS",
+    "state": "CA",
+    "cu_type": "1",
+    "tom_code": "36",
+    "limited_inc": "0",
+    "ismdi": "0",
+    "year_opened": "1954",
+    "ACCT_010": 21258838.0,
+    "ACCT_018": 18829135.0,
+    "ACCT_025B": 7019447.0,
+    "ACCT_041B": 120139.0,
+    "ACCT_719": 90000.0,
+    "ACCT_671": 628927.0,
+    "ACCT_300": 66506.0,
+    "ACCT_550": 59590.0,
+    "ACCT_551": 277.0,
+    "ACCT_083": 1336.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 3530032.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 2777277.0,
+    "ACCT_998": 1306.0,
+    "ACCT_115": 611821.0,
+    "ACCT_350": 24811.0,
+    "ACCT_117": 60264.0,
+    "ACCT_661A": -48159.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 90.0,
+    "ACCT_730B": 1168892.0,
+    "ACCT_385": 621521.0,
+    "ACCT_370": 1554062.0,
+    "ACCT_396": 611553.0,
+    "ACCT_397": 818846.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 1858586.0,
+    "ACCT_386A": 1193063.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 11331982.0,
+    "ACCT_AS0013": 2601371.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 166939.0,
+    "ACCT_350": 5817.0,
+    "ACCT_117": 12026.0,
+    "ACCT_671": 144268.0,
+    "ACCT_661A": -37626.0,
+    "ACCT_300": 66506.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 40926.0,
+    "ACCT_551": 197.0
+   },
+   "metrics": {
+    "texas_ratio": 4.19,
+    "delinquent_m": 0.12,
+    "allowance_m": 0.09,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 74.91,
+    "delinquency_rate": 1.71,
+    "nim": 2.95,
+    "cost_of_funds": 0.12,
+    "asset_yield": 3.06,
+    "checking_share": 18.75,
+    "outside_share": 0.0,
+    "net_income_m": -0.038,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.144,
+    "net_worth_ratio": 13.06,
+    "net_worth_m": 2.777,
+    "assets_m": 21.259,
+    "loans_m": 7.019,
+    "shares_m": 18.829,
+    "cash_m": 11.332,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1336
+   }
+  },
+  {
+   "quarter": "Q1 2023",
+   "period": "2023-03",
+   "prev_period": "2022-12",
+   "raw": {
+    "name": "BEVERLY HILLS CITY EMPLOYEES",
+    "city": "BEVERLY HILLS",
+    "state": "CA",
+    "cu_type": "1",
+    "tom_code": "36",
+    "limited_inc": "0",
+    "ismdi": "0",
+    "year_opened": "1954",
+    "ACCT_010": 21203140.0,
+    "ACCT_018": 18777805.0,
+    "ACCT_025B": 7258588.0,
+    "ACCT_041B": 132453.0,
+    "ACCT_719": 93029.0,
+    "ACCT_671": 183565.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 1111.0,
+    "ACCT_551": 4150.0,
+    "ACCT_083": 1702.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 4650398.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 2770953.0,
+    "ACCT_998": 1307.0,
+    "ACCT_115": 168389.0,
+    "ACCT_350": 4767.0,
+    "ACCT_117": 13620.0,
+    "ACCT_661A": -6323.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 6090.0,
+    "ACCT_730B": 1302881.0,
+    "ACCT_385": 720947.0,
+    "ACCT_370": 1491873.0,
+    "ACCT_396": 594984.0,
+    "ACCT_397": 773151.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 1829380.0,
+    "ACCT_386A": 1478060.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 10995971.0,
+    "ACCT_AS0013": 2653552.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 168389.0,
+    "ACCT_350": 4767.0,
+    "ACCT_117": 13620.0,
+    "ACCT_671": 183565.0,
+    "ACCT_661A": -6323.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 1111.0,
+    "ACCT_551": 4150.0
+   },
+   "metrics": {
+    "texas_ratio": 4.62,
+    "delinquent_m": 0.132,
+    "allowance_m": 0.093,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 70.24,
+    "delinquency_rate": 1.82,
+    "nim": 3.08,
+    "cost_of_funds": 0.1,
+    "asset_yield": 3.17,
+    "checking_share": 24.77,
+    "outside_share": 0.0,
+    "net_income_m": -0.006,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.184,
+    "net_worth_ratio": 13.07,
+    "net_worth_m": 2.771,
+    "assets_m": 21.203,
+    "loans_m": 7.259,
+    "shares_m": 18.778,
+    "cash_m": 10.996,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1702
+   }
+  },
+  {
+   "quarter": "Q2 2023",
+   "period": "2023-06",
+   "prev_period": "2023-03",
+   "raw": {
+    "name": "BEVERLY HILLS CITY EMPLOYEES",
+    "city": "BEVERLY HILLS",
+    "state": "CA",
+    "cu_type": "1",
+    "tom_code": "36",
+    "limited_inc": "0",
+    "ismdi": "0",
+    "year_opened": "1954",
+    "ACCT_010": 20747093.0,
+    "ACCT_018": 18304083.0,
+    "ACCT_025B": 7220362.0,
+    "ACCT_041B": 107894.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 347642.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 8411.0,
+    "ACCT_551": 4175.0,
+    "ACCT_083": 1334.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 4388743.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 2870728.0,
+    "ACCT_998": 1381.0,
+    "ACCT_115": 332920.0,
+    "ACCT_350": 9616.0,
+    "ACCT_117": 117790.0,
+    "ACCT_661A": 52771.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 2485.0,
+    "ACCT_730B": 1176092.0,
+    "ACCT_385": 859740.0,
+    "ACCT_370": 1380638.0,
+    "ACCT_396": 594642.0,
+    "ACCT_397": 859217.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 1558431.0,
+    "ACCT_386A": 1610399.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 126435.0,
+    "ACCT_IS0017": 40681.0,
+    "ACCT_AS0009": 10715577.0,
+    "ACCT_AS0013": 2484861.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 164531.0,
+    "ACCT_350": 4849.0,
+    "ACCT_117": 104170.0,
+    "ACCT_671": 164077.0,
+    "ACCT_661A": 59094.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 40681.0,
+    "ACCT_550": 7300.0,
+    "ACCT_551": 25.0
+   },
+   "metrics": {
+    "texas_ratio": 3.6,
+    "delinquent_m": 0.108,
+    "allowance_m": 0.126,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 117.18,
+    "delinquency_rate": 1.49,
+    "nim": 3.05,
+    "cost_of_funds": 0.1,
+    "asset_yield": 3.14,
+    "checking_share": 23.98,
+    "outside_share": 0.0,
+    "net_income_m": 0.059,
+    "provision_m": 0.041,
+    "noninterest_expense_m": 0.164,
+    "net_worth_ratio": 13.84,
+    "net_worth_m": 2.871,
+    "assets_m": 20.747,
+    "loans_m": 7.22,
+    "shares_m": 18.304,
+    "cash_m": 10.716,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1334
+   }
+  },
+  {
+   "quarter": "Q3 2023",
+   "period": "2023-09",
+   "prev_period": "2023-06",
+   "raw": {
+    "name": "BEVERLY HILLS CITY EMPLOYEES",
+    "city": "BEVERLY HILLS",
+    "state": "CA",
+    "cu_type": "1",
+    "tom_code": "36",
+    "limited_inc": "0",
+    "ismdi": "0",
+    "year_opened": "1954",
+    "ACCT_010": 20493723.0,
+    "ACCT_018": 17505977.0,
+    "ACCT_025B": 7066189.0,
+    "ACCT_041B": 93831.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 529671.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 65354.0,
+    "ACCT_551": 4165.0,
+    "ACCT_083": 1330.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 4241198.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 2875873.0,
+    "ACCT_998": 1401.0,
+    "ACCT_115": 508717.0,
+    "ACCT_350": 14522.0,
+    "ACCT_117": 134072.0,
+    "ACCT_661A": 50778.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 20.0,
+    "ACCT_730B": 1117553.0,
+    "ACCT_385": 848641.0,
+    "ACCT_370": 1296217.0,
+    "ACCT_396": 599257.0,
+    "ACCT_397": 839114.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 1623637.0,
+    "ACCT_386A": 1515312.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 69493.0,
+    "ACCT_IS0017": 47818.0,
+    "ACCT_AS0009": 10160573.0,
+    "ACCT_AS0013": 3007597.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 175797.0,
+    "ACCT_350": 4906.0,
+    "ACCT_117": 16282.0,
+    "ACCT_671": 182029.0,
+    "ACCT_661A": -1993.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 7137.0,
+    "ACCT_550": 56943.0,
+    "ACCT_551": -10.0
+   },
+   "metrics": {
+    "texas_ratio": 3.19,
+    "delinquent_m": 0.094,
+    "allowance_m": 0.069,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 74.06,
+    "delinquency_rate": 1.33,
+    "nim": 3.31,
+    "cost_of_funds": 0.11,
+    "asset_yield": 3.41,
+    "checking_share": 24.23,
+    "outside_share": 0.0,
+    "net_income_m": -0.002,
+    "provision_m": 0.007,
+    "noninterest_expense_m": 0.182,
+    "net_worth_ratio": 14.03,
+    "net_worth_m": 2.876,
+    "assets_m": 20.494,
+    "loans_m": 7.066,
+    "shares_m": 17.506,
+    "cash_m": 10.161,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1330
+   }
+  },
+  {
+   "quarter": "Q4 2023",
+   "period": "2023-12",
+   "prev_period": "2023-09",
+   "raw": {
+    "name": "BEVERLY HILLS CITY EMPLOYEES",
+    "city": "BEVERLY HILLS",
+    "state": "CA",
+    "cu_type": "1",
+    "tom_code": "36",
+    "limited_inc": "0",
+    "ismdi": "0",
+    "year_opened": "1954",
+    "ACCT_010": 19097170.0,
+    "ACCT_018": 16185703.0,
+    "ACCT_025B": 7258092.0,
+    "ACCT_041B": 56902.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 683104.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 65354.0,
+    "ACCT_551": 4165.0,
+    "ACCT_083": 1333.0,
+    "ACCT_860C": 389817.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 3592889.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 2897468.0,
+    "ACCT_998": 1514.0,
+    "ACCT_115": 688086.0,
+    "ACCT_350": 33843.0,
+    "ACCT_117": 149047.0,
+    "ACCT_661A": 120186.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 0.0,
+    "ACCT_730B": 220307.0,
+    "ACCT_385": 900676.0,
+    "ACCT_370": 1252898.0,
+    "ACCT_396": 590515.0,
+    "ACCT_397": 917066.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 1407629.0,
+    "ACCT_386A": 1813610.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 69492.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 9038307.0,
+    "ACCT_AS0013": 2525223.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 179369.0,
+    "ACCT_350": 19321.0,
+    "ACCT_117": 14975.0,
+    "ACCT_671": 153433.0,
+    "ACCT_661A": 69408.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": -47818.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 1.92,
+    "delinquent_m": 0.057,
+    "allowance_m": 0.069,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 122.13,
+    "delinquency_rate": 0.78,
+    "nim": 3.23,
+    "cost_of_funds": 0.45,
+    "asset_yield": 3.62,
+    "checking_share": 22.2,
+    "outside_share": 2.35,
+    "net_income_m": 0.069,
+    "provision_m": -0.048,
+    "noninterest_expense_m": 0.153,
+    "net_worth_ratio": 15.17,
+    "net_worth_m": 2.897,
+    "assets_m": 19.097,
+    "loans_m": 7.258,
+    "shares_m": 16.186,
+    "cash_m": 9.038,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.39,
+    "members": 1333
+   }
+  },
+  {
+   "quarter": "Q1 2024",
+   "period": "2024-03",
+   "prev_period": "2023-12",
+   "raw": {
+    "name": "BEVERLY HILLS CITY EMPLOYEES",
+    "city": "BEVERLY HILLS",
+    "state": "CA",
+    "cu_type": "1",
+    "tom_code": "36",
+    "limited_inc": "0",
+    "ismdi": "0",
+    "year_opened": "1954",
+    "ACCT_010": 18895203.0,
+    "ACCT_018": 16440650.0,
+    "ACCT_025B": 7049091.0,
+    "ACCT_041B": 43254.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 162825.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 7430.0,
+    "ACCT_551": 200.0,
+    "ACCT_083": 1309.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 4377894.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 2845545.0,
+    "ACCT_998": 1506.0,
+    "ACCT_115": 175584.0,
+    "ACCT_350": 33710.0,
+    "ACCT_117": 9710.0,
+    "ACCT_661A": -11241.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 0.0,
+    "ACCT_730B": 1303206.0,
+    "ACCT_385": 902190.0,
+    "ACCT_370": 1212293.0,
+    "ACCT_396": 554671.0,
+    "ACCT_397": 881391.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 1378978.0,
+    "ACCT_386A": 1784209.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 62162.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 9146206.0,
+    "ACCT_AS0013": 2392972.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 175584.0,
+    "ACCT_350": 33710.0,
+    "ACCT_117": 9710.0,
+    "ACCT_671": 162825.0,
+    "ACCT_661A": -11241.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 7430.0,
+    "ACCT_551": 200.0
+   },
+   "metrics": {
+    "texas_ratio": 1.49,
+    "delinquent_m": 0.043,
+    "allowance_m": 0.062,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 143.71,
+    "delinquency_rate": 0.61,
+    "nim": 2.99,
+    "cost_of_funds": 0.82,
+    "asset_yield": 3.7,
+    "checking_share": 26.63,
+    "outside_share": 0.0,
+    "net_income_m": -0.011,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.163,
+    "net_worth_ratio": 15.06,
+    "net_worth_m": 2.846,
+    "assets_m": 18.895,
+    "loans_m": 7.049,
+    "shares_m": 16.441,
+    "cash_m": 9.146,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1309
+   }
+  },
+  {
+   "quarter": "Q2 2024",
+   "period": "2024-06",
+   "prev_period": "2024-03",
+   "raw": {
+    "name": "BEVERLY HILLS CITY EMPLOYEES",
+    "city": "BEVERLY HILLS",
+    "state": "CA",
+    "cu_type": "1",
+    "tom_code": "36",
+    "limited_inc": "0",
+    "ismdi": "0",
+    "year_opened": "1954",
+    "ACCT_010": 17805335.0,
+    "ACCT_018": 15733947.0,
+    "ACCT_025B": 7336790.0,
+    "ACCT_041B": 39573.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 355720.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 15603.0,
+    "ACCT_551": 2171.0,
+    "ACCT_083": 1698.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 3839912.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 2846872.0,
+    "ACCT_998": 1596.0,
+    "ACCT_115": 357263.0,
+    "ACCT_350": 64374.0,
+    "ACCT_117": 25431.0,
+    "ACCT_661A": -78081.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 0.0,
+    "ACCT_730B": 879751.0,
+    "ACCT_385": 852911.0,
+    "ACCT_370": 1182837.0,
+    "ACCT_396": 550655.0,
+    "ACCT_397": 945751.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 1349560.0,
+    "ACCT_386A": 2132710.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 56060.0,
+    "ACCT_IS0017": 40681.0,
+    "ACCT_AS0009": 879751.0,
+    "ACCT_AS0013": 9320502.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 181679.0,
+    "ACCT_350": 30664.0,
+    "ACCT_117": 15721.0,
+    "ACCT_671": 192895.0,
+    "ACCT_661A": -66840.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 40681.0,
+    "ACCT_550": 8173.0,
+    "ACCT_551": 1971.0
+   },
+   "metrics": {
+    "texas_ratio": 1.36,
+    "delinquent_m": 0.04,
+    "allowance_m": 0.056,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 141.66,
+    "delinquency_rate": 0.54,
+    "nim": 3.29,
+    "cost_of_funds": 0.76,
+    "asset_yield": 3.96,
+    "checking_share": 24.41,
+    "outside_share": 0.0,
+    "net_income_m": -0.067,
+    "provision_m": 0.041,
+    "noninterest_expense_m": 0.193,
+    "net_worth_ratio": 15.99,
+    "net_worth_m": 2.847,
+    "assets_m": 17.805,
+    "loans_m": 7.337,
+    "shares_m": 15.734,
+    "cash_m": 0.88,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1698
+   }
+  },
+  {
+   "quarter": "Q3 2024",
+   "period": "2024-09",
+   "prev_period": "2024-06",
+   "raw": {
+    "name": "BEVERLY HILLS CITY EMPLOYEES",
+    "city": "BEVERLY HILLS",
+    "state": "CA",
+    "cu_type": "1",
+    "tom_code": "36",
+    "limited_inc": "0",
+    "ismdi": "0",
+    "year_opened": "1954",
+    "ACCT_010": 17695022.0,
+    "ACCT_018": 15378705.0,
+    "ACCT_025B": 7356901.0,
+    "ACCT_041B": 26020.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 540639.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 1604.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 3621455.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 2785168.0,
+    "ACCT_998": 1574.0,
+    "ACCT_115": 529287.0,
+    "ACCT_350": 95574.0,
+    "ACCT_117": 35077.0,
+    "ACCT_661A": -71849.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 900.0,
+    "ACCT_730B": 917464.0,
+    "ACCT_385": 762129.0,
+    "ACCT_370": 1216400.0,
+    "ACCT_396": 562611.0,
+    "ACCT_397": 943346.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 1322711.0,
+    "ACCT_386A": 2257820.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 53982.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1018364.0,
+    "ACCT_AS0013": 9066993.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 172024.0,
+    "ACCT_350": 31200.0,
+    "ACCT_117": 9646.0,
+    "ACCT_671": 184919.0,
+    "ACCT_661A": 6232.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": -40681.0,
+    "ACCT_550": -15603.0,
+    "ACCT_551": -2171.0
+   },
+   "metrics": {
+    "texas_ratio": 0.92,
+    "delinquent_m": 0.026,
+    "allowance_m": 0.054,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 207.46,
+    "delinquency_rate": 0.35,
+    "nim": 3.17,
+    "cost_of_funds": 0.8,
+    "asset_yield": 3.88,
+    "checking_share": 23.55,
+    "outside_share": 0.0,
+    "net_income_m": 0.006,
+    "provision_m": -0.041,
+    "noninterest_expense_m": 0.185,
+    "net_worth_ratio": 15.74,
+    "net_worth_m": 2.785,
+    "assets_m": 17.695,
+    "loans_m": 7.357,
+    "shares_m": 15.379,
+    "cash_m": 1.018,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1604
+   }
+  },
+  {
+   "quarter": "Q4 2024",
+   "period": "2024-12",
+   "prev_period": "2024-09",
+   "raw": {
+    "ACCT_AS0009": 1011564.0,
+    "ACCT_AS0013": 8429999.0,
+    "ACCT_AS0032": 0.0,
+    "ACCT_AS0048": 54323.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_703A": 2247800.0,
+    "ACCT_386A": 1300048.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_997": 2719851.0,
+    "ACCT_998": 1617.0,
+    "ACCT_115": 715147.0,
+    "ACCT_350": 126161.0,
+    "ACCT_117": 40672.0,
+    "ACCT_661A": -137167.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 0.0,
+    "ACCT_730B": 911564.0,
+    "ACCT_385": 718476.0,
+    "ACCT_370": 1117275.0,
+    "ACCT_396": 551058.0,
+    "ACCT_397": 885654.0,
+    "ACCT_618A": 0.0,
+    "ACCT_010": 16817892.0,
+    "ACCT_018": 14648292.0,
+    "ACCT_025B": 7102259.0,
+    "ACCT_041B": 116287.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 766825.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 17704.0,
+    "ACCT_551": 2535.0,
+    "ACCT_083": 1588.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 3433265.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "name": "BEVERLY HILLS CITY EMPLOYEES",
+    "city": "BEVERLY HILLS",
+    "state": "CA",
+    "cu_type": "1",
+    "tom_code": "36",
+    "limited_inc": "0",
+    "ismdi": "False",
+    "year_opened": "1954"
+   },
+   "flows": {
+    "ACCT_115": 185860.0,
+    "ACCT_350": 30587.0,
+    "ACCT_117": 5595.0,
+    "ACCT_671": 226186.0,
+    "ACCT_661A": -65318.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 17704.0,
+    "ACCT_551": 2535.0
+   },
+   "metrics": {
+    "texas_ratio": 4.19,
+    "delinquent_m": 0.116,
+    "allowance_m": 0.054,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 46.71,
+    "delinquency_rate": 1.64,
+    "nim": 3.6,
+    "cost_of_funds": 0.81,
+    "asset_yield": 4.31,
+    "checking_share": 23.44,
+    "outside_share": 0.0,
+    "net_income_m": -0.065,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.226,
+    "net_worth_ratio": 16.17,
+    "net_worth_m": 2.72,
+    "assets_m": 16.818,
+    "loans_m": 7.102,
+    "shares_m": 14.648,
+    "cash_m": 1.012,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1588
+   }
+  },
+  {
+   "quarter": "Q1 2025",
+   "period": "2025-03",
+   "prev_period": "2024-12",
+   "raw": {
+    "name": "BEVERLY HILLS CITY EMPLOYEES",
+    "city": "BEVERLY HILLS",
+    "state": "CA",
+    "cu_type": "1",
+    "tom_code": "36",
+    "limited_inc": "0",
+    "ismdi": "False",
+    "year_opened": "1954",
+    "ACCT_010": 16846408.0,
+    "ACCT_018": 14639059.0,
+    "ACCT_025B": 7377294.0,
+    "ACCT_041B": 87899.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 198291.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 8015.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 1255.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 3406125.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 2697581.0,
+    "ACCT_998": 1600.0,
+    "ACCT_115": 176250.0,
+    "ACCT_350": 27759.0,
+    "ACCT_117": 14106.0,
+    "ACCT_661A": -35694.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 0.0,
+    "ACCT_730B": 914135.0,
+    "ACCT_385": 774535.0,
+    "ACCT_370": 1030103.0,
+    "ACCT_396": 593020.0,
+    "ACCT_397": 859557.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 2515409.0,
+    "ACCT_386A": 1329071.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 46308.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 914135.0,
+    "ACCT_AS0013": 8287294.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 176250.0,
+    "ACCT_350": 27759.0,
+    "ACCT_117": 14106.0,
+    "ACCT_671": 198291.0,
+    "ACCT_661A": -35694.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 8015.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 3.2,
+    "delinquent_m": 0.088,
+    "allowance_m": 0.046,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 52.68,
+    "delinquency_rate": 1.19,
+    "nim": 3.53,
+    "cost_of_funds": 0.76,
+    "asset_yield": 4.19,
+    "checking_share": 23.27,
+    "outside_share": 0.0,
+    "net_income_m": -0.036,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.198,
+    "net_worth_ratio": 16.01,
+    "net_worth_m": 2.698,
+    "assets_m": 16.846,
+    "loans_m": 7.377,
+    "shares_m": 14.639,
+    "cash_m": 0.914,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1255
+   }
+  },
+  {
+   "quarter": "Q2 2025",
+   "period": "2025-06",
+   "prev_period": "2025-03",
+   "raw": {
+    "name": "BEVERLY HILLS CITY EMPLOYEES",
+    "city": "BEVERLY HILLS",
+    "state": "CA",
+    "cu_type": "1",
+    "tom_code": "36",
+    "limited_inc": "0",
+    "ismdi": "False",
+    "year_opened": "1954",
+    "ACCT_010": 16548665.0,
+    "ACCT_018": 14330842.0,
+    "ACCT_025B": 7184225.0,
+    "ACCT_041B": 119342.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 411913.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 8015.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 1542.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 3326298.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 2647445.0,
+    "ACCT_998": 1598.0,
+    "ACCT_115": 355877.0,
+    "ACCT_350": 56172.0,
+    "ACCT_117": 26378.0,
+    "ACCT_661A": -85830.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 0.0,
+    "ACCT_730B": 1464263.0,
+    "ACCT_385": 717774.0,
+    "ACCT_370": 978260.0,
+    "ACCT_396": 569607.0,
+    "ACCT_397": 819817.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 2498207.0,
+    "ACCT_386A": 1334406.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 46308.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1564263.0,
+    "ACCT_AS0013": 7556847.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 179627.0,
+    "ACCT_350": 28413.0,
+    "ACCT_117": 12272.0,
+    "ACCT_671": 213622.0,
+    "ACCT_661A": -50136.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 4.43,
+    "delinquent_m": 0.119,
+    "allowance_m": 0.046,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 38.8,
+    "delinquency_rate": 1.66,
+    "nim": 3.62,
+    "cost_of_funds": 0.78,
+    "asset_yield": 4.3,
+    "checking_share": 23.21,
+    "outside_share": 0.0,
+    "net_income_m": -0.05,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.214,
+    "net_worth_ratio": 16.0,
+    "net_worth_m": 2.647,
+    "assets_m": 16.549,
+    "loans_m": 7.184,
+    "shares_m": 14.331,
+    "cash_m": 1.564,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1542
+   }
+  },
+  {
+   "quarter": "Q3 2025",
+   "period": "2025-09",
+   "prev_period": "2025-06",
+   "raw": {
+    "name": "BEVERLY HILLS CITY EMPLOYEES",
+    "city": "BEVERLY HILLS",
+    "state": "CA",
+    "cu_type": "1",
+    "tom_code": "36",
+    "limited_inc": "0",
+    "ismdi": "False",
+    "year_opened": "1954",
+    "ACCT_010": 16496324.0,
+    "ACCT_018": 14222971.0,
+    "ACCT_025B": 6813934.0,
+    "ACCT_041B": 69452.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 641508.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 35463.0,
+    "ACCT_551": 68.0,
+    "ACCT_083": 1546.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 2990947.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 2515084.0,
+    "ACCT_998": 1523.0,
+    "ACCT_115": 529444.0,
+    "ACCT_350": 85128.0,
+    "ACCT_117": 38285.0,
+    "ACCT_661A": -218190.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 25.0,
+    "ACCT_730B": 1310387.0,
+    "ACCT_385": 652074.0,
+    "ACCT_370": 867503.0,
+    "ACCT_396": 563367.0,
+    "ACCT_397": 791147.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 1612502.0,
+    "ACCT_386A": 2049517.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 78211.0,
+    "ACCT_IS0017": 59283.0,
+    "ACCT_AS0009": 1410412.0,
+    "ACCT_AS0013": 8085237.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 173567.0,
+    "ACCT_350": 28956.0,
+    "ACCT_117": 11907.0,
+    "ACCT_671": 229595.0,
+    "ACCT_661A": -132360.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 59283.0,
+    "ACCT_550": 27448.0,
+    "ACCT_551": 68.0
+   },
+   "metrics": {
+    "texas_ratio": 2.68,
+    "delinquent_m": 0.069,
+    "allowance_m": 0.078,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 112.61,
+    "delinquency_rate": 1.02,
+    "nim": 3.5,
+    "cost_of_funds": 0.81,
+    "asset_yield": 4.2,
+    "checking_share": 21.03,
+    "outside_share": 0.0,
+    "net_income_m": -0.132,
+    "provision_m": 0.059,
+    "noninterest_expense_m": 0.23,
+    "net_worth_ratio": 15.25,
+    "net_worth_m": 2.515,
+    "assets_m": 16.496,
+    "loans_m": 6.814,
+    "shares_m": 14.223,
+    "cash_m": 1.41,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1546
+   }
+  },
+  {
+   "quarter": "Q4 2025",
+   "period": "2025-12",
+   "prev_period": "2025-09",
+   "raw": {
+    "name": "BEVERLY HILLS CITY EMPLOYEES",
+    "city": "BEVERLY HILLS",
+    "state": "CA",
+    "cu_type": "1",
+    "tom_code": "36",
+    "limited_inc": "0",
+    "ismdi": "False",
+    "year_opened": "1954",
+    "ACCT_010": 15739530.0,
+    "ACCT_018": 13602747.0,
+    "ACCT_025B": 6693581.0,
+    "ACCT_041B": 73432.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 890581.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 48623.0,
+    "ACCT_551": 68.0,
+    "ACCT_083": 1543.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 3032152.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 2430421.0,
+    "ACCT_998": 1543.0,
+    "ACCT_115": 700493.0,
+    "ACCT_350": 92597.0,
+    "ACCT_117": 52681.0,
+    "ACCT_661A": -302853.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 29540.0,
+    "ACCT_730B": 1022536.0,
+    "ACCT_385": 669053.0,
+    "ACCT_370": 791930.0,
+    "ACCT_396": 544606.0,
+    "ACCT_397": 823202.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 1576803.0,
+    "ACCT_386A": 2023931.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 78587.0,
+    "ACCT_IS0017": 72849.0,
+    "ACCT_AS0009": 1152076.0,
+    "ACCT_AS0013": 7699987.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 171049.0,
+    "ACCT_350": 7469.0,
+    "ACCT_117": 14396.0,
+    "ACCT_671": 249073.0,
+    "ACCT_661A": -84663.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 13566.0,
+    "ACCT_550": 13160.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 2.93,
+    "delinquent_m": 0.073,
+    "allowance_m": 0.079,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 107.02,
+    "delinquency_rate": 1.1,
+    "nim": 4.06,
+    "cost_of_funds": 0.21,
+    "asset_yield": 4.24,
+    "checking_share": 22.29,
+    "outside_share": 0.0,
+    "net_income_m": -0.085,
+    "provision_m": 0.014,
+    "noninterest_expense_m": 0.249,
+    "net_worth_ratio": 15.44,
+    "net_worth_m": 2.43,
+    "assets_m": 15.74,
+    "loans_m": 6.694,
+    "shares_m": 13.603,
+    "cash_m": 1.152,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1543
+   }
+  },
+  {
+   "quarter": "Q1 2026",
+   "period": "2026-03",
+   "prev_period": "2025-12",
+   "raw": {
+    "name": "BEVERLY HILLS CITY EMPLOYEES",
+    "city": "BEVERLY HILLS",
+    "state": "CA",
+    "cu_type": "1",
+    "tom_code": "36",
+    "limited_inc": "0",
+    "ismdi": "False",
+    "year_opened": "1954",
+    "ACCT_010": 14904068.0,
+    "ACCT_018": 13148759.0,
+    "ACCT_025B": 6266921.0,
+    "ACCT_041B": 119463.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 269322.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 125202.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 1750.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 3346414.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 1919897.0,
+    "ACCT_998": 1288.0,
+    "ACCT_115": 159864.0,
+    "ACCT_350": 9544.0,
+    "ACCT_117": 7312.0,
+    "ACCT_661A": -111690.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 34797.0,
+    "ACCT_730B": 1478840.0,
+    "ACCT_385": 596403.0,
+    "ACCT_370": 727744.0,
+    "ACCT_396": 440855.0,
+    "ACCT_397": 723269.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 1538731.0,
+    "ACCT_386A": 1984243.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 266363.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1613637.0,
+    "ACCT_AS0013": 7027831.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 159864.0,
+    "ACCT_350": 9544.0,
+    "ACCT_117": 7312.0,
+    "ACCT_671": 269322.0,
+    "ACCT_661A": -111690.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 125202.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 5.46,
+    "delinquent_m": 0.119,
+    "allowance_m": 0.266,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 222.97,
+    "delinquency_rate": 1.91,
+    "nim": 3.92,
+    "cost_of_funds": 0.29,
+    "asset_yield": 4.17,
+    "checking_share": 25.45,
+    "outside_share": 0.0,
+    "net_income_m": -0.112,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.269,
+    "net_worth_ratio": 12.88,
+    "net_worth_m": 1.92,
+    "assets_m": 14.904,
+    "loans_m": 6.267,
+    "shares_m": 13.149,
+    "cash_m": 1.614,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1750
+   }
+  }
+ ],
+ "series": {
+  "texas_ratio": [
+   {
+    "quarter": "Q2 2021",
+    "value": 3.17
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 3.52
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 4.61
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 3.86
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 4.99
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 4.54
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 4.19
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 4.62
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 3.6
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 3.19
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 1.92
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 1.49
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 1.36
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.92
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 4.19
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 3.2
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 4.43
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 2.68
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 2.93
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 5.46
+   }
+  ],
+  "delinquent_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 0.094
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.103
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.134
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.111
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.139
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.131
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.12
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.132
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.108
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.094
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.057
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.043
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.04
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.026
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.116
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.088
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.119
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.069
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.073
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.119
+   }
+  ],
+  "allowance_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 0.082
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.082
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.083
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.071
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.064
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.064
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.09
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.093
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.126
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.069
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.069
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.062
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.056
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.054
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.054
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.046
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.046
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.078
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.079
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.266
+   }
+  ],
+  "intangibles_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.082
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.0
+   }
+  ],
+  "reserve_coverage": [
+   {
+    "quarter": "Q2 2021",
+    "value": 87.41
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 79.48
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 61.76
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 64.01
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 46.22
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 49.17
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 74.91
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 70.24
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 117.18
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 74.06
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 122.13
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 143.71
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 141.66
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 207.46
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 46.71
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 52.68
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 38.8
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 112.61
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 107.02
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 222.97
+   }
+  ],
+  "delinquency_rate": [
+   {
+    "quarter": "Q2 2021",
+    "value": 1.27
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 1.4
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 1.87
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 1.58
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 1.99
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 1.88
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 1.71
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 1.82
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 1.49
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 1.33
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.78
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.61
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.54
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.35
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 1.64
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 1.19
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 1.66
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 1.02
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 1.1
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 1.91
+   }
+  ],
+  "nim": [
+   {
+    "quarter": "Q2 2021",
+    "value": 2.37
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 2.13
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 2.15
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 2.32
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 2.45
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 2.75
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 2.95
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 3.08
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 3.05
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 3.31
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 3.23
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 2.99
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 3.29
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 3.17
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 3.6
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 3.53
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 3.62
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 3.5
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 4.06
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 3.92
+   }
+  ],
+  "cost_of_funds": [
+   {
+    "quarter": "Q2 2021",
+    "value": 0.22
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.12
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.14
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.13
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.13
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.12
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.12
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.1
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.1
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.11
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.45
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.82
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.76
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.8
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.81
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.76
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.78
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.81
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.21
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.29
+   }
+  ],
+  "asset_yield": [
+   {
+    "quarter": "Q2 2021",
+    "value": 2.56
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 2.23
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 2.27
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 2.43
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 2.57
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 2.85
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 3.06
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 3.17
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 3.14
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 3.41
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 3.62
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 3.7
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 3.96
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 3.88
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 4.31
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 4.19
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 4.3
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 4.2
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 4.24
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 4.17
+   }
+  ],
+  "checking_share": [
+   {
+    "quarter": "Q2 2021",
+    "value": 18.78
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 19.46
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 20.57
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 19.14
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 18.5
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 21.37
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 18.75
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 24.77
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 23.98
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 24.23
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 22.2
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 26.63
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 24.41
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 23.55
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 23.44
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 23.27
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 23.21
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 21.03
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 22.29
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 25.45
+   }
+  ],
+  "outside_share": [
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 2.35
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.0
+   }
+  ],
+  "net_income_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": -0.002
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": -0.018
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": -0.035
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": -0.027
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.002
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.014
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": -0.038
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": -0.006
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.059
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": -0.002
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.069
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": -0.011
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": -0.067
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.006
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": -0.065
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": -0.036
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": -0.05
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": -0.132
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": -0.085
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": -0.112
+   }
+  ],
+  "provision_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.041
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.007
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": -0.048
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.041
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": -0.041
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.059
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.014
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.0
+   }
+  ],
+  "noninterest_expense_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 0.152
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.156
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.174
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.176
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.15
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.158
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.144
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.184
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.164
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.182
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.153
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.163
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.193
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.185
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.226
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.198
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.214
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.23
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.249
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.269
+   }
+  ],
+  "net_worth_ratio": [
+   {
+    "quarter": "Q2 2021",
+    "value": 12.7
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 12.48
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 12.37
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 12.08
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 12.59
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 12.58
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 13.06
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 13.07
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 13.84
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 14.03
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 15.17
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 15.06
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 15.99
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 15.74
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 16.17
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 16.01
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 16.0
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 15.25
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 15.44
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 12.88
+   }
+  ],
+  "net_worth_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 2.878
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 2.861
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 2.825
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 2.799
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 2.801
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 2.815
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 2.777
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 2.771
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 2.871
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 2.876
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 2.897
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 2.846
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 2.847
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 2.785
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 2.72
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 2.698
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 2.647
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 2.515
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 2.43
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 1.92
+   }
+  ],
+  "assets_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 22.66
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 22.922
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 22.848
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 23.163
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 22.239
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 22.376
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 21.259
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 21.203
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 20.747
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 20.494
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 19.097
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 18.895
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 17.805
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 17.695
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 16.818
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 16.846
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 16.549
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 16.496
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 15.74
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 14.904
+   }
+  ],
+  "loans_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 7.402
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 7.398
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 7.188
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 7.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 6.979
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 6.956
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 7.019
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 7.259
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 7.22
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 7.066
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 7.258
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 7.049
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 7.337
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 7.357
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 7.102
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 7.377
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 7.184
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 6.814
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 6.694
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 6.267
+   }
+  ],
+  "shares_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 19.59
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 19.899
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 19.872
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 20.329
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 19.6
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 19.819
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 18.829
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 18.778
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 18.304
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 17.506
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 16.186
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 16.441
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 15.734
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 15.379
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 14.648
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 14.639
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 14.331
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 14.223
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 13.603
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 13.149
+   }
+  ],
+  "cash_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 5.042
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 4.963
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 5.126
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 13.086
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 12.243
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 12.618
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 11.332
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 10.996
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 10.716
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 10.161
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 9.038
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 9.146
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.88
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 1.018
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 1.012
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.914
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 1.564
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 1.41
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 1.152
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 1.614
+   }
+  ],
+  "nonmember_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.0
+   }
+  ],
+  "borrowings_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.39
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.0
+   }
+  ],
+  "members": [
+   {
+    "quarter": "Q2 2021",
+    "value": 3
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 1536
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 1532
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 1532
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 1525
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 1326
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 1336
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 1702
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 1334
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 1330
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 1333
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 1309
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 1698
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 1604
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 1588
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 1255
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 1542
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 1546
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 1543
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 1750
+   }
+  ]
+ },
+ "facts": {
+  "first_quarter": "Q2 2021",
+  "last_quarter": "Q1 2026",
+  "n_quarters": 20,
+  "texas_first": 3.17,
+  "texas_last": 5.46,
+  "delinquent_first_m": 0.094,
+  "delinquent_last_m": 0.119,
+  "allowance_first_m": 0.082,
+  "allowance_last_m": 0.266,
+  "coverage_first": 87.41,
+  "coverage_last": 222.97,
+  "delinquency_rate_first": 1.27,
+  "delinquency_rate_last": 1.91,
+  "nim_first": 2.37,
+  "nim_last": 3.92,
+  "cof_first": 0.22,
+  "cof_last": 0.29,
+  "yield_first": 2.56,
+  "yield_last": 4.17,
+  "checking_first": 18.78,
+  "checking_last": 25.45,
+  "outside_first": 0.0,
+  "outside_last": 0.0,
+  "nwr_first": 12.7,
+  "nwr_last": 12.88,
+  "net_worth_first_m": 2.878,
+  "net_worth_last_m": 1.92,
+  "assets_first_m": 22.66,
+  "assets_last_m": 14.904,
+  "loans_first_m": 7.402,
+  "loans_last_m": 6.267,
+  "shares_first_m": 19.59,
+  "shares_last_m": 13.149,
+  "cash_first_m": 5.042,
+  "cash_last_m": 1.614,
+  "nonmember_first_m": 0.0,
+  "nonmember_last_m": 0.0,
+  "borrowings_first_m": 0.0,
+  "borrowings_last_m": 0.0,
+  "members_first": 3,
+  "members_last": 1750,
+  "texas_peak": 5.46,
+  "texas_peak_quarter": "Q1 2026",
+  "outside_peak": 2.35,
+  "outside_peak_quarter": "Q4 2023",
+  "nwr_peak": 16.17,
+  "nwr_peak_quarter": "Q4 2024",
+  "assets_peak_m": 23.163,
+  "assets_peak_quarter": "Q1 2022",
+  "cash_peak_m": 13.086,
+  "cash_peak_quarter": "Q1 2022",
+  "texas_cross_100": null,
+  "texas_last_defined_quarter": "Q1 2026",
+  "worst_quarter": "Q3 2025",
+  "worst_net_income_m": -0.132,
+  "cum_net_income_m": -0.536,
+  "before_worst_quarter": "Q2 2025",
+  "expense_worst_m": 0.23,
+  "expense_before_m": 0.214,
+  "cash_before_m": 1.564,
+  "cash_worst_m": 1.41,
+  "cash_drop_m": 0.154,
+  "loans_before_m": 7.184,
+  "loans_worst_m": 6.814,
+  "assets_before_m": 16.549,
+  "assets_worst_m": 16.496,
+  "nwr_before": 16.0,
+  "nwr_worst": 15.25,
+  "net_worth_before_m": 2.647,
+  "net_worth_worst_m": 2.515,
+  "delinquency_rate_before": 1.66,
+  "texas_before": 4.43,
+  "outside_before": 0.0,
+  "nonmember_before_m": 0.0,
+  "members_before": 1542,
+  "loss_quarters": 15,
+  "profit_quarters_before_worst": 5,
+  "closed": "2026-06-01",
+  "est_loss_m": null,
+  "ncua_assets_m": 14.9,
+  "acquirer": "Nuvision Federal Credit Union",
+  "kind": "merger",
+  "tom_label": "multiple common bond, mostly government",
+  "year_opened": "1954",
+  "quarters_well": 20,
+  "nwr_first_below7": null,
+  "nwr_first_below2": null,
+  "nwr_min": 12.08,
+  "top_loan_label": "first mortgages",
+  "top_loan_share": 34.8,
+  "indirect_share_before": 0.0,
+  "participation_share_before": 0.0,
+  "loans_mix_total_m": 7.184,
+  "fund_assets_m": 24400,
+  "fund_q3_losses_m": 106.9,
+  "fund_ytd_losses_m": 119,
+  "fund_ytd_failures": 8,
+  "fund_q3_net_income_m": 120,
+  "year_failures": 8,
+  "year_losses_m": 107.522,
+  "merger_count": 8,
+  "merger_cost_m": 7.478
+ },
+ "lenses": {
+  "fom": {
+   "tom_code": "36",
+   "tom_label": "multiple common bond, mostly government",
+   "low_income": false,
+   "mdi": false,
+   "year_opened": "1954"
+  },
+  "loan_mix_before": {
+   "total_m": 7.184,
+   "rows": [
+    {
+     "label": "First mortgages",
+     "m": 2.498,
+     "share": 34.8
+    },
+    {
+     "label": "Vehicle",
+     "m": 1.696,
+     "share": 23.6
+    },
+    {
+     "label": "Other real estate",
+     "m": 1.334,
+     "share": 18.6
+    },
+    {
+     "label": "Other unsecured",
+     "m": 0.82,
+     "share": 11.4
+    },
+    {
+     "label": "Credit cards",
+     "m": 0.57,
+     "share": 7.9
+    },
+    {
+     "label": "Everything else",
+     "m": 0.266,
+     "share": 3.7
+    }
+   ],
+   "indirect_share": 0.0,
+   "participation_share": 0.0,
+   "quarter": "Q2 2025"
+  },
+  "loan_mix_first": {
+   "total_m": 7.402,
+   "rows": [
+    {
+     "label": "Vehicle",
+     "m": 2.292,
+     "share": 31.0
+    },
+    {
+     "label": "First mortgages",
+     "m": 1.726,
+     "share": 23.3
+    },
+    {
+     "label": "Other real estate",
+     "m": 1.524,
+     "share": 20.6
+    },
+    {
+     "label": "Other unsecured",
+     "m": 0.839,
+     "share": 11.3
+    },
+    {
+     "label": "Credit cards",
+     "m": 0.602,
+     "share": 8.1
+    },
+    {
+     "label": "Everything else",
+     "m": 0.419,
+     "share": 5.7
+    }
+   ],
+   "indirect_share": 0.0,
+   "participation_share": 0.0,
+   "quarter": "Q2 2021"
+  },
+  "net_worth": [
+   {
+    "quarter": "Q2 2021",
+    "value": 12.7
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 12.48
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 12.37
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 12.08
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 12.59
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 12.58
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 13.06
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 13.07
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 13.84
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 14.03
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 15.17
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 15.06
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 15.99
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 15.74
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 16.17
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 16.01
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 16.0
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 15.25
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 15.44
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 12.88
+   }
+  ],
+  "fund": {
+   "as_of": "Q3 2026",
+   "total_assets_m": 24400,
+   "q3_losses_m": 106.9,
+   "q3_failures": 2,
+   "ytd_failures": 8,
+   "ytd_losses_m": 119,
+   "q3_net_income_m": 120,
+   "normal_operating_level": "1.33%",
+   "premium_floor": "1.20%",
+   "url": "https://ncua.gov/newsroom/press-release/2026/ncua-board-briefed-2027-2028-budget-share-insurance-fund-regulatory-updates-and-agency",
+   "url_equity": "https://ncua.gov/support-services/share-insurance-fund/equity-ratio-normal-operating-level/projecting-equity-ratio"
+  },
+  "mergers": [
+   {
+    "credit_union": "WeDevelopment Federal Credit Union",
+    "closed": "2026-09-01",
+    "acquirer": "CommunityAmerica Federal Credit Union",
+    "cost_m": null,
+    "source": "https://ncua.gov/newsroom/press-release/2026/wedevelopment-federal-credit-union-merges-communityamerica-federal-credit-union"
+   },
+   {
+    "credit_union": "Beverly Hills City Employees Federal Credit Union",
+    "closed": "2026-06-01",
+    "acquirer": "Nuvision Federal Credit Union",
+    "cost_m": null,
+    "source": "https://ncua.gov/newsroom/press-release/2026/beverly-hills-city-employees-federal-credit-union-merges-nuvision-federal-credit-union"
+   },
+   {
+    "credit_union": "Noteworthy Federal Credit Union",
+    "closed": "2026-04-21",
+    "acquirer": "Cardinal Credit Union",
+    "cost_m": 0.275,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf"
+   },
+   {
+    "credit_union": "North Bay Credit Union",
+    "closed": "2026-03-02",
+    "acquirer": "Alero Financial Credit Union",
+    "cost_m": 4.24,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Teamsters Local 92 Federal Credit Union",
+    "closed": "2025-12-29",
+    "acquirer": "Seven Seventeen Credit Union",
+    "cost_m": 0.787,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Team Financial Federal Credit Union",
+    "closed": "2025-12-23",
+    "acquirer": "Cy-Fair Federal Credit Union",
+    "cost_m": 0.699,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Eastern Kentucky Federal Credit Union",
+    "closed": "2025-06-05",
+    "acquirer": "Commonwealth Federal Credit Union",
+    "cost_m": 1.472,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-september-2025.pdf"
+   },
+   {
+    "credit_union": "Total Community Action Federal Credit Union",
+    "closed": "2025-03-18",
+    "acquirer": "New Orleans Firemen's Federal Credit Union",
+    "cost_m": 0.00537985,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2025.pdf"
+   }
+  ]
+ },
+ "checks": [
+  {
+   "id": "quarters",
+   "status": "info",
+   "detail": "20 quarters of 5300 call reports."
+  },
+  {
+   "id": "net_worth_ratio",
+   "status": "info",
+   "detail": "Computed net worth ratio matches the ratio filed every quarter."
+  },
+  {
+   "id": "assets_two_sources",
+   "status": "info",
+   "detail": "Total assets: about $15 million in the NCUA announcement, $14.9 million in the Q1 2026 call report."
+  }
+ ],
+ "sources": [
+  {
+   "label": "NCUA 5300 call report data, Q2 2021 to Q1 2026",
+   "url": "https://ncua.gov/analysis/credit-union-corporate-call-report-data/quarterly-data"
+  },
+  {
+   "label": "NCUA announcement",
+   "url": "https://ncua.gov/newsroom/press-release/2026/beverly-hills-city-employees-federal-credit-union-merges-nuvision-federal-credit-union"
+  },
+  {
+   "label": "NCUA Office of Inspector General semiannual report",
+   "url": "https://ncua.gov/newsroom/press-release/2026/beverly-hills-city-employees-federal-credit-union-conserved"
+  }
+ ]
+}

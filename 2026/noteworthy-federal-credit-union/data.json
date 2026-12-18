@@ -1,0 +1,4187 @@
+{
+ "generated": "2026-12-18T01:57:35+00:00",
+ "basis": "NCUA 5300 call report, whole dollars as filed; shown in $ millions",
+ "credit_union": {
+  "name": "Noteworthy Federal Credit Union",
+  "charter": 13559,
+  "city": "Cleveland",
+  "state": "OH",
+  "name_in_call_report": "NOTEWORTHY"
+ },
+ "failure": {
+  "credit_union": "Noteworthy Federal Credit Union",
+  "charter": 13559,
+  "city": "Cleveland",
+  "state": "OH",
+  "closed": "2026-04-21",
+  "kind": "merger",
+  "slug": "noteworthy-federal-credit-union",
+  "last_call_report": "2026-03",
+  "est_loss_m": 0.275,
+  "assets_m": null,
+  "cause": "Not yet stated by the inspector general",
+  "source": "https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf",
+  "source2": null,
+  "ncua_confirmed": true,
+  "acquirer": "Cardinal Credit Union"
+ },
+ "prior_period": "2021-03",
+ "prior_raw": {
+  "name": "NOTEWORTHY",
+  "city": "CLEVELAND",
+  "state": "OH",
+  "cu_type": "1",
+  "tom_code": "98",
+  "limited_inc": "0",
+  "year_opened": "1960",
+  "ACCT_010": 7251105.0,
+  "ACCT_018": 4483609.0,
+  "ACCT_025B": 5589636.0,
+  "ACCT_041B": 14374.0,
+  "ACCT_719": 32000.0,
+  "ACCT_671": 70197.0,
+  "ACCT_300": 0.0,
+  "ACCT_550": 0.0,
+  "ACCT_551": 0.0,
+  "ACCT_083": 838.0,
+  "ACCT_860C": 2272871.0,
+  "ACCT_880": 745853.0,
+  "ACCT_902": 306473.0,
+  "ACCT_068": 0.0,
+  "ACCT_703": 0.0,
+  "ACCT_400A": 582598.0,
+  "ACCT_997": 488258.0,
+  "ACCT_998": 975.0,
+  "ACCT_115": 56403.0,
+  "ACCT_350": 19056.0,
+  "ACCT_117": 138926.0,
+  "ACCT_661A": 106076.0,
+  "ACCT_798A": 0.0,
+  "ACCT_730A": 150.0,
+  "ACCT_730B": 1598774.0,
+  "ACCT_385": 0.0,
+  "ACCT_370": 25963.0,
+  "ACCT_396": 169517.0,
+  "ACCT_397": 2260914.0,
+  "ACCT_618A": 0.0,
+  "ACCT_619": 0.0,
+  "ACCT_009D2": 0.0,
+  "ACCT_397A": 0.0,
+  "ACCT_698A": 0.0,
+  "ACCT_703A": 0.0,
+  "ACCT_386A": 0.0,
+  "ACCT_386B": 0.0,
+  "ACCT_400T1": 528586.0,
+  "ACCT_AS0048": 0.0,
+  "ACCT_IS0017": 0.0
+ },
+ "quarters": [
+  {
+   "quarter": "Q2 2021",
+   "period": "2021-06",
+   "prev_period": "2021-03",
+   "raw": {
+    "name": "NOTEWORTHY",
+    "city": "CLEVELAND",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "0",
+    "year_opened": "1960",
+    "ACCT_010": 6646860.0,
+    "ACCT_018": 4391541.0,
+    "ACCT_025B": 5038571.0,
+    "ACCT_041B": 10673.0,
+    "ACCT_719": 32000.0,
+    "ACCT_671": 142575.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 850.0,
+    "ACCT_860C": 1719186.0,
+    "ACCT_880": 745853.0,
+    "ACCT_902": 248308.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 603803.0,
+    "ACCT_997": 529789.0,
+    "ACCT_998": 1067.4788,
+    "ACCT_115": 116460.0,
+    "ACCT_350": 38157.0,
+    "ACCT_117": 211879.0,
+    "ACCT_661A": 147607.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 150.0,
+    "ACCT_730B": 1280565.0,
+    "ACCT_385": 18285.0,
+    "ACCT_370": 22717.0,
+    "ACCT_396": 174586.0,
+    "ACCT_397": 1683972.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 516169.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 60057.0,
+    "ACCT_350": 19101.0,
+    "ACCT_117": 72953.0,
+    "ACCT_671": 72378.0,
+    "ACCT_661A": 41531.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 1.9,
+    "delinquent_m": 0.011,
+    "allowance_m": 0.032,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 299.82,
+    "delinquency_rate": 0.21,
+    "nim": 2.36,
+    "cost_of_funds": 1.19,
+    "asset_yield": 3.46,
+    "checking_share": 5.65,
+    "outside_share": 40.34,
+    "net_income_m": 0.042,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.072,
+    "net_worth_ratio": 7.97,
+    "net_worth_m": 0.53,
+    "assets_m": 6.647,
+    "loans_m": 5.039,
+    "shares_m": 4.392,
+    "cash_m": 1.281,
+    "nonmember_m": 0.746,
+    "borrowings_m": 1.719,
+    "members": 850
+   }
+  },
+  {
+   "quarter": "Q3 2021",
+   "period": "2021-09",
+   "prev_period": "2021-06",
+   "raw": {
+    "name": "NOTEWORTHY",
+    "city": "CLEVELAND",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "0",
+    "year_opened": "1960",
+    "ACCT_010": 5737346.0,
+    "ACCT_018": 4214139.0,
+    "ACCT_025B": 4316198.0,
+    "ACCT_041B": 10148.0,
+    "ACCT_719": 32000.0,
+    "ACCT_671": 208707.0,
+    "ACCT_300": 29538.0,
+    "ACCT_550": 29538.0,
+    "ACCT_551": 1.0,
+    "ACCT_083": 852.0,
+    "ACCT_860C": 1032471.0,
+    "ACCT_880": 745853.0,
+    "ACCT_902": 269144.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 641147.0,
+    "ACCT_997": 486631.0,
+    "ACCT_998": 1034.3123,
+    "ACCT_115": 178343.0,
+    "ACCT_350": 55274.0,
+    "ACCT_117": 219625.0,
+    "ACCT_661A": 104449.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 150.0,
+    "ACCT_730B": 1095650.0,
+    "ACCT_385": 0.0,
+    "ACCT_370": 20537.0,
+    "ACCT_396": 178082.0,
+    "ACCT_397": 1041241.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 504145.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 61883.0,
+    "ACCT_350": 17117.0,
+    "ACCT_117": 7746.0,
+    "ACCT_671": 66132.0,
+    "ACCT_661A": -43158.0,
+    "ACCT_300": 29538.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 29538.0,
+    "ACCT_551": 1.0
+   },
+   "metrics": {
+    "texas_ratio": 1.96,
+    "delinquent_m": 0.01,
+    "allowance_m": 0.032,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 315.33,
+    "delinquency_rate": 0.24,
+    "nim": 2.89,
+    "cost_of_funds": 1.21,
+    "asset_yield": 4.0,
+    "checking_share": 6.39,
+    "outside_share": 33.89,
+    "net_income_m": -0.043,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.066,
+    "net_worth_ratio": 8.48,
+    "net_worth_m": 0.487,
+    "assets_m": 5.737,
+    "loans_m": 4.316,
+    "shares_m": 4.214,
+    "cash_m": 1.096,
+    "nonmember_m": 0.746,
+    "borrowings_m": 1.032,
+    "members": 852
+   }
+  },
+  {
+   "quarter": "Q4 2021",
+   "period": "2021-12",
+   "prev_period": "2021-09",
+   "raw": {
+    "name": "NOTEWORTHY",
+    "city": "CLEVELAND",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "0",
+    "year_opened": "1960",
+    "ACCT_010": 5215653.0,
+    "ACCT_018": 4197793.0,
+    "ACCT_025B": 3756971.0,
+    "ACCT_041B": 9698.0,
+    "ACCT_719": 32000.0,
+    "ACCT_671": 275149.0,
+    "ACCT_300": 29538.0,
+    "ACCT_550": 29538.0,
+    "ACCT_551": 1.0,
+    "ACCT_083": 855.0,
+    "ACCT_860C": 537414.0,
+    "ACCT_880": 745853.0,
+    "ACCT_902": 360685.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 815877.0,
+    "ACCT_997": 476237.0,
+    "ACCT_998": 1006.9198,
+    "ACCT_115": 239765.0,
+    "ACCT_350": 69304.0,
+    "ACCT_117": 228281.0,
+    "ACCT_661A": 94055.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 150.0,
+    "ACCT_730B": 1138024.0,
+    "ACCT_385": 0.0,
+    "ACCT_370": 33097.0,
+    "ACCT_396": 184231.0,
+    "ACCT_397": 494009.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 464624.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 61422.0,
+    "ACCT_350": 14030.0,
+    "ACCT_117": 8656.0,
+    "ACCT_671": 66442.0,
+    "ACCT_661A": -10394.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 1.91,
+    "delinquent_m": 0.01,
+    "allowance_m": 0.032,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 329.96,
+    "delinquency_rate": 0.26,
+    "nim": 3.46,
+    "cost_of_funds": 1.12,
+    "asset_yield": 4.49,
+    "checking_share": 8.59,
+    "outside_share": 27.1,
+    "net_income_m": -0.01,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.066,
+    "net_worth_ratio": 9.13,
+    "net_worth_m": 0.476,
+    "assets_m": 5.216,
+    "loans_m": 3.757,
+    "shares_m": 4.198,
+    "cash_m": 1.138,
+    "nonmember_m": 0.746,
+    "borrowings_m": 0.537,
+    "members": 855
+   }
+  },
+  {
+   "quarter": "Q1 2022",
+   "period": "2022-03",
+   "prev_period": "2021-12",
+   "raw": {
+    "name": "NOTEWORTHY",
+    "city": "CLEVELAND",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "0",
+    "ismdi": "0",
+    "year_opened": "1960",
+    "ACCT_010": 5020166.0,
+    "ACCT_018": 4263207.0,
+    "ACCT_025B": 3440305.0,
+    "ACCT_041B": 14474.0,
+    "ACCT_719": 29224.0,
+    "ACCT_671": 61296.0,
+    "ACCT_300": -2776.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 853.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 745853.0,
+    "ACCT_902": 410931.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 790992.0,
+    "ACCT_997": 464686.0,
+    "ACCT_998": 978.0,
+    "ACCT_115": 56225.0,
+    "ACCT_350": 12999.0,
+    "ACCT_117": 3743.0,
+    "ACCT_661A": -11551.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 150.0,
+    "ACCT_730B": 1513176.0,
+    "ACCT_385": 0.0,
+    "ACCT_370": 30185.0,
+    "ACCT_396": 205153.0,
+    "ACCT_397": 278593.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 362814.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1513326.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 56225.0,
+    "ACCT_350": 12999.0,
+    "ACCT_117": 3743.0,
+    "ACCT_671": 61296.0,
+    "ACCT_661A": -11551.0,
+    "ACCT_300": -2776.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 2.93,
+    "delinquent_m": 0.014,
+    "allowance_m": 0.029,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 201.91,
+    "delinquency_rate": 0.42,
+    "nim": 3.38,
+    "cost_of_funds": 1.16,
+    "asset_yield": 4.39,
+    "checking_share": 9.64,
+    "outside_share": 17.5,
+    "net_income_m": -0.012,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.061,
+    "net_worth_ratio": 9.26,
+    "net_worth_m": 0.465,
+    "assets_m": 5.02,
+    "loans_m": 3.44,
+    "shares_m": 4.263,
+    "cash_m": 1.513,
+    "nonmember_m": 0.746,
+    "borrowings_m": 0.0,
+    "members": 853
+   }
+  },
+  {
+   "quarter": "Q2 2022",
+   "period": "2022-06",
+   "prev_period": "2022-03",
+   "raw": {
+    "name": "NOTEWORTHY",
+    "city": "CLEVELAND",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "0",
+    "ismdi": "0",
+    "year_opened": "1960",
+    "ACCT_010": 4457655.0,
+    "ACCT_018": 3988640.0,
+    "ACCT_025B": 3295429.0,
+    "ACCT_041B": 37494.0,
+    "ACCT_719": 29224.0,
+    "ACCT_671": 126824.0,
+    "ACCT_300": -2776.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 870.0,
+    "ACCT_860C": 7226.0,
+    "ACCT_880": 744471.0,
+    "ACCT_902": 308321.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 588440.0,
+    "ACCT_997": 454217.0,
+    "ACCT_998": 1020.0,
+    "ACCT_115": 114309.0,
+    "ACCT_350": 25985.0,
+    "ACCT_117": 13704.0,
+    "ACCT_661A": -22020.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 150.0,
+    "ACCT_730B": 1092088.0,
+    "ACCT_385": 0.0,
+    "ACCT_370": 27243.0,
+    "ACCT_396": 203022.0,
+    "ACCT_397": 12708.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 588440.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1092238.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 58084.0,
+    "ACCT_350": 12986.0,
+    "ACCT_117": 9961.0,
+    "ACCT_671": 65528.0,
+    "ACCT_661A": -10469.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 7.76,
+    "delinquent_m": 0.037,
+    "allowance_m": 0.029,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 77.94,
+    "delinquency_rate": 1.14,
+    "nim": 3.81,
+    "cost_of_funds": 1.26,
+    "asset_yield": 4.9,
+    "checking_share": 7.73,
+    "outside_share": 18.81,
+    "net_income_m": -0.01,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.066,
+    "net_worth_ratio": 10.19,
+    "net_worth_m": 0.454,
+    "assets_m": 4.458,
+    "loans_m": 3.295,
+    "shares_m": 3.989,
+    "cash_m": 1.092,
+    "nonmember_m": 0.744,
+    "borrowings_m": 0.007,
+    "members": 870
+   }
+  },
+  {
+   "quarter": "Q3 2022",
+   "period": "2022-09",
+   "prev_period": "2022-06",
+   "raw": {
+    "name": "NOTEWORTHY",
+    "city": "CLEVELAND",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "0",
+    "ismdi": "0",
+    "year_opened": "1960",
+    "ACCT_010": 4452967.0,
+    "ACCT_018": 3993326.0,
+    "ACCT_025B": 3333972.0,
+    "ACCT_041B": 30870.0,
+    "ACCT_719": 28490.0,
+    "ACCT_671": 181136.0,
+    "ACCT_300": -3510.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 873.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 744471.0,
+    "ACCT_902": 301292.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 577449.0,
+    "ACCT_997": 455583.0,
+    "ACCT_998": 1023.0,
+    "ACCT_115": 180480.0,
+    "ACCT_350": 40683.0,
+    "ACCT_117": 17175.0,
+    "ACCT_661A": -20654.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 875.0,
+    "ACCT_730B": 1052040.0,
+    "ACCT_385": 0.0,
+    "ACCT_370": 30076.0,
+    "ACCT_396": 182278.0,
+    "ACCT_397": 6435.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 577449.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1052915.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 66171.0,
+    "ACCT_350": 14698.0,
+    "ACCT_117": 3471.0,
+    "ACCT_671": 54312.0,
+    "ACCT_661A": 1366.0,
+    "ACCT_300": -734.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 6.38,
+    "delinquent_m": 0.031,
+    "allowance_m": 0.028,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 92.29,
+    "delinquency_rate": 0.93,
+    "nim": 4.62,
+    "cost_of_funds": 1.47,
+    "asset_yield": 5.94,
+    "checking_share": 7.54,
+    "outside_share": 18.64,
+    "net_income_m": 0.001,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.054,
+    "net_worth_ratio": 10.23,
+    "net_worth_m": 0.456,
+    "assets_m": 4.453,
+    "loans_m": 3.334,
+    "shares_m": 3.993,
+    "cash_m": 1.053,
+    "nonmember_m": 0.744,
+    "borrowings_m": 0.0,
+    "members": 873
+   }
+  },
+  {
+   "quarter": "Q4 2022",
+   "period": "2022-12",
+   "prev_period": "2022-09",
+   "raw": {
+    "name": "NOTEWORTHY",
+    "city": "CLEVELAND",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "0",
+    "ismdi": "0",
+    "year_opened": "1960",
+    "ACCT_010": 4374083.0,
+    "ACCT_018": 3917545.0,
+    "ACCT_025B": 3336406.0,
+    "ACCT_041B": 43615.0,
+    "ACCT_719": 25280.0,
+    "ACCT_671": 249644.0,
+    "ACCT_300": -5994.0,
+    "ACCT_550": 726.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 881.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 744471.0,
+    "ACCT_902": 327781.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 569144.0,
+    "ACCT_997": 453043.0,
+    "ACCT_998": 1036.0,
+    "ACCT_115": 254296.0,
+    "ACCT_350": 51367.0,
+    "ACCT_117": 17527.0,
+    "ACCT_661A": -23194.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 150.0,
+    "ACCT_730B": 974352.0,
+    "ACCT_385": 0.0,
+    "ACCT_370": 27539.0,
+    "ACCT_396": 198620.0,
+    "ACCT_397": 5513.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 569144.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 974502.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 73816.0,
+    "ACCT_350": 10684.0,
+    "ACCT_117": 352.0,
+    "ACCT_671": 68508.0,
+    "ACCT_661A": -2540.0,
+    "ACCT_300": -2484.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 726.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 9.12,
+    "delinquent_m": 0.044,
+    "allowance_m": 0.025,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 57.96,
+    "delinquency_rate": 1.31,
+    "nim": 5.72,
+    "cost_of_funds": 1.08,
+    "asset_yield": 6.69,
+    "checking_share": 8.37,
+    "outside_share": 19.0,
+    "net_income_m": -0.003,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.069,
+    "net_worth_ratio": 10.36,
+    "net_worth_m": 0.453,
+    "assets_m": 4.374,
+    "loans_m": 3.336,
+    "shares_m": 3.918,
+    "cash_m": 0.975,
+    "nonmember_m": 0.744,
+    "borrowings_m": 0.0,
+    "members": 881
+   }
+  },
+  {
+   "quarter": "Q1 2023",
+   "period": "2023-03",
+   "prev_period": "2022-12",
+   "raw": {
+    "name": "NOTEWORTHY",
+    "city": "CLEVELAND",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "0",
+    "ismdi": "0",
+    "year_opened": "1960",
+    "ACCT_010": 4254898.0,
+    "ACCT_018": 3769394.0,
+    "ACCT_025B": 3258343.0,
+    "ACCT_041B": 47285.0,
+    "ACCT_719": 30253.0,
+    "ACCT_671": 57981.0,
+    "ACCT_300": 4974.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 6970.0,
+    "ACCT_083": 874.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 744471.0,
+    "ACCT_902": 285058.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 485061.0,
+    "ACCT_997": 479899.0,
+    "ACCT_998": 1128.0,
+    "ACCT_115": 76339.0,
+    "ACCT_350": 12144.0,
+    "ACCT_117": 25616.0,
+    "ACCT_661A": 26856.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 150.0,
+    "ACCT_730B": 935539.0,
+    "ACCT_385": 0.0,
+    "ACCT_370": 25088.0,
+    "ACCT_396": 196342.0,
+    "ACCT_397": 14912.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 485061.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 935689.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 76339.0,
+    "ACCT_350": 12144.0,
+    "ACCT_117": 25616.0,
+    "ACCT_671": 57981.0,
+    "ACCT_661A": 26856.0,
+    "ACCT_300": 4974.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 6970.0
+   },
+   "metrics": {
+    "texas_ratio": 9.27,
+    "delinquent_m": 0.047,
+    "allowance_m": 0.03,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 63.98,
+    "delinquency_rate": 1.45,
+    "nim": 5.95,
+    "cost_of_funds": 1.26,
+    "asset_yield": 7.08,
+    "checking_share": 7.56,
+    "outside_share": 19.75,
+    "net_income_m": 0.027,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.058,
+    "net_worth_ratio": 11.28,
+    "net_worth_m": 0.48,
+    "assets_m": 4.255,
+    "loans_m": 3.258,
+    "shares_m": 3.769,
+    "cash_m": 0.936,
+    "nonmember_m": 0.744,
+    "borrowings_m": 0.0,
+    "members": 874
+   }
+  },
+  {
+   "quarter": "Q2 2023",
+   "period": "2023-06",
+   "prev_period": "2023-03",
+   "raw": {
+    "name": "NOTEWORTHY",
+    "city": "CLEVELAND",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "0",
+    "ismdi": "0",
+    "year_opened": "1960",
+    "ACCT_010": 4332382.0,
+    "ACCT_018": 3833145.0,
+    "ACCT_025B": 3395388.0,
+    "ACCT_041B": 34829.0,
+    "ACCT_719": 26619.0,
+    "ACCT_671": 119209.0,
+    "ACCT_300": 1340.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 7051.0,
+    "ACCT_083": 865.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 744471.0,
+    "ACCT_902": 366402.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 478801.0,
+    "ACCT_997": 494940.0,
+    "ACCT_998": 1142.0,
+    "ACCT_115": 156945.0,
+    "ACCT_350": 24673.0,
+    "ACCT_117": 30174.0,
+    "ACCT_661A": 41897.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 150.0,
+    "ACCT_730B": 868850.0,
+    "ACCT_385": 22603.0,
+    "ACCT_370": 0.0,
+    "ACCT_396": 184337.0,
+    "ACCT_397": 12890.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 478801.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 869000.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 80606.0,
+    "ACCT_350": 12529.0,
+    "ACCT_117": 4558.0,
+    "ACCT_671": 61228.0,
+    "ACCT_661A": 15041.0,
+    "ACCT_300": -3634.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 81.0
+   },
+   "metrics": {
+    "texas_ratio": 6.68,
+    "delinquent_m": 0.035,
+    "allowance_m": 0.027,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 76.43,
+    "delinquency_rate": 1.03,
+    "nim": 6.34,
+    "cost_of_funds": 1.32,
+    "asset_yield": 7.51,
+    "checking_share": 9.56,
+    "outside_share": 19.42,
+    "net_income_m": 0.015,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.061,
+    "net_worth_ratio": 11.42,
+    "net_worth_m": 0.495,
+    "assets_m": 4.332,
+    "loans_m": 3.395,
+    "shares_m": 3.833,
+    "cash_m": 0.869,
+    "nonmember_m": 0.744,
+    "borrowings_m": 0.0,
+    "members": 865
+   }
+  },
+  {
+   "quarter": "Q3 2023",
+   "period": "2023-09",
+   "prev_period": "2023-06",
+   "raw": {
+    "name": "NOTEWORTHY",
+    "city": "Cleveland",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "0",
+    "ismdi": "0",
+    "year_opened": "1960",
+    "ACCT_010": 4236417.0,
+    "ACCT_018": 3729570.0,
+    "ACCT_025B": 3445237.0,
+    "ACCT_041B": 42687.0,
+    "ACCT_719": 26619.0,
+    "ACCT_671": 182587.0,
+    "ACCT_300": 1340.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 7051.0,
+    "ACCT_083": 850.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 744471.0,
+    "ACCT_902": 328948.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 472254.0,
+    "ACCT_997": 502815.0,
+    "ACCT_998": 1187.0,
+    "ACCT_115": 241379.0,
+    "ACCT_350": 41378.0,
+    "ACCT_117": 33698.0,
+    "ACCT_661A": 49772.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 150.0,
+    "ACCT_730B": 727038.0,
+    "ACCT_385": 20076.0,
+    "ACCT_370": 0.0,
+    "ACCT_396": 169222.0,
+    "ACCT_397": 48580.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 472254.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 727188.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 84434.0,
+    "ACCT_350": 16705.0,
+    "ACCT_117": 3524.0,
+    "ACCT_671": 63378.0,
+    "ACCT_661A": 7875.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 8.06,
+    "delinquent_m": 0.043,
+    "allowance_m": 0.027,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 62.36,
+    "delinquency_rate": 1.24,
+    "nim": 6.32,
+    "cost_of_funds": 1.77,
+    "asset_yield": 7.88,
+    "checking_share": 8.82,
+    "outside_share": 19.96,
+    "net_income_m": 0.008,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.063,
+    "net_worth_ratio": 11.87,
+    "net_worth_m": 0.503,
+    "assets_m": 4.236,
+    "loans_m": 3.445,
+    "shares_m": 3.73,
+    "cash_m": 0.727,
+    "nonmember_m": 0.744,
+    "borrowings_m": 0.0,
+    "members": 850
+   }
+  },
+  {
+   "quarter": "Q4 2023",
+   "period": "2023-12",
+   "prev_period": "2023-09",
+   "raw": {
+    "name": "NOTEWORTHY",
+    "city": "Cleveland",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "0",
+    "ismdi": "0",
+    "year_opened": "1960",
+    "ACCT_010": 4321773.0,
+    "ACCT_018": 3827718.0,
+    "ACCT_025B": 3390495.0,
+    "ACCT_041B": 63646.0,
+    "ACCT_719": 26619.0,
+    "ACCT_671": 259412.0,
+    "ACCT_300": 1340.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 800.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 745222.0,
+    "ACCT_902": 347340.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 506440.0,
+    "ACCT_997": 491946.0,
+    "ACCT_998": 1138.0,
+    "ACCT_115": 323179.0,
+    "ACCT_350": 61393.0,
+    "ACCT_117": 37867.0,
+    "ACCT_661A": 38901.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 150.0,
+    "ACCT_730B": 865880.0,
+    "ACCT_385": 13629.0,
+    "ACCT_370": 0.0,
+    "ACCT_396": 177918.0,
+    "ACCT_397": 47564.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 506440.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 866030.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 81800.0,
+    "ACCT_350": 20015.0,
+    "ACCT_117": 4169.0,
+    "ACCT_671": 76825.0,
+    "ACCT_661A": -10871.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": -7051.0
+   },
+   "metrics": {
+    "texas_ratio": 12.27,
+    "delinquent_m": 0.064,
+    "allowance_m": 0.027,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 41.82,
+    "delinquency_rate": 1.88,
+    "nim": 5.78,
+    "cost_of_funds": 2.12,
+    "asset_yield": 7.65,
+    "checking_share": 9.07,
+    "outside_share": 19.47,
+    "net_income_m": -0.011,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.077,
+    "net_worth_ratio": 11.38,
+    "net_worth_m": 0.492,
+    "assets_m": 4.322,
+    "loans_m": 3.39,
+    "shares_m": 3.828,
+    "cash_m": 0.866,
+    "nonmember_m": 0.745,
+    "borrowings_m": 0.0,
+    "members": 800
+   }
+  },
+  {
+   "quarter": "Q1 2024",
+   "period": "2024-03",
+   "prev_period": "2023-12",
+   "raw": {
+    "name": "NOTEWORTHY",
+    "city": "Cleveland",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "0",
+    "ismdi": "0",
+    "year_opened": "1960",
+    "ACCT_010": 4156571.0,
+    "ACCT_018": 3659960.0,
+    "ACCT_025B": 3235661.0,
+    "ACCT_041B": 72343.0,
+    "ACCT_719": 26460.0,
+    "ACCT_671": 73203.0,
+    "ACCT_300": 1340.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 743.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 744471.0,
+    "ACCT_902": 273572.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 496962.0,
+    "ACCT_997": 482650.0,
+    "ACCT_998": 1161.0,
+    "ACCT_115": 83897.0,
+    "ACCT_350": 22953.0,
+    "ACCT_117": 4303.0,
+    "ACCT_661A": -9296.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 150.0,
+    "ACCT_730B": 837645.0,
+    "ACCT_385": 0.0,
+    "ACCT_370": 3622.0,
+    "ACCT_396": 160965.0,
+    "ACCT_397": 24400.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 496962.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 837795.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 83897.0,
+    "ACCT_350": 22953.0,
+    "ACCT_117": 4303.0,
+    "ACCT_671": 73203.0,
+    "ACCT_661A": -9296.0,
+    "ACCT_300": 1340.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 14.21,
+    "delinquent_m": 0.072,
+    "allowance_m": 0.026,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 36.58,
+    "delinquency_rate": 2.24,
+    "nim": 5.75,
+    "cost_of_funds": 2.45,
+    "asset_yield": 7.92,
+    "checking_share": 7.47,
+    "outside_share": 20.34,
+    "net_income_m": -0.009,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.073,
+    "net_worth_ratio": 11.61,
+    "net_worth_m": 0.483,
+    "assets_m": 4.157,
+    "loans_m": 3.236,
+    "shares_m": 3.66,
+    "cash_m": 0.838,
+    "nonmember_m": 0.744,
+    "borrowings_m": 0.0,
+    "members": 743
+   }
+  },
+  {
+   "quarter": "Q2 2024",
+   "period": "2024-06",
+   "prev_period": "2024-03",
+   "raw": {
+    "name": "NOTEWORTHY",
+    "city": "Cleveland",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "0",
+    "ismdi": "0",
+    "year_opened": "1960",
+    "ACCT_010": 4271333.0,
+    "ACCT_018": 3808080.0,
+    "ACCT_025B": 3241055.0,
+    "ACCT_041B": 45905.0,
+    "ACCT_719": 18080.0,
+    "ACCT_671": 154734.0,
+    "ACCT_300": 15874.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 800.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 744471.0,
+    "ACCT_902": 351808.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 432777.0,
+    "ACCT_997": 446393.0,
+    "ACCT_998": 1045.0,
+    "ACCT_115": 161029.0,
+    "ACCT_350": 45910.0,
+    "ACCT_117": 9937.0,
+    "ACCT_661A": -45552.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 150.0,
+    "ACCT_730B": 956381.0,
+    "ACCT_385": 0.0,
+    "ACCT_370": 2962.0,
+    "ACCT_396": 155228.0,
+    "ACCT_397": 36694.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 432776.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 956531.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 77132.0,
+    "ACCT_350": 22957.0,
+    "ACCT_117": 5634.0,
+    "ACCT_671": 81531.0,
+    "ACCT_661A": -36256.0,
+    "ACCT_300": 14534.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 9.88,
+    "delinquent_m": 0.046,
+    "allowance_m": 0.018,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 39.39,
+    "delinquency_rate": 1.42,
+    "nim": 5.14,
+    "cost_of_funds": 2.46,
+    "asset_yield": 7.32,
+    "checking_share": 9.24,
+    "outside_share": 19.55,
+    "net_income_m": -0.036,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.082,
+    "net_worth_ratio": 10.45,
+    "net_worth_m": 0.446,
+    "assets_m": 4.271,
+    "loans_m": 3.241,
+    "shares_m": 3.808,
+    "cash_m": 0.957,
+    "nonmember_m": 0.744,
+    "borrowings_m": 0.0,
+    "members": 800
+   }
+  },
+  {
+   "quarter": "Q3 2024",
+   "period": "2024-09",
+   "prev_period": "2024-06",
+   "raw": {
+    "name": "NOTEWORTHY",
+    "city": "Cleveland",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "0",
+    "ismdi": "0",
+    "year_opened": "1960",
+    "ACCT_010": 3943257.0,
+    "ACCT_018": 3496379.0,
+    "ACCT_025B": 3246253.0,
+    "ACCT_041B": 23828.0,
+    "ACCT_719": 18080.0,
+    "ACCT_671": 237129.0,
+    "ACCT_300": 15874.0,
+    "ACCT_550": 24255.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 800.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 744471.0,
+    "ACCT_902": 274220.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 301219.0,
+    "ACCT_997": 444545.0,
+    "ACCT_998": 1127.0,
+    "ACCT_115": 245360.0,
+    "ACCT_350": 58798.0,
+    "ACCT_117": 16414.0,
+    "ACCT_661A": -50027.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 150.0,
+    "ACCT_730B": 625108.0,
+    "ACCT_385": 0.0,
+    "ACCT_370": 2288.0,
+    "ACCT_396": 102723.0,
+    "ACCT_397": 33790.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 301219.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 625258.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 84331.0,
+    "ACCT_350": 12888.0,
+    "ACCT_117": 6477.0,
+    "ACCT_671": 82395.0,
+    "ACCT_661A": -4475.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 24255.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 5.15,
+    "delinquent_m": 0.024,
+    "allowance_m": 0.018,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 75.88,
+    "delinquency_rate": 0.73,
+    "nim": 6.96,
+    "cost_of_funds": 1.41,
+    "asset_yield": 8.21,
+    "checking_share": 7.84,
+    "outside_share": 21.29,
+    "net_income_m": -0.004,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.082,
+    "net_worth_ratio": 11.27,
+    "net_worth_m": 0.445,
+    "assets_m": 3.943,
+    "loans_m": 3.246,
+    "shares_m": 3.496,
+    "cash_m": 0.625,
+    "nonmember_m": 0.744,
+    "borrowings_m": 0.0,
+    "members": 800
+   }
+  },
+  {
+   "quarter": "Q4 2024",
+   "period": "2024-12",
+   "prev_period": "2024-09",
+   "raw": {
+    "ACCT_AS0009": 468643.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 259923.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_997": 454367.0,
+    "ACCT_998": 1157.0,
+    "ACCT_115": 342916.0,
+    "ACCT_350": 81105.0,
+    "ACCT_117": 21706.0,
+    "ACCT_661A": -37578.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 150.0,
+    "ACCT_730B": 468493.0,
+    "ACCT_385": 0.0,
+    "ACCT_370": 1603.0,
+    "ACCT_396": 105363.0,
+    "ACCT_397": 32334.0,
+    "ACCT_618A": 0.0,
+    "ACCT_010": 3926506.0,
+    "ACCT_018": 3459203.0,
+    "ACCT_025B": 3382898.0,
+    "ACCT_041B": 20875.0,
+    "ACCT_719": 18080.0,
+    "ACCT_671": 305221.0,
+    "ACCT_300": 15874.0,
+    "ACCT_550": 24255.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 791.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 744471.0,
+    "ACCT_902": 339768.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 262605.0,
+    "name": "NOTEWORTHY",
+    "city": "Cleveland",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "0",
+    "ismdi": "False",
+    "year_opened": "1960"
+   },
+   "flows": {
+    "ACCT_115": 97556.0,
+    "ACCT_350": 22307.0,
+    "ACCT_117": 5292.0,
+    "ACCT_671": 68092.0,
+    "ACCT_661A": 12449.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 4.42,
+    "delinquent_m": 0.021,
+    "allowance_m": 0.018,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 86.61,
+    "delinquency_rate": 0.62,
+    "nim": 7.65,
+    "cost_of_funds": 2.57,
+    "asset_yield": 9.92,
+    "checking_share": 9.82,
+    "outside_share": 21.52,
+    "net_income_m": 0.012,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.068,
+    "net_worth_ratio": 11.57,
+    "net_worth_m": 0.454,
+    "assets_m": 3.927,
+    "loans_m": 3.383,
+    "shares_m": 3.459,
+    "cash_m": 0.469,
+    "nonmember_m": 0.744,
+    "borrowings_m": 0.0,
+    "members": 791
+   }
+  },
+  {
+   "quarter": "Q1 2025",
+   "period": "2025-03",
+   "prev_period": "2024-12",
+   "raw": {
+    "name": "NOTEWORTHY",
+    "city": "Cleveland",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "0",
+    "ismdi": "False",
+    "year_opened": "1960",
+    "ACCT_010": 4101699.0,
+    "ACCT_018": 3633118.0,
+    "ACCT_025B": 3392270.0,
+    "ACCT_041B": 12522.0,
+    "ACCT_719": 7566.0,
+    "ACCT_671": 71342.0,
+    "ACCT_300": 13950.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 790.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 945853.0,
+    "ACCT_902": 339768.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 262605.0,
+    "ACCT_997": 456029.0,
+    "ACCT_998": 1112.0,
+    "ACCT_115": 106520.0,
+    "ACCT_350": 23470.0,
+    "ACCT_117": 3903.0,
+    "ACCT_661A": 1661.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 150.0,
+    "ACCT_730B": 590701.0,
+    "ACCT_385": 0.0,
+    "ACCT_370": 906.0,
+    "ACCT_396": 101760.0,
+    "ACCT_397": 30845.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 253020.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 590851.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 106520.0,
+    "ACCT_350": 23470.0,
+    "ACCT_117": 3903.0,
+    "ACCT_671": 71342.0,
+    "ACCT_661A": 1661.0,
+    "ACCT_300": 13950.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 2.7,
+    "delinquent_m": 0.013,
+    "allowance_m": 0.008,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 60.42,
+    "delinquency_rate": 0.37,
+    "nim": 8.28,
+    "cost_of_funds": 2.65,
+    "asset_yield": 10.61,
+    "checking_share": 9.35,
+    "outside_share": 26.03,
+    "net_income_m": 0.002,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.071,
+    "net_worth_ratio": 11.12,
+    "net_worth_m": 0.456,
+    "assets_m": 4.102,
+    "loans_m": 3.392,
+    "shares_m": 3.633,
+    "cash_m": 0.591,
+    "nonmember_m": 0.946,
+    "borrowings_m": 0.0,
+    "members": 790
+   }
+  },
+  {
+   "quarter": "Q2 2025",
+   "period": "2025-06",
+   "prev_period": "2025-03",
+   "raw": {
+    "name": "NOTEWORTHY",
+    "city": "Cleveland",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "0",
+    "ismdi": "False",
+    "year_opened": "1960",
+    "ACCT_010": 5211935.0,
+    "ACCT_018": 4119549.0,
+    "ACCT_025B": 3720057.0,
+    "ACCT_041B": 56747.0,
+    "ACCT_719": 7566.0,
+    "ACCT_671": 148730.0,
+    "ACCT_300": 13950.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 727.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 1446066.0,
+    "ACCT_902": 249273.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 245720.0,
+    "ACCT_997": 430684.0,
+    "ACCT_998": 826.0,
+    "ACCT_115": 185221.0,
+    "ACCT_350": 54872.0,
+    "ACCT_117": 8650.0,
+    "ACCT_661A": -23681.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 150.0,
+    "ACCT_730B": 1410826.0,
+    "ACCT_385": 0.0,
+    "ACCT_370": 198.0,
+    "ACCT_396": 198042.0,
+    "ACCT_397": 29381.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 245720.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1410976.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 78701.0,
+    "ACCT_350": 31402.0,
+    "ACCT_117": 4747.0,
+    "ACCT_671": 77388.0,
+    "ACCT_661A": -25342.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 12.95,
+    "delinquent_m": 0.057,
+    "allowance_m": 0.008,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 13.33,
+    "delinquency_rate": 1.53,
+    "nim": 4.06,
+    "cost_of_funds": 3.24,
+    "asset_yield": 6.76,
+    "checking_share": 6.05,
+    "outside_share": 35.1,
+    "net_income_m": -0.025,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.077,
+    "net_worth_ratio": 8.26,
+    "net_worth_m": 0.431,
+    "assets_m": 5.212,
+    "loans_m": 3.72,
+    "shares_m": 4.12,
+    "cash_m": 1.411,
+    "nonmember_m": 1.446,
+    "borrowings_m": 0.0,
+    "members": 727
+   }
+  },
+  {
+   "quarter": "Q3 2025",
+   "period": "2025-09",
+   "prev_period": "2025-06",
+   "raw": {
+    "name": "NOTEWORTHY",
+    "city": "Cleveland",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "0",
+    "ismdi": "False",
+    "year_opened": "1960",
+    "ACCT_010": 4626722.0,
+    "ACCT_018": 4605552.0,
+    "ACCT_025B": 3868434.0,
+    "ACCT_041B": 93357.0,
+    "ACCT_719": 928.0,
+    "ACCT_671": 254282.0,
+    "ACCT_300": 17565.0,
+    "ACCT_550": 18545.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 728.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 1696777.0,
+    "ACCT_902": 222723.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 402092.0,
+    "ACCT_998": 869.0,
+    "ACCT_115": 299401.0,
+    "ACCT_350": 92836.0,
+    "ACCT_117": 13006.0,
+    "ACCT_661A": -52276.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 150.0,
+    "ACCT_730B": 668938.0,
+    "ACCT_385": 0.0,
+    "ACCT_370": 0.0,
+    "ACCT_396": 195839.0,
+    "ACCT_397": 27874.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 502514.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 669088.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 114180.0,
+    "ACCT_350": 37964.0,
+    "ACCT_117": 4356.0,
+    "ACCT_671": 105552.0,
+    "ACCT_661A": -28595.0,
+    "ACCT_300": 3615.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 18545.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 23.16,
+    "delinquent_m": 0.093,
+    "allowance_m": 0.001,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 0.99,
+    "delinquency_rate": 2.41,
+    "nim": 6.2,
+    "cost_of_funds": 3.48,
+    "asset_yield": 9.28,
+    "checking_share": 4.84,
+    "outside_share": 36.84,
+    "net_income_m": -0.029,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.106,
+    "net_worth_ratio": 8.69,
+    "net_worth_m": 0.402,
+    "assets_m": 4.627,
+    "loans_m": 3.868,
+    "shares_m": 4.606,
+    "cash_m": 0.669,
+    "nonmember_m": 1.697,
+    "borrowings_m": 0.0,
+    "members": 728
+   }
+  },
+  {
+   "quarter": "Q4 2025",
+   "period": "2025-12",
+   "prev_period": "2025-09",
+   "raw": {
+    "name": "NOTEWORTHY",
+    "city": "Cleveland",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "0",
+    "ismdi": "False",
+    "year_opened": "1960",
+    "ACCT_010": 4749976.0,
+    "ACCT_018": 4703082.0,
+    "ACCT_025B": 3621471.0,
+    "ACCT_041B": 80390.0,
+    "ACCT_719": 928.0,
+    "ACCT_671": 657634.0,
+    "ACCT_300": 7566.0,
+    "ACCT_550": 18545.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 713.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 1451518.0,
+    "ACCT_902": 222592.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 43905.0,
+    "ACCT_998": 92.0,
+    "ACCT_115": 381656.0,
+    "ACCT_350": 133913.0,
+    "ACCT_117": 16995.0,
+    "ACCT_661A": -400462.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 150.0,
+    "ACCT_730B": 635749.0,
+    "ACCT_385": 0.0,
+    "ACCT_370": 0.0,
+    "ACCT_396": 128663.0,
+    "ACCT_397": 25748.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 482735.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 635899.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 82255.0,
+    "ACCT_350": 41077.0,
+    "ACCT_117": 3989.0,
+    "ACCT_671": 403352.0,
+    "ACCT_661A": -348186.0,
+    "ACCT_300": -9999.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 179.31,
+    "delinquent_m": 0.08,
+    "allowance_m": 0.001,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 1.15,
+    "delinquency_rate": 2.22,
+    "nim": 3.51,
+    "cost_of_funds": 3.53,
+    "asset_yield": 7.02,
+    "checking_share": 4.73,
+    "outside_share": 30.86,
+    "net_income_m": -0.348,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.403,
+    "net_worth_ratio": 0.92,
+    "net_worth_m": 0.044,
+    "assets_m": 4.75,
+    "loans_m": 3.621,
+    "shares_m": 4.703,
+    "cash_m": 0.636,
+    "nonmember_m": 1.452,
+    "borrowings_m": 0.0,
+    "members": 713
+   }
+  },
+  {
+   "quarter": "Q1 2026",
+   "period": "2026-03",
+   "prev_period": "2025-12",
+   "raw": {
+    "name": "NOTEWORTHY",
+    "city": "Cleveland",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "0",
+    "ismdi": "False",
+    "year_opened": "1960",
+    "ACCT_010": 5444397.0,
+    "ACCT_018": 5363473.0,
+    "ACCT_025B": 3350993.0,
+    "ACCT_041B": 59926.0,
+    "ACCT_719": 928.0,
+    "ACCT_671": 61864.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 692.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 1454227.0,
+    "ACCT_902": 283560.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 365156.0,
+    "ACCT_997": 12388.0,
+    "ACCT_998": 23.0,
+    "ACCT_115": 76365.0,
+    "ACCT_350": 47857.0,
+    "ACCT_117": 1838.0,
+    "ACCT_661A": -31518.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 4107.0,
+    "ACCT_730B": 1590621.0,
+    "ACCT_385": 0.0,
+    "ACCT_370": 0.0,
+    "ACCT_396": 124015.0,
+    "ACCT_397": 3778.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 414296.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1594728.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 76365.0,
+    "ACCT_350": 47857.0,
+    "ACCT_117": 1838.0,
+    "ACCT_671": 61864.0,
+    "ACCT_661A": -31518.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 450.03,
+    "delinquent_m": 0.06,
+    "allowance_m": 0.001,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 1.55,
+    "delinquency_rate": 1.79,
+    "nim": 2.24,
+    "cost_of_funds": 3.8,
+    "asset_yield": 5.99,
+    "checking_share": 5.29,
+    "outside_share": 27.11,
+    "net_income_m": -0.032,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.062,
+    "net_worth_ratio": 0.23,
+    "net_worth_m": 0.012,
+    "assets_m": 5.444,
+    "loans_m": 3.351,
+    "shares_m": 5.363,
+    "cash_m": 1.595,
+    "nonmember_m": 1.454,
+    "borrowings_m": 0.0,
+    "members": 692
+   }
+  }
+ ],
+ "series": {
+  "texas_ratio": [
+   {
+    "quarter": "Q2 2021",
+    "value": 1.9
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 1.96
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 1.91
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 2.93
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 7.76
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 6.38
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 9.12
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 9.27
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 6.68
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 8.06
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 12.27
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 14.21
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 9.88
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 5.15
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 4.42
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 2.7
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 12.95
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 23.16
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 179.31
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 450.03
+   }
+  ],
+  "delinquent_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 0.011
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.01
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.01
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.014
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.037
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.031
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.044
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.047
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.035
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.043
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.064
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.072
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.046
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.024
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.021
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.013
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.057
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.093
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.08
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.06
+   }
+  ],
+  "allowance_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 0.032
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.032
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.032
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.029
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.029
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.028
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.025
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.03
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.027
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.027
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.027
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.026
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.018
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.018
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.018
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.008
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.008
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.001
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.001
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.001
+   }
+  ],
+  "intangibles_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.0
+   }
+  ],
+  "reserve_coverage": [
+   {
+    "quarter": "Q2 2021",
+    "value": 299.82
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 315.33
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 329.96
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 201.91
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 77.94
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 92.29
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 57.96
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 63.98
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 76.43
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 62.36
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 41.82
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 36.58
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 39.39
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 75.88
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 86.61
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 60.42
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 13.33
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.99
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 1.15
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 1.55
+   }
+  ],
+  "delinquency_rate": [
+   {
+    "quarter": "Q2 2021",
+    "value": 0.21
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.24
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.26
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.42
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 1.14
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.93
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 1.31
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 1.45
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 1.03
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 1.24
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 1.88
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 2.24
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 1.42
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.73
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.62
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.37
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 1.53
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 2.41
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 2.22
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 1.79
+   }
+  ],
+  "nim": [
+   {
+    "quarter": "Q2 2021",
+    "value": 2.36
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 2.89
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 3.46
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 3.38
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 3.81
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 4.62
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 5.72
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 5.95
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 6.34
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 6.32
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 5.78
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 5.75
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 5.14
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 6.96
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 7.65
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 8.28
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 4.06
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 6.2
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 3.51
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 2.24
+   }
+  ],
+  "cost_of_funds": [
+   {
+    "quarter": "Q2 2021",
+    "value": 1.19
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 1.21
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 1.12
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 1.16
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 1.26
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 1.47
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 1.08
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 1.26
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 1.32
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 1.77
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 2.12
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 2.45
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 2.46
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 1.41
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 2.57
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 2.65
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 3.24
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 3.48
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 3.53
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 3.8
+   }
+  ],
+  "asset_yield": [
+   {
+    "quarter": "Q2 2021",
+    "value": 3.46
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 4.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 4.49
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 4.39
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 4.9
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 5.94
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 6.69
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 7.08
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 7.51
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 7.88
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 7.65
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 7.92
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 7.32
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 8.21
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 9.92
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 10.61
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 6.76
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 9.28
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 7.02
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 5.99
+   }
+  ],
+  "checking_share": [
+   {
+    "quarter": "Q2 2021",
+    "value": 5.65
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 6.39
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 8.59
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 9.64
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 7.73
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 7.54
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 8.37
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 7.56
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 9.56
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 8.82
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 9.07
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 7.47
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 9.24
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 7.84
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 9.82
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 9.35
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 6.05
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 4.84
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 4.73
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 5.29
+   }
+  ],
+  "outside_share": [
+   {
+    "quarter": "Q2 2021",
+    "value": 40.34
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 33.89
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 27.1
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 17.5
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 18.81
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 18.64
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 19.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 19.75
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 19.42
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 19.96
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 19.47
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 20.34
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 19.55
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 21.29
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 21.52
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 26.03
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 35.1
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 36.84
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 30.86
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 27.11
+   }
+  ],
+  "net_income_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 0.042
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": -0.043
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": -0.01
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": -0.012
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": -0.01
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.001
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": -0.003
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.027
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.015
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.008
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": -0.011
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": -0.009
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": -0.036
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": -0.004
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.012
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.002
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": -0.025
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": -0.029
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": -0.348
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": -0.032
+   }
+  ],
+  "provision_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.0
+   }
+  ],
+  "noninterest_expense_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 0.072
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.066
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.066
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.061
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.066
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.054
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.069
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.058
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.061
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.063
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.077
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.073
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.082
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.082
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.068
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.071
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.077
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.106
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.403
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.062
+   }
+  ],
+  "net_worth_ratio": [
+   {
+    "quarter": "Q2 2021",
+    "value": 7.97
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 8.48
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 9.13
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 9.26
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 10.19
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 10.23
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 10.36
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 11.28
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 11.42
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 11.87
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 11.38
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 11.61
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 10.45
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 11.27
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 11.57
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 11.12
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 8.26
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 8.69
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.92
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.23
+   }
+  ],
+  "net_worth_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 0.53
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.487
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.476
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.465
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.454
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.456
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.453
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.48
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.495
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.503
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.492
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.483
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.446
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.445
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.454
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.456
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.431
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.402
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.044
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.012
+   }
+  ],
+  "assets_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 6.647
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 5.737
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 5.216
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 5.02
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 4.458
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 4.453
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 4.374
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 4.255
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 4.332
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 4.236
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 4.322
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 4.157
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 4.271
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 3.943
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 3.927
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 4.102
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 5.212
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 4.627
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 4.75
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 5.444
+   }
+  ],
+  "loans_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 5.039
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 4.316
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 3.757
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 3.44
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 3.295
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 3.334
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 3.336
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 3.258
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 3.395
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 3.445
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 3.39
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 3.236
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 3.241
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 3.246
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 3.383
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 3.392
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 3.72
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 3.868
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 3.621
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 3.351
+   }
+  ],
+  "shares_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 4.392
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 4.214
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 4.198
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 4.263
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 3.989
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 3.993
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 3.918
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 3.769
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 3.833
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 3.73
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 3.828
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 3.66
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 3.808
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 3.496
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 3.459
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 3.633
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 4.12
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 4.606
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 4.703
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 5.363
+   }
+  ],
+  "cash_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 1.281
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 1.096
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 1.138
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 1.513
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 1.092
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 1.053
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.975
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.936
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.869
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.727
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.866
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.838
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.957
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.625
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.469
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.591
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 1.411
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.669
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.636
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 1.595
+   }
+  ],
+  "nonmember_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 0.746
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.746
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.746
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.746
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.744
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.744
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.744
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.744
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.744
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.744
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.745
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.744
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.744
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.744
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.744
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.946
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 1.446
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 1.697
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 1.452
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 1.454
+   }
+  ],
+  "borrowings_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 1.719
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 1.032
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.537
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.007
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.0
+   }
+  ],
+  "members": [
+   {
+    "quarter": "Q2 2021",
+    "value": 850
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 852
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 855
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 853
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 870
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 873
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 881
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 874
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 865
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 850
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 800
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 743
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 800
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 800
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 791
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 790
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 727
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 728
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 713
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 692
+   }
+  ]
+ },
+ "facts": {
+  "first_quarter": "Q2 2021",
+  "last_quarter": "Q1 2026",
+  "n_quarters": 20,
+  "texas_first": 1.9,
+  "texas_last": 450.03,
+  "delinquent_first_m": 0.011,
+  "delinquent_last_m": 0.06,
+  "allowance_first_m": 0.032,
+  "allowance_last_m": 0.001,
+  "coverage_first": 299.82,
+  "coverage_last": 1.55,
+  "delinquency_rate_first": 0.21,
+  "delinquency_rate_last": 1.79,
+  "nim_first": 2.36,
+  "nim_last": 2.24,
+  "cof_first": 1.19,
+  "cof_last": 3.8,
+  "yield_first": 3.46,
+  "yield_last": 5.99,
+  "checking_first": 5.65,
+  "checking_last": 5.29,
+  "outside_first": 40.34,
+  "outside_last": 27.11,
+  "nwr_first": 7.97,
+  "nwr_last": 0.23,
+  "net_worth_first_m": 0.53,
+  "net_worth_last_m": 0.012,
+  "assets_first_m": 6.647,
+  "assets_last_m": 5.444,
+  "loans_first_m": 5.039,
+  "loans_last_m": 3.351,
+  "shares_first_m": 4.392,
+  "shares_last_m": 5.363,
+  "cash_first_m": 1.281,
+  "cash_last_m": 1.595,
+  "nonmember_first_m": 0.746,
+  "nonmember_last_m": 1.454,
+  "borrowings_first_m": 1.719,
+  "borrowings_last_m": 0.0,
+  "members_first": 850,
+  "members_last": 692,
+  "texas_peak": 450.03,
+  "texas_peak_quarter": "Q1 2026",
+  "outside_peak": 40.34,
+  "outside_peak_quarter": "Q2 2021",
+  "nwr_peak": 11.87,
+  "nwr_peak_quarter": "Q3 2023",
+  "assets_peak_m": 6.647,
+  "assets_peak_quarter": "Q2 2021",
+  "cash_peak_m": 1.595,
+  "cash_peak_quarter": "Q1 2026",
+  "texas_cross_100": "Q4 2025",
+  "texas_last_defined_quarter": "Q1 2026",
+  "worst_quarter": "Q4 2025",
+  "worst_net_income_m": -0.348,
+  "cum_net_income_m": -0.465,
+  "before_worst_quarter": "Q3 2025",
+  "expense_worst_m": 0.403,
+  "expense_before_m": 0.106,
+  "cash_before_m": 0.669,
+  "cash_worst_m": 0.636,
+  "cash_drop_m": 0.033,
+  "loans_before_m": 3.868,
+  "loans_worst_m": 3.621,
+  "assets_before_m": 4.627,
+  "assets_worst_m": 4.75,
+  "nwr_before": 8.69,
+  "nwr_worst": 0.92,
+  "net_worth_before_m": 0.402,
+  "net_worth_worst_m": 0.044,
+  "delinquency_rate_before": 2.41,
+  "texas_before": 23.16,
+  "outside_before": 36.84,
+  "nonmember_before_m": 1.697,
+  "members_before": 728,
+  "loss_quarters": 13,
+  "profit_quarters_before_worst": 7,
+  "closed": "2026-04-21",
+  "est_loss_m": 0.275,
+  "ncua_assets_m": null,
+  "acquirer": "Cardinal Credit Union",
+  "kind": "merger",
+  "loss_to_assets": 0.05,
+  "tom_label": "multiple common bond, other",
+  "year_opened": "1960",
+  "quarters_well": 18,
+  "nwr_first_below7": "Q4 2025",
+  "nwr_first_below2": "Q4 2025",
+  "nwr_min": 0.23,
+  "top_loan_label": "everything else",
+  "top_loan_share": 81.2,
+  "indirect_share_before": 0.0,
+  "participation_share_before": 0.0,
+  "loans_mix_total_m": 3.868,
+  "fund_assets_m": 24400,
+  "fund_q3_losses_m": 106.9,
+  "fund_ytd_losses_m": 119,
+  "fund_ytd_failures": 8,
+  "fund_q3_net_income_m": 120,
+  "year_failures": 8,
+  "year_losses_m": 107.522,
+  "merger_count": 8,
+  "merger_cost_m": 7.478,
+  "loss_share_of_fund": 0.0
+ },
+ "lenses": {
+  "fom": {
+   "tom_code": "98",
+   "tom_label": "multiple common bond, other",
+   "low_income": false,
+   "mdi": false,
+   "year_opened": "1960"
+  },
+  "loan_mix_before": {
+   "total_m": 3.868,
+   "rows": [
+    {
+     "label": "Everything else",
+     "m": 3.142,
+     "share": 81.2
+    },
+    {
+     "label": "Business",
+     "m": 0.503,
+     "share": 13.0
+    },
+    {
+     "label": "Credit cards",
+     "m": 0.196,
+     "share": 5.1
+    },
+    {
+     "label": "Other unsecured",
+     "m": 0.028,
+     "share": 0.7
+    }
+   ],
+   "indirect_share": 0.0,
+   "participation_share": 0.0,
+   "quarter": "Q3 2025"
+  },
+  "loan_mix_first": {
+   "total_m": 5.039,
+   "rows": [
+    {
+     "label": "Everything else",
+     "m": 2.623,
+     "share": 52.1
+    },
+    {
+     "label": "Other unsecured",
+     "m": 1.684,
+     "share": 33.4
+    },
+    {
+     "label": "Business",
+     "m": 0.516,
+     "share": 10.2
+    },
+    {
+     "label": "Credit cards",
+     "m": 0.175,
+     "share": 3.5
+    },
+    {
+     "label": "Vehicle",
+     "m": 0.041,
+     "share": 0.8
+    }
+   ],
+   "indirect_share": 0.0,
+   "participation_share": 0.0,
+   "quarter": "Q2 2021"
+  },
+  "net_worth": [
+   {
+    "quarter": "Q2 2021",
+    "value": 7.97
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 8.48
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 9.13
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 9.26
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 10.19
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 10.23
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 10.36
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 11.28
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 11.42
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 11.87
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 11.38
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 11.61
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 10.45
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 11.27
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 11.57
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 11.12
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 8.26
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 8.69
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.92
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.23
+   }
+  ],
+  "fund": {
+   "as_of": "Q3 2026",
+   "total_assets_m": 24400,
+   "q3_losses_m": 106.9,
+   "q3_failures": 2,
+   "ytd_failures": 8,
+   "ytd_losses_m": 119,
+   "q3_net_income_m": 120,
+   "normal_operating_level": "1.33%",
+   "premium_floor": "1.20%",
+   "url": "https://ncua.gov/newsroom/press-release/2026/ncua-board-briefed-2027-2028-budget-share-insurance-fund-regulatory-updates-and-agency",
+   "url_equity": "https://ncua.gov/support-services/share-insurance-fund/equity-ratio-normal-operating-level/projecting-equity-ratio"
+  },
+  "mergers": [
+   {
+    "credit_union": "WeDevelopment Federal Credit Union",
+    "closed": "2026-09-01",
+    "acquirer": "CommunityAmerica Federal Credit Union",
+    "cost_m": null,
+    "source": "https://ncua.gov/newsroom/press-release/2026/wedevelopment-federal-credit-union-merges-communityamerica-federal-credit-union"
+   },
+   {
+    "credit_union": "Beverly Hills City Employees Federal Credit Union",
+    "closed": "2026-06-01",
+    "acquirer": "Nuvision Federal Credit Union",
+    "cost_m": null,
+    "source": "https://ncua.gov/newsroom/press-release/2026/beverly-hills-city-employees-federal-credit-union-merges-nuvision-federal-credit-union"
+   },
+   {
+    "credit_union": "Noteworthy Federal Credit Union",
+    "closed": "2026-04-21",
+    "acquirer": "Cardinal Credit Union",
+    "cost_m": 0.275,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf"
+   },
+   {
+    "credit_union": "North Bay Credit Union",
+    "closed": "2026-03-02",
+    "acquirer": "Alero Financial Credit Union",
+    "cost_m": 4.24,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Teamsters Local 92 Federal Credit Union",
+    "closed": "2025-12-29",
+    "acquirer": "Seven Seventeen Credit Union",
+    "cost_m": 0.787,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Team Financial Federal Credit Union",
+    "closed": "2025-12-23",
+    "acquirer": "Cy-Fair Federal Credit Union",
+    "cost_m": 0.699,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Eastern Kentucky Federal Credit Union",
+    "closed": "2025-06-05",
+    "acquirer": "Commonwealth Federal Credit Union",
+    "cost_m": 1.472,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-september-2025.pdf"
+   },
+   {
+    "credit_union": "Total Community Action Federal Credit Union",
+    "closed": "2025-03-18",
+    "acquirer": "New Orleans Firemen's Federal Credit Union",
+    "cost_m": 0.00537985,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2025.pdf"
+   }
+  ]
+ },
+ "checks": [
+  {
+   "id": "quarters",
+   "status": "info",
+   "detail": "20 quarters of 5300 call reports."
+  },
+  {
+   "id": "net_worth_ratio",
+   "status": "warn",
+   "detail": "Net worth ratio computed from net worth and total assets differs from the ratio filed in Q2 2021 (7.97% computed, 10.67% filed), Q3 2021 (8.48% computed, 10.34% filed), Q4 2021 (9.13% computed, 10.07% filed), Q1 2022 (9.26% computed, 9.78% filed)."
+  }
+ ],
+ "sources": [
+  {
+   "label": "NCUA 5300 call report data, Q2 2021 to Q1 2026",
+   "url": "https://ncua.gov/analysis/credit-union-corporate-call-report-data/quarterly-data"
+  },
+  {
+   "label": "NCUA Office of Inspector General",
+   "url": "https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf"
+  }
+ ]
+}

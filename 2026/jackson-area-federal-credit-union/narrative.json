@@ -1,0 +1,202 @@
+{
+  "title": "How Jackson Area Federal Credit Union failed",
+  "headline": "Jackson Area Federal Credit Union looked healthy in its call reports until a {expense_worst_m:usd} expense in {worst_quarter} wiped out its net worth and most of its cash.",
+  "dek": "The NCUA liquidated Jackson Area Federal Credit Union of Jackson, Mississippi, on {closed:date}, after running it as conservator since May 6, 2026. In {before_worst_quarter} it reported {cash_before_m:usd} in cash and a {nwr_before:pct1} net worth ratio; one quarter later cash was {cash_worst_m:usd} and net worth was {net_worth_worst_m:usd}. {acquirer} took its members' share accounts, and the NCUA's inspector general estimates a {est_loss_m:usd} loss to the Share Insurance Fund.",
+  "sections": {
+    "texas": {
+      "p": "The CU Texas ratio never came near the 100% warning line. It peaked at {texas_peak:pct1} in {texas_peak_quarter}, the last quarter before the loss, when only {delinquency_rate_before:pct1} of loans were two or more months late. After that the ratio has no meaning, because net worth plus reserves, less intangibles, fell below zero. Books this clean right up to a loss {loss_to_assets:x} the assets it last reported suggest the call reports did not show the credit union's true condition."
+    },
+    "credit": {
+      "h2": "Delinquent loans stayed small; bad loans did not sink it",
+      "p": "Loans two or more months delinquent went from {delinquent_first_m:usdk} to {delinquent_last_m:usdk}, small next to a loan book of {loans_last_m:usd}. Reserves covered {coverage_last:pct0} of them at the end. Loans barely moved in the quarter of the loss, from {loans_before_m:usd} to {loans_worst_m:usd}."
+    },
+    "margin": {
+      "h2": "Funding costs rose, but the margin held",
+      "p": "Cost of funds rose from {cof_first:pct2} to {cof_last:pct2}, while the net interest margin on assets went from {nim_first:pct2} to {nim_last:pct2}. Earnings were thin but positive until the loss; the margin does not explain the failure."
+    },
+    "funding": {
+      "h2": "Outside money grew from almost nothing to more than a quarter of its funding",
+      "p": "Credit unions fund themselves mainly with members' shares. At Jackson Area, non-member deposits and borrowings went from {outside_first:pct1} of funding in {first_quarter} to {outside_before:pct1} in {before_worst_quarter}, when non-member deposits alone were {nonmember_before_m:usd}. Checking accounts fell from {checking_first:pct1} to {checking_last:pct1} of shares."
+    },
+    "income": {
+      "h2": "One quarter's {expense_worst_m:usd} expense erased five years of profit",
+      "p": "The credit union made a profit in all {profit_quarters_before_worst:int} quarters before {worst_quarter}. In {worst_quarter} it reported non-interest expense of {expense_worst_m:usd}, against {expense_before_m:usd} the quarter before, and a net loss of {worst_net_income_m:usdabs}. In the same quarter its reported cash fell from {cash_before_m:usd} to {cash_worst_m:usd}. A lawsuit filed after the NCUA took over says the former chief executive overstated balances recorded as deposits with a corporate credit union, leaving a gap of about {ext.lawsuit_gap} between the books and reality; that fits the cash write-down seen here (trade press accounts of the complaint; we have not read the complaint itself)."
+    },
+    "capital": {
+      "h2": "The net worth ratio went from {nwr_before:pct1} to {nwr_worst:pct1} in one quarter",
+      "p": "The NCUA treats a credit union as well capitalized at a 7% net worth ratio and adequately capitalized at 6%. Jackson Area stayed above 7% every quarter through {before_worst_quarter}. In {worst_quarter} net worth fell to {net_worth_worst_m:usd}, and by {last_quarter} it was {net_worth_last_m:usd}, a ratio of {nwr_last:pct1}, as assets shrank from {assets_before_m:usd} to {assets_last_m:usd}."
+    },
+    "resolution": {
+      "h2": "The estimated loss is {loss_to_assets:x} the assets it last reported",
+      "p": "The NCUA placed Jackson Area into conservatorship on May 6, 2026, then found it insolvent, in violation of numerous provisions of the Federal Credit Union Act and run in an unsafe and unsound manner, and liquidated it on {closed:date}. {acquirer} bought some assets and assumed its share accounts, so members kept their insured accounts. The inspector general put the estimated loss to the Share Insurance Fund at {est_loss_m:usd}, large enough to require a material loss review."
+    }
+  },
+  "annotations": [
+    {
+      "chart": "income",
+      "quarter": "Q1 2026",
+      "text": "{worst_net_income_m:usd} loss",
+      "dx": -16,
+      "dy": 8,
+      "anchor": "end"
+    },
+    {
+      "chart": "funding",
+      "series": "outside_share",
+      "quarter": "Q4 2025",
+      "text": "Outside money\n{outside_before:pct0}",
+      "dx": -16,
+      "dy": -24,
+      "anchor": "end"
+    },
+    {
+      "chart": "capital",
+      "series": "net_worth_ratio",
+      "quarter": "Q1 2026",
+      "text": "Net worth below zero",
+      "dx": -16,
+      "dy": 8,
+      "anchor": "end"
+    }
+  ],
+  "timeline_h2": "How regulators responded",
+  "timeline": [
+    {
+      "date": "2026-05-06",
+      "text": "The NCUA places Jackson Area Federal Credit Union into conservatorship and appoints itself conservator.",
+      "url": "https://ncua.gov/newsroom/press-release/2026/jackson-area-federal-credit-union-closes-five-star-credit-union-assumes-members-and-shares"
+    },
+    {
+      "date": "2026-09-30",
+      "text": "The NCUA liquidates the credit union after finding it insolvent with no prospect of restoring viable operations; {acquirer} buys some assets and assumes its share accounts.",
+      "url": "https://ncua.gov/newsroom/press-release/2026/jackson-area-federal-credit-union-closes-five-star-credit-union-assumes-members-and-shares"
+    },
+    {
+      "date": "2026",
+      "text": "The NCUA inspector general reports an estimated loss of {est_loss_m:usd} to the Share Insurance Fund as of {closed:date} and says a material loss review will follow.",
+      "url": "https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf"
+    }
+  ],
+  "notes": [
+    "The estimated loss to the Share Insurance Fund comes from one source, the NCUA inspector general's semiannual report; treat it as provisional until the material loss review is published.",
+    "The NCUA's December 17, 2026 board briefing counts {fund_ytd_failures:int} credit union failures in 2026 so far, and this site now lists all of them. Two, Beverly Hills City Employees and WeDevelopment, were mergers the NCUA arranged after running them in conservatorship; the NCUA has not yet published what either cost the fund."
+  ],
+  "external": {
+    "lawsuit_gap": {
+      "value": "$95 million",
+      "label": "Gap between reported and actual position alleged in the credit union's lawsuit against its former CEO, as reported by trade press",
+      "url": "https://tyfone.com/news/breaking-news/former-mississippi-credit-union-ceo-accused-of-misappropriating-95-million-in-lawsuit/"
+    },
+    "premium_floor": {
+      "value": "1.20%",
+      "label": "Equity ratio below which the NCUA must charge a premium or adopt a restoration plan",
+      "url": "https://ncua.gov/support-services/share-insurance-fund/equity-ratio-normal-operating-level/projecting-equity-ratio"
+    }
+  },
+  "lenses_h2": "Six credit union measures, drafted for you to choose from",
+  "lenses_intro": "Each measure below is a candidate for every report. The tag on each says how well sourced it is here.",
+  "lenses": [
+    {
+      "key": "nwr",
+      "widget": "nwr",
+      "trust": "Call report, checked against the filed ratio",
+      "h3": "Net worth ratio over time",
+      "p": "Credit unions build capital only from retained earnings, so the net worth ratio is their core health measure. Jackson Area was well capitalized, at 7% or more, in {quarters_well:int} of {n_quarters:int} quarters. It fell below 7% and below 2%, the NCUA's lowest band, in the same quarter, {nwr_first_below2}, and bottomed at {nwr_min:pct1}.",
+      "sources": [
+        {
+          "label": "NCUA 5300 call reports",
+          "url": "https://ncua.gov/analysis/credit-union-corporate-call-report-data/quarterly-data"
+        },
+        {
+          "label": "NCUA prompt corrective action bands",
+          "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/net-worth-ratio-plan-and-prompt-corrective-action-resources/prompt-corrective-action-faqs"
+        }
+      ]
+    },
+    {
+      "key": "fraud",
+      "widget": null,
+      "trust": "Alleged; trade press only",
+      "h3": "Fraud or insider misconduct: flagged, alleged",
+      "p": "The NCUA's own notices say only that the credit union was insolvent and run in an unsafe and unsound manner. Trade press reports a lawsuit, brought in the credit union's name after the NCUA took over, accusing the former chief executive and the executive's husband of taking about {ext.lawsuit_gap} through false entries. None of this is proven in court, and we could not read the complaint itself.",
+      "sources": [
+        {
+          "label": "Tyfone, summary of the complaint",
+          "url": "https://tyfone.com/news/breaking-news/former-mississippi-credit-union-ceo-accused-of-misappropriating-95-million-in-lawsuit/"
+        },
+        {
+          "label": "CU Times, headline only",
+          "url": "https://www.cutimes.com/amp/2026/06/10/ncua-sues-former-jackson-area-fcu-ceo-husband-over-alleged-95m-embezzlement-scheme/"
+        },
+        {
+          "label": "NCUA conservatorship notice",
+          "url": "https://ncua.gov/newsroom/press-release/2026/jackson-area-federal-credit-union-conserved"
+        }
+      ]
+    },
+    {
+      "key": "fom",
+      "widget": "fom",
+      "trust": "Call report codes; code meanings from one outside source",
+      "h3": "Field of membership: who could join",
+      "p": "The call report codes Jackson Area as a {tom_label} credit union, chartered in {year_opened}, with a low-income designation and minority depository institution status. Call reports do not say how many members come from one employer or town, so a true concentration figure is not available.",
+      "sources": [
+        {
+          "label": "NCUA 5300 call report profile file",
+          "url": "https://ncua.gov/analysis/credit-union-corporate-call-report-data/quarterly-data"
+        },
+        {
+          "label": "Callahan, meaning of the membership codes",
+          "url": "https://callahan-associates-inc.helpscoutdocs.com/article/292-understanding-tom-codes"
+        }
+      ]
+    },
+    {
+      "key": "fund",
+      "widget": "fund",
+      "trust": "Inspector general estimate plus NCUA briefing",
+      "h3": "Cost to the credit unions' own insurance fund",
+      "p": "Losses come out of the National Credit Union Share Insurance Fund, which insured credit unions fund themselves. The estimated {est_loss_m:usd} loss is {loss_share_of_fund:pct1} of the fund's {fund_assets_m:usd} in assets. The NCUA says its {fund_ytd_failures:int} failures in 2026 so far cost the fund {fund_ytd_losses_m:usd}, and the fund still earned {fund_q3_net_income_m:usd} in the third quarter. If the fund's equity ratio falls below {ext.premium_floor}, the NCUA must charge every insured credit union a premium or adopt a restoration plan, so a large loss can reach healthy credit unions.",
+      "sources": [
+        {
+          "label": "NCUA Board briefing, Dec 17, 2026",
+          "url": "https://ncua.gov/newsroom/press-release/2026/ncua-board-briefed-2027-2028-budget-share-insurance-fund-regulatory-updates-and-agency"
+        },
+        {
+          "label": "NCUA, projecting the equity ratio",
+          "url": "https://ncua.gov/support-services/share-insurance-fund/equity-ratio-normal-operating-level/projecting-equity-ratio"
+        },
+        {
+          "label": "NCUA inspector general, Sept 2026",
+          "url": "https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf"
+        }
+      ]
+    },
+    {
+      "key": "mergers",
+      "widget": "mergers",
+      "trust": "Inspector general estimates; one source each",
+      "h3": "Forced mergers and what the NCUA paid",
+      "p": "Jackson Area was liquidated, not merged, and the NCUA has not broken out what it paid {acquirer} inside the estimated loss. Forced mergers are easy to miss because the credit union simply disappears into another. The NCUA and its inspector general list {merger_count:int} in 2025 and 2026. The ones with a published cost come to {merger_cost_m:usd}; the two most recent have no cost published yet.",
+      "sources": [
+        {
+          "label": "NCUA inspector general semiannual reports",
+          "url": "https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf"
+        }
+      ]
+    },
+    {
+      "key": "loans",
+      "widget": "loans",
+      "trust": "Call report",
+      "h3": "Loan concentration: mostly car loans",
+      "p": "Before the loss, {top_loan_share:pct0} of its {loans_mix_total_m:usd} in loans were {top_loan_label} loans. It reported {indirect_share_before:pct0} of loans made through dealers and other third parties (indirect loans), and none bought from other lenders. The call report has no separate line for taxi medallion loans; they fall under business loans, which Jackson Area did not report.",
+      "sources": [
+        {
+          "label": "NCUA 5300 call reports",
+          "url": "https://ncua.gov/analysis/credit-union-corporate-call-report-data/quarterly-data"
+        }
+      ]
+    }
+  ]
+}

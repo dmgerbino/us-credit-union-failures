@@ -1,0 +1,4193 @@
+{
+ "generated": "2026-12-18T01:57:03+00:00",
+ "basis": "NCUA 5300 call report, whole dollars as filed; shown in $ millions",
+ "credit_union": {
+  "name": "Team Financial Federal Credit Union",
+  "charter": 20147,
+  "city": "Houston",
+  "state": "TX",
+  "name_in_call_report": "TEAM FINANCIAL"
+ },
+ "failure": {
+  "credit_union": "Team Financial Federal Credit Union",
+  "charter": 20147,
+  "city": "Houston",
+  "state": "TX",
+  "closed": "2025-12-23",
+  "kind": "merger",
+  "slug": "team-financial-federal-credit-union",
+  "last_call_report": "2025-09",
+  "est_loss_m": 0.699,
+  "assets_m": null,
+  "cause": "Wide operational and financial failures left it insolvent",
+  "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf",
+  "source2": "https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf",
+  "ncua_confirmed": true,
+  "acquirer": "Cy-Fair Federal Credit Union"
+ },
+ "prior_period": "2020-09",
+ "prior_raw": {
+  "name": "TEAM FINANCIAL",
+  "city": "HOUSTON",
+  "state": "TX",
+  "cu_type": "1",
+  "tom_code": "49",
+  "limited_inc": "1",
+  "year_opened": "1970",
+  "ACCT_010": 5487541.0,
+  "ACCT_018": 5233059.0,
+  "ACCT_025B": 3555629.0,
+  "ACCT_041B": 7359.0,
+  "ACCT_719": 20622.0,
+  "ACCT_671": 210938.0,
+  "ACCT_300": 3000.0,
+  "ACCT_550": 6757.0,
+  "ACCT_551": 864.0,
+  "ACCT_083": 1315.0,
+  "ACCT_860C": 0.0,
+  "ACCT_880": 0.0,
+  "ACCT_902": 150442.0,
+  "ACCT_068": 0.0,
+  "ACCT_703": 340888.0,
+  "ACCT_400A": 0.0,
+  "ACCT_997": 215814.0,
+  "ACCT_998": 393.0,
+  "ACCT_115": 195980.0,
+  "ACCT_350": 9914.0,
+  "ACCT_117": 81854.0,
+  "ACCT_661A": 53982.0,
+  "ACCT_798A": 14513.0,
+  "ACCT_730A": 210902.0,
+  "ACCT_730B": 918500.0,
+  "ACCT_385": 872002.0,
+  "ACCT_370": 1954791.0,
+  "ACCT_396": 51455.0,
+  "ACCT_397": 195172.0,
+  "ACCT_618A": 0.0,
+  "ACCT_619": 0.0,
+  "ACCT_009D2": 0.0,
+  "ACCT_397A": 0.0,
+  "ACCT_698A": 0.0,
+  "ACCT_703A": 0.0,
+  "ACCT_386A": 0.0,
+  "ACCT_386B": 340888.0,
+  "ACCT_400T1": 0.0,
+  "ACCT_AS0048": 0.0,
+  "ACCT_IS0017": 0.0
+ },
+ "quarters": [
+  {
+   "quarter": "Q4 2020",
+   "period": "2020-12",
+   "prev_period": "2020-09",
+   "raw": {
+    "name": "TEAM FINANCIAL",
+    "city": "HOUSTON",
+    "state": "TX",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "year_opened": "1970",
+    "ACCT_010": 5439219.0,
+    "ACCT_018": 5192126.0,
+    "ACCT_025B": 3677862.0,
+    "ACCT_041B": 7957.0,
+    "ACCT_719": 20642.0,
+    "ACCT_671": 286745.0,
+    "ACCT_300": 3000.0,
+    "ACCT_550": 6757.0,
+    "ACCT_551": 884.0,
+    "ACCT_083": 1264.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 228585.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 335422.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 220143.0,
+    "ACCT_998": 404.0,
+    "ACCT_115": 264350.0,
+    "ACCT_350": 15019.0,
+    "ACCT_117": 102752.0,
+    "ACCT_661A": 62338.0,
+    "ACCT_798A": 12500.0,
+    "ACCT_730A": 220250.0,
+    "ACCT_730B": 742632.0,
+    "ACCT_385": 986765.0,
+    "ACCT_370": 1885011.0,
+    "ACCT_396": 52549.0,
+    "ACCT_397": 218355.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 335422.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 68370.0,
+    "ACCT_350": 5105.0,
+    "ACCT_117": 20898.0,
+    "ACCT_671": 75807.0,
+    "ACCT_661A": 8356.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 20.0
+   },
+   "metrics": {
+    "texas_ratio": 8.5,
+    "delinquent_m": 0.008,
+    "allowance_m": 0.021,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 259.42,
+    "delinquency_rate": 0.22,
+    "nim": 4.63,
+    "cost_of_funds": 0.39,
+    "asset_yield": 5.01,
+    "checking_share": 4.4,
+    "outside_share": 0.0,
+    "net_income_m": 0.008,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.076,
+    "net_worth_ratio": 4.05,
+    "net_worth_m": 0.22,
+    "assets_m": 5.439,
+    "loans_m": 3.678,
+    "shares_m": 5.192,
+    "cash_m": 0.963,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1264
+   }
+  },
+  {
+   "quarter": "Q1 2021",
+   "period": "2021-03",
+   "prev_period": "2020-12",
+   "raw": {
+    "name": "TEAM FINANCIAL",
+    "city": "HOUSTON",
+    "state": "TX",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "year_opened": "1970",
+    "ACCT_010": 5530939.0,
+    "ACCT_018": 5224615.0,
+    "ACCT_025B": 3453200.0,
+    "ACCT_041B": 9701.0,
+    "ACCT_719": 19919.0,
+    "ACCT_671": 66992.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 723.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 1264.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 217721.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 327118.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 242957.0,
+    "ACCT_998": 439.0,
+    "ACCT_115": 66092.0,
+    "ACCT_350": 3876.0,
+    "ACCT_117": 27590.0,
+    "ACCT_661A": 22814.0,
+    "ACCT_798A": 12500.0,
+    "ACCT_730A": 266905.0,
+    "ACCT_730B": 990311.0,
+    "ACCT_385": 941821.0,
+    "ACCT_370": 1639424.0,
+    "ACCT_396": 50475.0,
+    "ACCT_397": 230013.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 327118.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 66092.0,
+    "ACCT_350": 3876.0,
+    "ACCT_117": 27590.0,
+    "ACCT_671": 66992.0,
+    "ACCT_661A": 22814.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 723.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 8.45,
+    "delinquent_m": 0.01,
+    "allowance_m": 0.02,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 205.33,
+    "delinquency_rate": 0.28,
+    "nim": 4.54,
+    "cost_of_funds": 0.3,
+    "asset_yield": 4.82,
+    "checking_share": 4.17,
+    "outside_share": 0.0,
+    "net_income_m": 0.023,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.067,
+    "net_worth_ratio": 4.39,
+    "net_worth_m": 0.243,
+    "assets_m": 5.531,
+    "loans_m": 3.453,
+    "shares_m": 5.225,
+    "cash_m": 1.257,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1264
+   }
+  },
+  {
+   "quarter": "Q2 2021",
+   "period": "2021-06",
+   "prev_period": "2021-03",
+   "raw": {
+    "name": "TEAM FINANCIAL",
+    "city": "HOUSTON",
+    "state": "TX",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "year_opened": "1970",
+    "ACCT_010": 5597429.0,
+    "ACCT_018": 5282036.0,
+    "ACCT_025B": 3561914.0,
+    "ACCT_041B": 10644.0,
+    "ACCT_719": 13165.0,
+    "ACCT_671": 133065.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 7657.0,
+    "ACCT_551": 179.0,
+    "ACCT_083": 1257.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 218027.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 321938.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 271748.0,
+    "ACCT_998": 485.4872,
+    "ACCT_115": 126836.0,
+    "ACCT_350": 6664.0,
+    "ACCT_117": 64295.0,
+    "ACCT_661A": 51402.0,
+    "ACCT_798A": 12500.0,
+    "ACCT_730A": 215681.0,
+    "ACCT_730B": 994865.0,
+    "ACCT_385": 980395.0,
+    "ACCT_370": 1696736.0,
+    "ACCT_396": 50109.0,
+    "ACCT_397": 225485.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 321938.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 60744.0,
+    "ACCT_350": 2788.0,
+    "ACCT_117": 36705.0,
+    "ACCT_671": 66073.0,
+    "ACCT_661A": 28588.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 6934.0,
+    "ACCT_551": 179.0
+   },
+   "metrics": {
+    "texas_ratio": 8.12,
+    "delinquent_m": 0.011,
+    "allowance_m": 0.013,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 123.68,
+    "delinquency_rate": 0.3,
+    "nim": 4.17,
+    "cost_of_funds": 0.21,
+    "asset_yield": 4.37,
+    "checking_share": 4.13,
+    "outside_share": 0.0,
+    "net_income_m": 0.029,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.066,
+    "net_worth_ratio": 4.85,
+    "net_worth_m": 0.272,
+    "assets_m": 5.597,
+    "loans_m": 3.562,
+    "shares_m": 5.282,
+    "cash_m": 1.211,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1257
+   }
+  },
+  {
+   "quarter": "Q3 2021",
+   "period": "2021-09",
+   "prev_period": "2021-06",
+   "raw": {
+    "name": "TEAM FINANCIAL",
+    "city": "Houston",
+    "state": "TX",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "year_opened": "1970",
+    "ACCT_010": 5602308.0,
+    "ACCT_018": 5320310.0,
+    "ACCT_025B": 3524842.0,
+    "ACCT_041B": 54676.0,
+    "ACCT_719": 13215.0,
+    "ACCT_671": 204526.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 7657.0,
+    "ACCT_551": 229.0,
+    "ACCT_083": 1251.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 211584.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 317979.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 276290.0,
+    "ACCT_998": 493.1717,
+    "ACCT_115": 192217.0,
+    "ACCT_350": 11536.0,
+    "ACCT_117": 79993.0,
+    "ACCT_661A": 56148.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 306577.0,
+    "ACCT_730B": 1173325.0,
+    "ACCT_385": 952800.0,
+    "ACCT_370": 1614504.0,
+    "ACCT_396": 47248.0,
+    "ACCT_397": 217853.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 317979.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 65381.0,
+    "ACCT_350": 4872.0,
+    "ACCT_117": 15698.0,
+    "ACCT_671": 71461.0,
+    "ACCT_661A": 4746.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 50.0
+   },
+   "metrics": {
+    "texas_ratio": 18.89,
+    "delinquent_m": 0.055,
+    "allowance_m": 0.013,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 24.17,
+    "delinquency_rate": 1.55,
+    "nim": 4.32,
+    "cost_of_funds": 0.37,
+    "asset_yield": 4.67,
+    "checking_share": 3.98,
+    "outside_share": 0.0,
+    "net_income_m": 0.005,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.071,
+    "net_worth_ratio": 4.93,
+    "net_worth_m": 0.276,
+    "assets_m": 5.602,
+    "loans_m": 3.525,
+    "shares_m": 5.32,
+    "cash_m": 1.48,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1251
+   }
+  },
+  {
+   "quarter": "Q4 2021",
+   "period": "2021-12",
+   "prev_period": "2021-09",
+   "raw": {
+    "name": "TEAM FINANCIAL",
+    "city": "Houston",
+    "state": "TX",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "year_opened": "1970",
+    "ACCT_010": 5528563.0,
+    "ACCT_018": 5251740.0,
+    "ACCT_025B": 3328681.0,
+    "ACCT_041B": 56123.0,
+    "ACCT_719": 13571.0,
+    "ACCT_671": 274438.0,
+    "ACCT_300": 6632.0,
+    "ACCT_550": 13849.0,
+    "ACCT_551": 229.0,
+    "ACCT_083": 1208.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 194057.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 313387.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 275534.0,
+    "ACCT_998": 498.3827,
+    "ACCT_115": 256112.0,
+    "ACCT_350": 15277.0,
+    "ACCT_117": 95625.0,
+    "ACCT_661A": 55390.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 298157.0,
+    "ACCT_730B": 1100027.0,
+    "ACCT_385": 894893.0,
+    "ACCT_370": 1507863.0,
+    "ACCT_396": 47492.0,
+    "ACCT_397": 222285.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 313387.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 63895.0,
+    "ACCT_350": 3741.0,
+    "ACCT_117": 15632.0,
+    "ACCT_671": 69912.0,
+    "ACCT_661A": -758.0,
+    "ACCT_300": 6632.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 6192.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 19.41,
+    "delinquent_m": 0.056,
+    "allowance_m": 0.014,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 24.18,
+    "delinquency_rate": 1.69,
+    "nim": 4.32,
+    "cost_of_funds": 0.28,
+    "asset_yield": 4.59,
+    "checking_share": 3.7,
+    "outside_share": 0.0,
+    "net_income_m": -0.001,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.07,
+    "net_worth_ratio": 4.98,
+    "net_worth_m": 0.276,
+    "assets_m": 5.529,
+    "loans_m": 3.329,
+    "shares_m": 5.252,
+    "cash_m": 1.398,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1208
+   }
+  },
+  {
+   "quarter": "Q1 2022",
+   "period": "2022-03",
+   "prev_period": "2021-12",
+   "raw": {
+    "name": "TEAM FINANCIAL",
+    "city": "Houston",
+    "state": "TX",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "1",
+    "year_opened": "1970",
+    "ACCT_010": 5783951.0,
+    "ACCT_018": 5462796.0,
+    "ACCT_025B": 3177836.0,
+    "ACCT_041B": 35297.0,
+    "ACCT_719": 18017.0,
+    "ACCT_671": 65903.0,
+    "ACCT_300": 4787.0,
+    "ACCT_550": 391.0,
+    "ACCT_551": 50.0,
+    "ACCT_083": 1198.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 205270.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 316829.0,
+    "ACCT_998": 548.0,
+    "ACCT_115": 56283.0,
+    "ACCT_350": 5303.0,
+    "ACCT_117": 61004.0,
+    "ACCT_661A": 41294.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 287013.0,
+    "ACCT_730B": 1358176.0,
+    "ACCT_385": 761735.0,
+    "ACCT_370": 1502354.0,
+    "ACCT_396": 40218.0,
+    "ACCT_397": 220823.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 309435.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1810689.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 56283.0,
+    "ACCT_350": 5303.0,
+    "ACCT_117": 61004.0,
+    "ACCT_671": 65903.0,
+    "ACCT_661A": 41294.0,
+    "ACCT_300": 4787.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 391.0,
+    "ACCT_551": 50.0
+   },
+   "metrics": {
+    "texas_ratio": 10.54,
+    "delinquent_m": 0.035,
+    "allowance_m": 0.018,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 51.04,
+    "delinquency_rate": 1.11,
+    "nim": 3.61,
+    "cost_of_funds": 0.4,
+    "asset_yield": 3.98,
+    "checking_share": 3.76,
+    "outside_share": 0.0,
+    "net_income_m": 0.041,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.066,
+    "net_worth_ratio": 5.48,
+    "net_worth_m": 0.317,
+    "assets_m": 5.784,
+    "loans_m": 3.178,
+    "shares_m": 5.463,
+    "cash_m": 1.811,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1198
+   }
+  },
+  {
+   "quarter": "Q2 2022",
+   "period": "2022-06",
+   "prev_period": "2022-03",
+   "raw": {
+    "name": "TEAM FINANCIAL",
+    "city": "Houston",
+    "state": "TX",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "1",
+    "year_opened": "1970",
+    "ACCT_010": 5743036.0,
+    "ACCT_018": 5426648.0,
+    "ACCT_025B": 3328857.0,
+    "ACCT_041B": 51444.0,
+    "ACCT_719": 18017.0,
+    "ACCT_671": 135159.0,
+    "ACCT_300": 4787.0,
+    "ACCT_550": 391.0,
+    "ACCT_551": 50.0,
+    "ACCT_083": 1198.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 182313.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 312969.0,
+    "ACCT_998": 545.0,
+    "ACCT_115": 113342.0,
+    "ACCT_350": 9252.0,
+    "ACCT_117": 73292.0,
+    "ACCT_661A": 37436.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 309791.0,
+    "ACCT_730B": 1562780.0,
+    "ACCT_385": 824461.0,
+    "ACCT_370": 1573557.0,
+    "ACCT_396": 59728.0,
+    "ACCT_397": 251953.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 304782.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 2254791.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 57059.0,
+    "ACCT_350": 3949.0,
+    "ACCT_117": 12288.0,
+    "ACCT_671": 69256.0,
+    "ACCT_661A": -3858.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 15.54,
+    "delinquent_m": 0.051,
+    "allowance_m": 0.018,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 35.02,
+    "delinquency_rate": 1.55,
+    "nim": 3.69,
+    "cost_of_funds": 0.29,
+    "asset_yield": 3.96,
+    "checking_share": 3.36,
+    "outside_share": 0.0,
+    "net_income_m": -0.004,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.069,
+    "net_worth_ratio": 5.45,
+    "net_worth_m": 0.313,
+    "assets_m": 5.743,
+    "loans_m": 3.329,
+    "shares_m": 5.427,
+    "cash_m": 2.255,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1198
+   }
+  },
+  {
+   "quarter": "Q3 2022",
+   "period": "2022-09",
+   "prev_period": "2022-06",
+   "raw": {
+    "name": "TEAM FINANCIAL",
+    "city": "Houston",
+    "state": "TX",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "1",
+    "year_opened": "1970",
+    "ACCT_010": 5560954.0,
+    "ACCT_018": 5219406.0,
+    "ACCT_025B": 3458227.0,
+    "ACCT_041B": 44990.0,
+    "ACCT_719": 18130.0,
+    "ACCT_671": 202851.0,
+    "ACCT_300": 4787.0,
+    "ACCT_550": 391.0,
+    "ACCT_551": 163.0,
+    "ACCT_083": 1197.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 183863.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 336981.0,
+    "ACCT_998": 606.0,
+    "ACCT_115": 175291.0,
+    "ACCT_350": 13110.0,
+    "ACCT_117": 106904.0,
+    "ACCT_661A": 61447.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 247166.0,
+    "ACCT_730B": 818087.0,
+    "ACCT_385": 893318.0,
+    "ACCT_370": 1657169.0,
+    "ACCT_396": 59931.0,
+    "ACCT_397": 255453.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 300458.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1949473.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 61949.0,
+    "ACCT_350": 3858.0,
+    "ACCT_117": 33612.0,
+    "ACCT_671": 67692.0,
+    "ACCT_661A": 24011.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 113.0
+   },
+   "metrics": {
+    "texas_ratio": 12.67,
+    "delinquent_m": 0.045,
+    "allowance_m": 0.018,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 40.3,
+    "delinquency_rate": 1.3,
+    "nim": 4.11,
+    "cost_of_funds": 0.29,
+    "asset_yield": 4.38,
+    "checking_share": 3.52,
+    "outside_share": 0.0,
+    "net_income_m": 0.024,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.068,
+    "net_worth_ratio": 6.06,
+    "net_worth_m": 0.337,
+    "assets_m": 5.561,
+    "loans_m": 3.458,
+    "shares_m": 5.219,
+    "cash_m": 1.949,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1197
+   }
+  },
+  {
+   "quarter": "Q4 2022",
+   "period": "2022-12",
+   "prev_period": "2022-09",
+   "raw": {
+    "name": "TEAM FINANCIAL",
+    "city": "Houston",
+    "state": "TX",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "1",
+    "year_opened": "1970",
+    "ACCT_010": 5715218.0,
+    "ACCT_018": 5269141.0,
+    "ACCT_025B": 3555490.0,
+    "ACCT_041B": 50697.0,
+    "ACCT_719": 18130.0,
+    "ACCT_671": 260400.0,
+    "ACCT_300": 4787.0,
+    "ACCT_550": 391.0,
+    "ACCT_551": 163.0,
+    "ACCT_083": 1202.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 186910.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 348321.0,
+    "ACCT_998": 609.0,
+    "ACCT_115": 242351.0,
+    "ACCT_350": 15929.0,
+    "ACCT_117": 124139.0,
+    "ACCT_661A": 85374.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 247649.0,
+    "ACCT_730B": 633441.0,
+    "ACCT_385": 1069905.0,
+    "ACCT_370": 1579623.0,
+    "ACCT_396": 56745.0,
+    "ACCT_397": 277183.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 295447.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 2010324.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 67060.0,
+    "ACCT_350": 2819.0,
+    "ACCT_117": 17235.0,
+    "ACCT_671": 57549.0,
+    "ACCT_661A": 23927.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 13.83,
+    "delinquent_m": 0.051,
+    "allowance_m": 0.018,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 35.76,
+    "delinquency_rate": 1.43,
+    "nim": 4.56,
+    "cost_of_funds": 0.22,
+    "asset_yield": 4.76,
+    "checking_share": 3.55,
+    "outside_share": 0.0,
+    "net_income_m": 0.024,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.058,
+    "net_worth_ratio": 6.09,
+    "net_worth_m": 0.348,
+    "assets_m": 5.715,
+    "loans_m": 3.555,
+    "shares_m": 5.269,
+    "cash_m": 2.01,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1202
+   }
+  },
+  {
+   "quarter": "Q1 2023",
+   "period": "2023-03",
+   "prev_period": "2022-12",
+   "raw": {
+    "name": "TEAM FINANCIAL",
+    "city": "Houston",
+    "state": "TX",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "1",
+    "year_opened": "1970",
+    "ACCT_010": 5754958.0,
+    "ACCT_018": 5291517.0,
+    "ACCT_025B": 3612320.0,
+    "ACCT_041B": 39084.0,
+    "ACCT_719": 18130.0,
+    "ACCT_671": 74075.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 1101.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 193017.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 365526.0,
+    "ACCT_998": 635.0,
+    "ACCT_115": 73332.0,
+    "ACCT_350": 2721.0,
+    "ACCT_117": 21973.0,
+    "ACCT_661A": 18509.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 266045.0,
+    "ACCT_730B": 597630.0,
+    "ACCT_385": 1152309.0,
+    "ACCT_370": 1557761.0,
+    "ACCT_396": 51434.0,
+    "ACCT_397": 250357.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 333755.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1992910.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 73332.0,
+    "ACCT_350": 2721.0,
+    "ACCT_117": 21973.0,
+    "ACCT_671": 74075.0,
+    "ACCT_661A": 18509.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 10.19,
+    "delinquent_m": 0.039,
+    "allowance_m": 0.018,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 46.39,
+    "delinquency_rate": 1.08,
+    "nim": 4.92,
+    "cost_of_funds": 0.21,
+    "asset_yield": 5.11,
+    "checking_share": 3.65,
+    "outside_share": 0.0,
+    "net_income_m": 0.019,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.074,
+    "net_worth_ratio": 6.35,
+    "net_worth_m": 0.366,
+    "assets_m": 5.755,
+    "loans_m": 3.612,
+    "shares_m": 5.292,
+    "cash_m": 1.993,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1101
+   }
+  },
+  {
+   "quarter": "Q2 2023",
+   "period": "2023-06",
+   "prev_period": "2023-03",
+   "raw": {
+    "name": "TEAM FINANCIAL",
+    "city": "Houston",
+    "state": "TX",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "1",
+    "year_opened": "1970",
+    "ACCT_010": 5690202.0,
+    "ACCT_018": 5316208.0,
+    "ACCT_025B": 3459553.0,
+    "ACCT_041B": 30971.0,
+    "ACCT_719": 9898.0,
+    "ACCT_671": 153170.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 1096.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 195135.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 371650.0,
+    "ACCT_998": 653.0,
+    "ACCT_115": 149297.0,
+    "ACCT_350": 8153.0,
+    "ACCT_117": 36659.0,
+    "ACCT_661A": 24633.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 287680.0,
+    "ACCT_730B": 649302.0,
+    "ACCT_385": 1099064.0,
+    "ACCT_370": 1481171.0,
+    "ACCT_396": 57360.0,
+    "ACCT_397": 231477.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 80177.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 329019.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 2066220.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 75965.0,
+    "ACCT_350": 5432.0,
+    "ACCT_117": 14686.0,
+    "ACCT_671": 79095.0,
+    "ACCT_661A": 6124.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 10.28,
+    "delinquent_m": 0.031,
+    "allowance_m": 0.01,
+    "intangibles_m": 0.08,
+    "reserve_coverage": 31.96,
+    "delinquency_rate": 0.9,
+    "nim": 4.93,
+    "cost_of_funds": 0.41,
+    "asset_yield": 5.31,
+    "checking_share": 3.67,
+    "outside_share": 0.0,
+    "net_income_m": 0.006,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.079,
+    "net_worth_ratio": 6.53,
+    "net_worth_m": 0.372,
+    "assets_m": 5.69,
+    "loans_m": 3.46,
+    "shares_m": 5.316,
+    "cash_m": 2.066,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1096
+   }
+  },
+  {
+   "quarter": "Q3 2023",
+   "period": "2023-09",
+   "prev_period": "2023-06",
+   "raw": {
+    "name": "TEAM FINANCIAL",
+    "city": "Houston",
+    "state": "TX",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "1",
+    "year_opened": "1970",
+    "ACCT_010": 5707413.0,
+    "ACCT_018": 5251717.0,
+    "ACCT_025B": 3669914.0,
+    "ACCT_041B": 33871.0,
+    "ACCT_719": 9898.0,
+    "ACCT_671": 232292.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 1090.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 243030.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 379246.0,
+    "ACCT_998": 664.0,
+    "ACCT_115": 229577.0,
+    "ACCT_350": 15714.0,
+    "ACCT_117": 50657.0,
+    "ACCT_661A": 32228.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 288559.0,
+    "ACCT_730B": 432841.0,
+    "ACCT_385": 1137662.0,
+    "ACCT_370": 1603816.0,
+    "ACCT_396": 55581.0,
+    "ACCT_397": 229271.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 411456.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1850638.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 80280.0,
+    "ACCT_350": 7561.0,
+    "ACCT_117": 13998.0,
+    "ACCT_671": 79122.0,
+    "ACCT_661A": 7595.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 8.7,
+    "delinquent_m": 0.034,
+    "allowance_m": 0.01,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 29.22,
+    "delinquency_rate": 0.92,
+    "nim": 5.1,
+    "cost_of_funds": 0.57,
+    "asset_yield": 5.63,
+    "checking_share": 4.63,
+    "outside_share": 0.0,
+    "net_income_m": 0.008,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.079,
+    "net_worth_ratio": 6.64,
+    "net_worth_m": 0.379,
+    "assets_m": 5.707,
+    "loans_m": 3.67,
+    "shares_m": 5.252,
+    "cash_m": 1.851,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1090
+   }
+  },
+  {
+   "quarter": "Q4 2023",
+   "period": "2023-12",
+   "prev_period": "2023-09",
+   "raw": {
+    "name": "TEAM FINANCIAL",
+    "city": "Houston",
+    "state": "TX",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "1",
+    "year_opened": "1970",
+    "ACCT_010": 5431960.0,
+    "ACCT_018": 5051419.0,
+    "ACCT_025B": 3454536.0,
+    "ACCT_041B": 81668.0,
+    "ACCT_719": 9898.0,
+    "ACCT_671": 318468.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 8332.0,
+    "ACCT_551": 100.0,
+    "ACCT_083": 1075.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 204302.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 380566.0,
+    "ACCT_998": 701.0,
+    "ACCT_115": 307044.0,
+    "ACCT_350": 21889.0,
+    "ACCT_117": 66860.0,
+    "ACCT_661A": 33547.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 256734.0,
+    "ACCT_730B": 412545.0,
+    "ACCT_385": 1040275.0,
+    "ACCT_370": 1530781.0,
+    "ACCT_396": 50632.0,
+    "ACCT_397": 216044.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 405114.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1798650.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 77467.0,
+    "ACCT_350": 6175.0,
+    "ACCT_117": 16203.0,
+    "ACCT_671": 86176.0,
+    "ACCT_661A": 1319.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 8332.0,
+    "ACCT_551": 100.0
+   },
+   "metrics": {
+    "texas_ratio": 20.92,
+    "delinquent_m": 0.082,
+    "allowance_m": 0.01,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 12.12,
+    "delinquency_rate": 2.36,
+    "nim": 5.12,
+    "cost_of_funds": 0.48,
+    "asset_yield": 5.56,
+    "checking_share": 4.04,
+    "outside_share": 0.0,
+    "net_income_m": 0.001,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.086,
+    "net_worth_ratio": 7.01,
+    "net_worth_m": 0.381,
+    "assets_m": 5.432,
+    "loans_m": 3.455,
+    "shares_m": 5.051,
+    "cash_m": 1.799,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1075
+   }
+  },
+  {
+   "quarter": "Q1 2024",
+   "period": "2024-03",
+   "prev_period": "2023-12",
+   "raw": {
+    "name": "TEAM FINANCIAL",
+    "city": "Houston",
+    "state": "TX",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "1",
+    "year_opened": "1970",
+    "ACCT_010": 5200023.0,
+    "ACCT_018": 4810298.0,
+    "ACCT_025B": 3370870.0,
+    "ACCT_041B": 205642.0,
+    "ACCT_719": 9898.0,
+    "ACCT_671": 72994.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 1061.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 192753.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 386191.0,
+    "ACCT_998": 743.0,
+    "ACCT_115": 74998.0,
+    "ACCT_350": 7755.0,
+    "ACCT_117": 12852.0,
+    "ACCT_661A": 7101.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 259632.0,
+    "ACCT_730B": 505773.0,
+    "ACCT_385": 979281.0,
+    "ACCT_370": 1499964.0,
+    "ACCT_396": 48449.0,
+    "ACCT_397": 206557.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 399181.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1646776.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 74998.0,
+    "ACCT_350": 7755.0,
+    "ACCT_117": 12852.0,
+    "ACCT_671": 72994.0,
+    "ACCT_661A": 7101.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 51.92,
+    "delinquent_m": 0.206,
+    "allowance_m": 0.01,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 4.81,
+    "delinquency_rate": 6.1,
+    "nim": 5.06,
+    "cost_of_funds": 0.63,
+    "asset_yield": 5.64,
+    "checking_share": 4.01,
+    "outside_share": 0.0,
+    "net_income_m": 0.007,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.073,
+    "net_worth_ratio": 7.43,
+    "net_worth_m": 0.386,
+    "assets_m": 5.2,
+    "loans_m": 3.371,
+    "shares_m": 4.81,
+    "cash_m": 1.647,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1061
+   }
+  },
+  {
+   "quarter": "Q2 2024",
+   "period": "2024-06",
+   "prev_period": "2024-03",
+   "raw": {
+    "name": "TEAM FINANCIAL",
+    "city": "Houston",
+    "state": "TX",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "1",
+    "year_opened": "1970",
+    "ACCT_010": 5062183.0,
+    "ACCT_018": 4643100.0,
+    "ACCT_025B": 3460586.0,
+    "ACCT_041B": 91376.0,
+    "ACCT_719": 9898.0,
+    "ACCT_671": 153408.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 1101.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 146619.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 390078.0,
+    "ACCT_998": 771.0,
+    "ACCT_115": 152864.0,
+    "ACCT_350": 14897.0,
+    "ACCT_117": 26429.0,
+    "ACCT_661A": 10988.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 257974.0,
+    "ACCT_730B": 537095.0,
+    "ACCT_385": 961894.0,
+    "ACCT_370": 1449289.0,
+    "ACCT_396": 48606.0,
+    "ACCT_397": 187231.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 572217.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1431440.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 77866.0,
+    "ACCT_350": 7142.0,
+    "ACCT_117": 13577.0,
+    "ACCT_671": 80414.0,
+    "ACCT_661A": 3887.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 22.85,
+    "delinquent_m": 0.091,
+    "allowance_m": 0.01,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 10.83,
+    "delinquency_rate": 2.64,
+    "nim": 5.51,
+    "cost_of_funds": 0.6,
+    "asset_yield": 6.07,
+    "checking_share": 3.16,
+    "outside_share": 0.0,
+    "net_income_m": 0.004,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.08,
+    "net_worth_ratio": 7.71,
+    "net_worth_m": 0.39,
+    "assets_m": 5.062,
+    "loans_m": 3.461,
+    "shares_m": 4.643,
+    "cash_m": 1.431,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1101
+   }
+  },
+  {
+   "quarter": "Q3 2024",
+   "period": "2024-09",
+   "prev_period": "2024-06",
+   "raw": {
+    "name": "TEAM FINANCIAL",
+    "city": "Houston",
+    "state": "TX",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "1",
+    "year_opened": "1970",
+    "ACCT_010": 5070260.0,
+    "ACCT_018": 4678750.0,
+    "ACCT_025B": 3555433.0,
+    "ACCT_041B": 68664.0,
+    "ACCT_719": 13898.0,
+    "ACCT_671": 234148.0,
+    "ACCT_300": 4000.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 1099.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 143437.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 387910.0,
+    "ACCT_998": 765.0,
+    "ACCT_115": 229858.0,
+    "ACCT_350": 20018.0,
+    "ACCT_117": 37127.0,
+    "ACCT_661A": 8819.0,
+    "ACCT_798A": 11858.0,
+    "ACCT_730A": 284505.0,
+    "ACCT_730B": 673406.0,
+    "ACCT_385": 986532.0,
+    "ACCT_370": 1453536.0,
+    "ACCT_396": 52833.0,
+    "ACCT_397": 222110.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 562674.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1346541.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 76994.0,
+    "ACCT_350": 5121.0,
+    "ACCT_117": 10698.0,
+    "ACCT_671": 80740.0,
+    "ACCT_661A": -2169.0,
+    "ACCT_300": 4000.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 20.04,
+    "delinquent_m": 0.069,
+    "allowance_m": 0.014,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 20.24,
+    "delinquency_rate": 1.93,
+    "nim": 5.67,
+    "cost_of_funds": 0.44,
+    "asset_yield": 6.08,
+    "checking_share": 3.07,
+    "outside_share": 0.0,
+    "net_income_m": -0.002,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.081,
+    "net_worth_ratio": 7.65,
+    "net_worth_m": 0.388,
+    "assets_m": 5.07,
+    "loans_m": 3.555,
+    "shares_m": 4.679,
+    "cash_m": 1.347,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1099
+   }
+  },
+  {
+   "quarter": "Q4 2024",
+   "period": "2024-12",
+   "prev_period": "2024-09",
+   "raw": {
+    "ACCT_AS0009": 1340532.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 569511.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_997": 376866.0,
+    "ACCT_998": 753.0,
+    "ACCT_115": 299476.0,
+    "ACCT_350": 27486.0,
+    "ACCT_117": 49982.0,
+    "ACCT_661A": -5169.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 273441.0,
+    "ACCT_730B": 678461.0,
+    "ACCT_385": 941370.0,
+    "ACCT_370": 1476950.0,
+    "ACCT_396": 55133.0,
+    "ACCT_397": 216634.0,
+    "ACCT_618A": 0.0,
+    "ACCT_010": 5002315.0,
+    "ACCT_018": 4565049.0,
+    "ACCT_025B": 3516311.0,
+    "ACCT_041B": 67536.0,
+    "ACCT_719": 15898.0,
+    "ACCT_671": 321141.0,
+    "ACCT_300": 6000.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 1100.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 114910.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "name": "TEAM FINANCIAL",
+    "city": "Houston",
+    "state": "TX",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "True",
+    "year_opened": "1970"
+   },
+   "flows": {
+    "ACCT_115": 69618.0,
+    "ACCT_350": 7468.0,
+    "ACCT_117": 12855.0,
+    "ACCT_671": 86993.0,
+    "ACCT_661A": -13988.0,
+    "ACCT_300": 2000.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 17.2,
+    "delinquent_m": 0.068,
+    "allowance_m": 0.016,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 23.54,
+    "delinquency_rate": 1.92,
+    "nim": 4.94,
+    "cost_of_funds": 0.65,
+    "asset_yield": 5.53,
+    "checking_share": 2.52,
+    "outside_share": 0.0,
+    "net_income_m": -0.014,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.087,
+    "net_worth_ratio": 7.53,
+    "net_worth_m": 0.377,
+    "assets_m": 5.002,
+    "loans_m": 3.516,
+    "shares_m": 4.565,
+    "cash_m": 1.341,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1100
+   }
+  },
+  {
+   "quarter": "Q1 2025",
+   "period": "2025-03",
+   "prev_period": "2024-12",
+   "raw": {
+    "name": "TEAM FINANCIAL",
+    "city": "Houston",
+    "state": "TX",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "True",
+    "year_opened": "1970",
+    "ACCT_010": 4971944.0,
+    "ACCT_018": 4582284.0,
+    "ACCT_025B": 3445885.0,
+    "ACCT_041B": 39468.0,
+    "ACCT_719": 15898.0,
+    "ACCT_671": 76729.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 1092.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 134774.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 371073.0,
+    "ACCT_998": 746.0,
+    "ACCT_115": 69471.0,
+    "ACCT_350": 8842.0,
+    "ACCT_117": 10306.0,
+    "ACCT_661A": -5794.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 281641.0,
+    "ACCT_730B": 713968.0,
+    "ACCT_385": 879199.0,
+    "ACCT_370": 1373290.0,
+    "ACCT_396": 50926.0,
+    "ACCT_397": 213322.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 660230.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1384239.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 69471.0,
+    "ACCT_350": 8842.0,
+    "ACCT_117": 10306.0,
+    "ACCT_671": 76729.0,
+    "ACCT_661A": -5794.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 10.2,
+    "delinquent_m": 0.039,
+    "allowance_m": 0.016,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 40.28,
+    "delinquency_rate": 1.15,
+    "nim": 4.86,
+    "cost_of_funds": 0.77,
+    "asset_yield": 5.57,
+    "checking_share": 2.94,
+    "outside_share": 0.0,
+    "net_income_m": -0.006,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.077,
+    "net_worth_ratio": 7.46,
+    "net_worth_m": 0.371,
+    "assets_m": 4.972,
+    "loans_m": 3.446,
+    "shares_m": 4.582,
+    "cash_m": 1.384,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1092
+   }
+  },
+  {
+   "quarter": "Q2 2025",
+   "period": "2025-06",
+   "prev_period": "2025-03",
+   "raw": {
+    "name": "TEAM FINANCIAL",
+    "city": "Houston",
+    "state": "TX",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "True",
+    "year_opened": "1970",
+    "ACCT_010": 5015091.0,
+    "ACCT_018": 4643072.0,
+    "ACCT_025B": 3308522.0,
+    "ACCT_041B": 59266.0,
+    "ACCT_719": 15898.0,
+    "ACCT_671": 147334.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 1004.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 132528.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 376440.0,
+    "ACCT_998": 751.0,
+    "ACCT_115": 142184.0,
+    "ACCT_350": 14639.0,
+    "ACCT_117": 19362.0,
+    "ACCT_661A": -427.0,
+    "ACCT_798A": 11858.0,
+    "ACCT_730A": 226255.0,
+    "ACCT_730B": 693645.0,
+    "ACCT_385": 770630.0,
+    "ACCT_370": 1421488.0,
+    "ACCT_396": 47838.0,
+    "ACCT_397": 204281.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 650451.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1302530.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 72713.0,
+    "ACCT_350": 5797.0,
+    "ACCT_117": 9056.0,
+    "ACCT_671": 70605.0,
+    "ACCT_661A": 5367.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 18.13,
+    "delinquent_m": 0.059,
+    "allowance_m": 0.016,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 26.82,
+    "delinquency_rate": 1.79,
+    "nim": 5.36,
+    "cost_of_funds": 0.5,
+    "asset_yield": 5.82,
+    "checking_share": 2.85,
+    "outside_share": 0.0,
+    "net_income_m": 0.005,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.071,
+    "net_worth_ratio": 7.51,
+    "net_worth_m": 0.376,
+    "assets_m": 5.015,
+    "loans_m": 3.309,
+    "shares_m": 4.643,
+    "cash_m": 1.303,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1004
+   }
+  },
+  {
+   "quarter": "Q3 2025",
+   "period": "2025-09",
+   "prev_period": "2025-06",
+   "raw": {
+    "name": "TEAM FINANCIAL",
+    "city": "Houston",
+    "state": "TX",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "True",
+    "year_opened": "1970",
+    "ACCT_010": 4254884.0,
+    "ACCT_018": 5165966.0,
+    "ACCT_025B": 3205815.0,
+    "ACCT_041B": 102624.0,
+    "ACCT_719": 15898.0,
+    "ACCT_671": 224959.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 982.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 117539.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": -933670.0,
+    "ACCT_998": -2194.0,
+    "ACCT_115": 213622.0,
+    "ACCT_350": 23276.0,
+    "ACCT_117": -1275924.0,
+    "ACCT_661A": -1310537.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 83122.0,
+    "ACCT_730B": 753341.0,
+    "ACCT_385": 718016.0,
+    "ACCT_370": 1360687.0,
+    "ACCT_396": 38918.0,
+    "ACCT_397": 244488.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 640782.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 930467.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 71438.0,
+    "ACCT_350": 8637.0,
+    "ACCT_117": -1295286.0,
+    "ACCT_671": 77625.0,
+    "ACCT_661A": -1310110.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": null,
+    "delinquent_m": 0.103,
+    "allowance_m": 0.016,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 15.49,
+    "delinquency_rate": 3.2,
+    "nim": 5.42,
+    "cost_of_funds": 0.7,
+    "asset_yield": 6.17,
+    "checking_share": 2.28,
+    "outside_share": 0.0,
+    "net_income_m": -1.31,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.078,
+    "net_worth_ratio": -21.94,
+    "net_worth_m": -0.934,
+    "assets_m": 4.255,
+    "loans_m": 3.206,
+    "shares_m": 5.166,
+    "cash_m": 0.93,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 982
+   }
+  }
+ ],
+ "series": {
+  "texas_ratio": [
+   {
+    "quarter": "Q4 2020",
+    "value": 8.5
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 8.45
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 8.12
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 18.89
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 19.41
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 10.54
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 15.54
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 12.67
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 13.83
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 10.19
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 10.28
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 8.7
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 20.92
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 51.92
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 22.85
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 20.04
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 17.2
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 10.2
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 18.13
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": null
+   }
+  ],
+  "delinquent_m": [
+   {
+    "quarter": "Q4 2020",
+    "value": 0.008
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.01
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.011
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.055
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.056
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.035
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.051
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.045
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.051
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.039
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.031
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.034
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.082
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.206
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.091
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.069
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.068
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.039
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.059
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.103
+   }
+  ],
+  "allowance_m": [
+   {
+    "quarter": "Q4 2020",
+    "value": 0.021
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.02
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.013
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.013
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.014
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.018
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.018
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.018
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.018
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.018
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.01
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.01
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.01
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.01
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.01
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.014
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.016
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.016
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.016
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.016
+   }
+  ],
+  "intangibles_m": [
+   {
+    "quarter": "Q4 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.08
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   }
+  ],
+  "reserve_coverage": [
+   {
+    "quarter": "Q4 2020",
+    "value": 259.42
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 205.33
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 123.68
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 24.17
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 24.18
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 51.04
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 35.02
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 40.3
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 35.76
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 46.39
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 31.96
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 29.22
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 12.12
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 4.81
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 10.83
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 20.24
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 23.54
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 40.28
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 26.82
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 15.49
+   }
+  ],
+  "delinquency_rate": [
+   {
+    "quarter": "Q4 2020",
+    "value": 0.22
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.28
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.3
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 1.55
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 1.69
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 1.11
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 1.55
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 1.3
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 1.43
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 1.08
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.9
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.92
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 2.36
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 6.1
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 2.64
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 1.93
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 1.92
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 1.15
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 1.79
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 3.2
+   }
+  ],
+  "nim": [
+   {
+    "quarter": "Q4 2020",
+    "value": 4.63
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 4.54
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 4.17
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 4.32
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 4.32
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 3.61
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 3.69
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 4.11
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 4.56
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 4.92
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 4.93
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 5.1
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 5.12
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 5.06
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 5.51
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 5.67
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 4.94
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 4.86
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 5.36
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 5.42
+   }
+  ],
+  "cost_of_funds": [
+   {
+    "quarter": "Q4 2020",
+    "value": 0.39
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.3
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.21
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.37
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.28
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.4
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.29
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.29
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.22
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.21
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.41
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.57
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.48
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.63
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.6
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.44
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.65
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.77
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.5
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.7
+   }
+  ],
+  "asset_yield": [
+   {
+    "quarter": "Q4 2020",
+    "value": 5.01
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 4.82
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 4.37
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 4.67
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 4.59
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 3.98
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 3.96
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 4.38
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 4.76
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 5.11
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 5.31
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 5.63
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 5.56
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 5.64
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 6.07
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 6.08
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 5.53
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 5.57
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 5.82
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 6.17
+   }
+  ],
+  "checking_share": [
+   {
+    "quarter": "Q4 2020",
+    "value": 4.4
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 4.17
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 4.13
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 3.98
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 3.7
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 3.76
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 3.36
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 3.52
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 3.55
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 3.65
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 3.67
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 4.63
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 4.04
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 4.01
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 3.16
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 3.07
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 2.52
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 2.94
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 2.85
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 2.28
+   }
+  ],
+  "outside_share": [
+   {
+    "quarter": "Q4 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   }
+  ],
+  "net_income_m": [
+   {
+    "quarter": "Q4 2020",
+    "value": 0.008
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.023
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.029
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.005
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": -0.001
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.041
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": -0.004
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.024
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.024
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.019
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.006
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.008
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.001
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.007
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.004
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": -0.002
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": -0.014
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": -0.006
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.005
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": -1.31
+   }
+  ],
+  "provision_m": [
+   {
+    "quarter": "Q4 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   }
+  ],
+  "noninterest_expense_m": [
+   {
+    "quarter": "Q4 2020",
+    "value": 0.076
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.067
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.066
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.071
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.07
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.066
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.069
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.068
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.058
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.074
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.079
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.079
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.086
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.073
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.08
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.081
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.087
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.077
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.071
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.078
+   }
+  ],
+  "net_worth_ratio": [
+   {
+    "quarter": "Q4 2020",
+    "value": 4.05
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 4.39
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 4.85
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 4.93
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 4.98
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 5.48
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 5.45
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 6.06
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 6.09
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 6.35
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 6.53
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 6.64
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 7.01
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 7.43
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 7.71
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 7.65
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 7.53
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 7.46
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 7.51
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": -21.94
+   }
+  ],
+  "net_worth_m": [
+   {
+    "quarter": "Q4 2020",
+    "value": 0.22
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.243
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.272
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.276
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.276
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.317
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.313
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.337
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.348
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.366
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.372
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.379
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.381
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.386
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.39
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.388
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.377
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.371
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.376
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": -0.934
+   }
+  ],
+  "assets_m": [
+   {
+    "quarter": "Q4 2020",
+    "value": 5.439
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 5.531
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 5.597
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 5.602
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 5.529
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 5.784
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 5.743
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 5.561
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 5.715
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 5.755
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 5.69
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 5.707
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 5.432
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 5.2
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 5.062
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 5.07
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 5.002
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 4.972
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 5.015
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 4.255
+   }
+  ],
+  "loans_m": [
+   {
+    "quarter": "Q4 2020",
+    "value": 3.678
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 3.453
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 3.562
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 3.525
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 3.329
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 3.178
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 3.329
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 3.458
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 3.555
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 3.612
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 3.46
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 3.67
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 3.455
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 3.371
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 3.461
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 3.555
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 3.516
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 3.446
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 3.309
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 3.206
+   }
+  ],
+  "shares_m": [
+   {
+    "quarter": "Q4 2020",
+    "value": 5.192
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 5.225
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 5.282
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 5.32
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 5.252
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 5.463
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 5.427
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 5.219
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 5.269
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 5.292
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 5.316
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 5.252
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 5.051
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 4.81
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 4.643
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 4.679
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 4.565
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 4.582
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 4.643
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 5.166
+   }
+  ],
+  "cash_m": [
+   {
+    "quarter": "Q4 2020",
+    "value": 0.963
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 1.257
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 1.211
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 1.48
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 1.398
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 1.811
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 2.255
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 1.949
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 2.01
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 1.993
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 2.066
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 1.851
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 1.799
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 1.647
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 1.431
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 1.347
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 1.341
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 1.384
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 1.303
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.93
+   }
+  ],
+  "nonmember_m": [
+   {
+    "quarter": "Q4 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   }
+  ],
+  "borrowings_m": [
+   {
+    "quarter": "Q4 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   }
+  ],
+  "members": [
+   {
+    "quarter": "Q4 2020",
+    "value": 1264
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 1264
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 1257
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 1251
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 1208
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 1198
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 1198
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 1197
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 1202
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 1101
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 1096
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 1090
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 1075
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 1061
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 1101
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 1099
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 1100
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 1092
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 1004
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 982
+   }
+  ]
+ },
+ "facts": {
+  "first_quarter": "Q4 2020",
+  "last_quarter": "Q3 2025",
+  "n_quarters": 20,
+  "texas_first": 8.5,
+  "texas_last": 18.13,
+  "delinquent_first_m": 0.008,
+  "delinquent_last_m": 0.103,
+  "allowance_first_m": 0.021,
+  "allowance_last_m": 0.016,
+  "coverage_first": 259.42,
+  "coverage_last": 15.49,
+  "delinquency_rate_first": 0.22,
+  "delinquency_rate_last": 3.2,
+  "nim_first": 4.63,
+  "nim_last": 5.42,
+  "cof_first": 0.39,
+  "cof_last": 0.7,
+  "yield_first": 5.01,
+  "yield_last": 6.17,
+  "checking_first": 4.4,
+  "checking_last": 2.28,
+  "outside_first": 0.0,
+  "outside_last": 0.0,
+  "nwr_first": 4.05,
+  "nwr_last": -21.94,
+  "net_worth_first_m": 0.22,
+  "net_worth_last_m": -0.934,
+  "assets_first_m": 5.439,
+  "assets_last_m": 4.255,
+  "loans_first_m": 3.678,
+  "loans_last_m": 3.206,
+  "shares_first_m": 5.192,
+  "shares_last_m": 5.166,
+  "cash_first_m": 0.963,
+  "cash_last_m": 0.93,
+  "nonmember_first_m": 0.0,
+  "nonmember_last_m": 0.0,
+  "borrowings_first_m": 0.0,
+  "borrowings_last_m": 0.0,
+  "members_first": 1264,
+  "members_last": 982,
+  "texas_peak": 51.92,
+  "texas_peak_quarter": "Q1 2024",
+  "outside_peak": 0.0,
+  "outside_peak_quarter": "Q4 2024",
+  "nwr_peak": 7.71,
+  "nwr_peak_quarter": "Q2 2024",
+  "assets_peak_m": 5.784,
+  "assets_peak_quarter": "Q1 2022",
+  "cash_peak_m": 2.255,
+  "cash_peak_quarter": "Q2 2022",
+  "texas_cross_100": null,
+  "texas_last_defined_quarter": "Q2 2025",
+  "worst_quarter": "Q3 2025",
+  "worst_net_income_m": -1.31,
+  "cum_net_income_m": -1.133,
+  "before_worst_quarter": "Q2 2025",
+  "expense_worst_m": 0.078,
+  "expense_before_m": 0.071,
+  "cash_before_m": 1.303,
+  "cash_worst_m": 0.93,
+  "cash_drop_m": 0.373,
+  "loans_before_m": 3.309,
+  "loans_worst_m": 3.206,
+  "assets_before_m": 5.015,
+  "assets_worst_m": 4.255,
+  "nwr_before": 7.51,
+  "nwr_worst": -21.94,
+  "net_worth_before_m": 0.376,
+  "net_worth_worst_m": -0.934,
+  "delinquency_rate_before": 1.79,
+  "texas_before": 18.13,
+  "outside_before": 0.0,
+  "nonmember_before_m": 0.0,
+  "members_before": 1004,
+  "loss_quarters": 6,
+  "profit_quarters_before_worst": 14,
+  "closed": "2025-12-23",
+  "est_loss_m": 0.699,
+  "ncua_assets_m": null,
+  "acquirer": "Cy-Fair Federal Credit Union",
+  "kind": "merger",
+  "loss_to_assets": 0.16,
+  "tom_label": "multiple common bond, mostly manufacturing",
+  "year_opened": "1970",
+  "quarters_well": 7,
+  "nwr_first_below7": "Q4 2020",
+  "nwr_first_below2": "Q3 2025",
+  "nwr_min": -21.94,
+  "top_loan_label": "vehicle",
+  "top_loan_share": 66.3,
+  "indirect_share_before": 0.0,
+  "participation_share_before": 0.0,
+  "loans_mix_total_m": 3.309,
+  "fund_assets_m": 24400,
+  "fund_q3_losses_m": 106.9,
+  "fund_ytd_losses_m": 119,
+  "fund_ytd_failures": 8,
+  "fund_q3_net_income_m": 120,
+  "year_failures": 9,
+  "year_losses_m": 19.894,
+  "merger_count": 8,
+  "merger_cost_m": 7.478,
+  "loss_share_of_fund": 0.0
+ },
+ "lenses": {
+  "fom": {
+   "tom_code": "49",
+   "tom_label": "multiple common bond, mostly manufacturing",
+   "low_income": true,
+   "mdi": true,
+   "year_opened": "1970"
+  },
+  "loan_mix_before": {
+   "total_m": 3.309,
+   "rows": [
+    {
+     "label": "Vehicle",
+     "m": 2.192,
+     "share": 66.3
+    },
+    {
+     "label": "Other real estate",
+     "m": 0.65,
+     "share": 19.7
+    },
+    {
+     "label": "Everything else",
+     "m": 0.214,
+     "share": 6.5
+    },
+    {
+     "label": "Other unsecured",
+     "m": 0.204,
+     "share": 6.2
+    },
+    {
+     "label": "Credit cards",
+     "m": 0.048,
+     "share": 1.4
+    }
+   ],
+   "indirect_share": 0.0,
+   "participation_share": 0.0,
+   "quarter": "Q2 2025"
+  },
+  "loan_mix_first": {
+   "total_m": 3.678,
+   "rows": [
+    {
+     "label": "Vehicle",
+     "m": 2.872,
+     "share": 78.1
+    },
+    {
+     "label": "Other real estate",
+     "m": 0.335,
+     "share": 9.1
+    },
+    {
+     "label": "Other unsecured",
+     "m": 0.218,
+     "share": 5.9
+    },
+    {
+     "label": "Everything else",
+     "m": 0.2,
+     "share": 5.4
+    },
+    {
+     "label": "Credit cards",
+     "m": 0.053,
+     "share": 1.4
+    }
+   ],
+   "indirect_share": 0.0,
+   "participation_share": 0.0,
+   "quarter": "Q4 2020"
+  },
+  "net_worth": [
+   {
+    "quarter": "Q4 2020",
+    "value": 4.05
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 4.39
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 4.85
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 4.93
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 4.98
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 5.48
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 5.45
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 6.06
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 6.09
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 6.35
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 6.53
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 6.64
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 7.01
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 7.43
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 7.71
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 7.65
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 7.53
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 7.46
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 7.51
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": -21.94
+   }
+  ],
+  "fund": {
+   "as_of": "Q3 2026",
+   "total_assets_m": 24400,
+   "q3_losses_m": 106.9,
+   "q3_failures": 2,
+   "ytd_failures": 8,
+   "ytd_losses_m": 119,
+   "q3_net_income_m": 120,
+   "normal_operating_level": "1.33%",
+   "premium_floor": "1.20%",
+   "url": "https://ncua.gov/newsroom/press-release/2026/ncua-board-briefed-2027-2028-budget-share-insurance-fund-regulatory-updates-and-agency",
+   "url_equity": "https://ncua.gov/support-services/share-insurance-fund/equity-ratio-normal-operating-level/projecting-equity-ratio"
+  },
+  "mergers": [
+   {
+    "credit_union": "WeDevelopment Federal Credit Union",
+    "closed": "2026-09-01",
+    "acquirer": "CommunityAmerica Federal Credit Union",
+    "cost_m": null,
+    "source": "https://ncua.gov/newsroom/press-release/2026/wedevelopment-federal-credit-union-merges-communityamerica-federal-credit-union"
+   },
+   {
+    "credit_union": "Beverly Hills City Employees Federal Credit Union",
+    "closed": "2026-06-01",
+    "acquirer": "Nuvision Federal Credit Union",
+    "cost_m": null,
+    "source": "https://ncua.gov/newsroom/press-release/2026/beverly-hills-city-employees-federal-credit-union-merges-nuvision-federal-credit-union"
+   },
+   {
+    "credit_union": "Noteworthy Federal Credit Union",
+    "closed": "2026-04-21",
+    "acquirer": "Cardinal Credit Union",
+    "cost_m": 0.275,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf"
+   },
+   {
+    "credit_union": "North Bay Credit Union",
+    "closed": "2026-03-02",
+    "acquirer": "Alero Financial Credit Union",
+    "cost_m": 4.24,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Teamsters Local 92 Federal Credit Union",
+    "closed": "2025-12-29",
+    "acquirer": "Seven Seventeen Credit Union",
+    "cost_m": 0.787,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Team Financial Federal Credit Union",
+    "closed": "2025-12-23",
+    "acquirer": "Cy-Fair Federal Credit Union",
+    "cost_m": 0.699,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Eastern Kentucky Federal Credit Union",
+    "closed": "2025-06-05",
+    "acquirer": "Commonwealth Federal Credit Union",
+    "cost_m": 1.472,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-september-2025.pdf"
+   },
+   {
+    "credit_union": "Total Community Action Federal Credit Union",
+    "closed": "2025-03-18",
+    "acquirer": "New Orleans Firemen's Federal Credit Union",
+    "cost_m": 0.00537985,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2025.pdf"
+   }
+  ]
+ },
+ "checks": [
+  {
+   "id": "quarters",
+   "status": "info",
+   "detail": "20 quarters of 5300 call reports."
+  },
+  {
+   "id": "net_worth_ratio",
+   "status": "info",
+   "detail": "Computed net worth ratio matches the ratio filed every quarter."
+  },
+  {
+   "id": "texas_gap",
+   "status": "warn",
+   "detail": "The CU Texas ratio is not shown for Q3 2025, when net worth plus loan loss reserves, less intangibles, was zero or negative; the ratio has no meaning there."
+  }
+ ],
+ "sources": [
+  {
+   "label": "NCUA 5300 call report data, Q4 2020 to Q3 2025",
+   "url": "https://ncua.gov/analysis/credit-union-corporate-call-report-data/quarterly-data"
+  },
+  {
+   "label": "NCUA Office of Inspector General",
+   "url": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+  },
+  {
+   "label": "NCUA Office of Inspector General semiannual report",
+   "url": "https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf"
+  }
+ ]
+}

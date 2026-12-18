@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>(function(){var t=null;try{t=localStorage.getItem("uscuf-theme")}catch(e){}document.documentElement.setAttribute("data-theme",t==="light"?"light":"dark")})()</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How Jackson Area Federal Credit Union failed</title>
+<meta name="description" content="Jackson Area Federal Credit Union looked healthy in its call reports until a $93.2 million expense in Q1 2026 wiped out its net worth and most of its cash.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* Dark is the default; light applies only when the reader picks it. */
+:root {
+  font-size: 16px;
+  --color-base:#000000; --color-surface:#0D0D0D; --color-border:#1F1F1F;
+  --color-secondary:#5B9BD5; --color-secondary-lt:#0A1520;
+  --color-accent:#FF6B52; --color-accent-lt:#1A0A08;
+  --color-text:#F0EDEA; --color-text-muted:#888580;
+  --color-warning:#F5A623; --color-warning-lt:#120A00;
+  --grid:#161616; --toggle-track:#1F1F1F; --toggle-knob:#F0EDEA;
+  --space-xs:8px; --space-sm:16px; --space-md:24px; --space-lg:32px; --space-xl:48px; --space-2xl:64px;
+  --sans:"IBM Plex Sans", -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --serif:"IBM Plex Serif", Georgia, "Times New Roman", serif;
+  color-scheme: dark;
+}
+:root[data-theme="light"] {
+  --color-base:#F7F6F3; --color-surface:#FFFFFF; --color-border:#E2DFD8;
+  --color-secondary:#2C4A6E; --color-secondary-lt:#EDF2F9;
+  --color-accent:#C8412D; --color-accent-lt:#FDECEA;
+  --color-text:#1A1918; --color-text-muted:#5C5750;
+  --color-warning:#7A4F00; --color-warning-lt:#FFF4DC;
+  --grid:#ECE9E3; --toggle-track:#E2DFD8; --toggle-knob:#FFFFFF;
+  color-scheme: light;
+}
+*, *::before, *::after { box-sizing: border-box; }
+*, *::before, *::after { transition: background-color .25s ease, border-color .25s ease, color .25s ease; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
+html { background: var(--color-base); }
+body {
+  margin: 0; background: var(--color-base); color: var(--color-text);
+  font-family: var(--sans); font-size: 1rem; line-height: 1.5;
+  font-variant-numeric: tabular-nums; -webkit-font-smoothing: antialiased;
+  padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+:focus-visible { outline: 3px solid var(--color-accent); outline-offset: 2px; }
+a { color: var(--color-secondary); text-decoration: underline; text-underline-offset: 2px; }
+.page { max-width: 760px; margin: 0 auto; padding: var(--space-md) var(--space-sm) var(--space-2xl); }
+header.top { display: flex; justify-content: space-between; align-items: center; gap: var(--space-sm); padding-bottom: var(--space-md); }
+.byline { font-size: .875rem; color: var(--color-text-muted); }
+.theme { display: flex; align-items: center; gap: var(--space-xs); font-size: .875rem; color: var(--color-text-muted); }
+.toggle { position: relative; display: inline-block; width: 52px; height: 28px; cursor: pointer; flex: none; }
+.toggle input { position: absolute; opacity: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+.toggle-track { position: absolute; inset: 0; border-radius: 14px; background: var(--toggle-track); border: 1px solid var(--color-border); }
+.toggle-track::after { content: ''; position: absolute; top: 2px; left: 2px; width: 22px; height: 22px; border-radius: 50%;
+  background: var(--toggle-knob); border: 1px solid var(--color-border); transition: transform .28s cubic-bezier(.34,1.56,.64,1); }
+.toggle input:checked + .toggle-track::after { transform: translateX(24px); }
+.toggle input:focus-visible + .toggle-track { outline: 3px solid var(--color-accent); outline-offset: 2px; }
+h1, h2 { font-family: var(--serif); font-weight: 600; line-height: 1.2; margin: 0; }
+h1 { font-size: clamp(1.953rem, 6vw, 3.052rem); }
+h2 { font-size: 1.563rem; }
+.dek { font-size: 1.25rem; line-height: 1.45; color: var(--color-text-muted); margin: var(--space-sm) 0 0; max-width: 62ch; }
+section { padding-top: var(--space-xl); }
+section p { max-width: 64ch; margin: var(--space-sm) 0 0; }
+figure { margin: var(--space-md) 0 0; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 8px; padding: var(--space-sm) var(--space-sm) var(--space-xs); }
+figcaption { font-size: .875rem; color: var(--color-text-muted); padding-bottom: var(--space-xs); }
+.chart { width: 100%; min-height: 240px; touch-action: pan-y; }
+.chart svg { display: block; }
+.readout { font-size: .875rem; color: var(--color-text-muted); min-height: 1.5em; margin: 0; padding-top: var(--space-xs); border-top: 1px solid var(--color-border); }
+svg text { font-family: var(--sans); font-size: 14px; fill: var(--color-text-muted); }
+svg .grid { stroke: var(--grid); stroke-width: 1; }
+svg .zero { stroke: var(--color-text-muted); stroke-width: 1; }
+svg .threshold { stroke: var(--color-text-muted); stroke-width: 1; stroke-dasharray: 4 4; }
+svg .note-line { stroke: var(--color-text-muted); stroke-width: 1; }
+svg .note { fill: var(--color-text); }
+/* A halo in the chart's background colour keeps labels readable where a line passes behind them. */
+svg .note, svg .th-label { paint-order: stroke; stroke: var(--color-surface); stroke-width: 4px; stroke-linejoin: round; }
+svg .rule { stroke: var(--color-text-muted); stroke-width: 1; }
+.hero figure { margin-top: var(--space-lg); }
+.lens { border-top: 1px solid var(--color-border); padding-top: var(--space-md); margin-top: var(--space-lg); }
+.lens h3 { font-size: 1.125rem; line-height: 1.3; margin: 0 0 var(--space-xs); }
+.tag { display: inline-block; font-size: .8125rem; color: var(--color-text-muted); border: 1px solid var(--color-border); border-radius: 999px; padding: 2px 10px; margin-bottom: var(--space-xs); }
+.lens .src { font-size: .8125rem; color: var(--color-text-muted); }
+.lens .src a { color: inherit; }
+.hbar { display: grid; grid-template-columns: minmax(0, 9em) minmax(0, 1fr) 4.5em; gap: 6px 10px; align-items: center; font-size: .875rem; margin: var(--space-sm) 0; }
+.hbar .track { height: 14px; background: var(--color-border); border-radius: 3px; overflow: hidden; }
+.hbar .fill { height: 100%; background: var(--color-secondary); }
+.hbar .num { text-align: end; font-variant-numeric: tabular-nums; }
+.bands { display: flex; gap: 2px; margin: var(--space-sm) 0 4px; }
+.bands span { flex: 1 1 0; height: 22px; border-radius: 2px; }
+.b-well { background: var(--color-secondary); } .b-adequate { background: var(--color-secondary); opacity: .55; }
+.b-under { background: #F5A623; } .b-sig { background: #F5A623; opacity: .6; } .b-crit { background: var(--color-accent); }
+.bands-key { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: .8125rem; color: var(--color-text-muted); }
+.bands-key i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-inline-end: 5px; vertical-align: -1px; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(9em, 1fr)); gap: var(--space-sm); margin: var(--space-sm) 0; }
+.facts div { border: 1px solid var(--color-border); border-radius: 6px; padding: 8px 10px; font-size: .8125rem; color: var(--color-text-muted); }
+.facts strong { display: block; font-size: 1.125rem; color: var(--color-text); font-variant-numeric: tabular-nums; }
+.mtable { width: 100%; border-collapse: collapse; font-size: .875rem; margin: var(--space-sm) 0; }
+.mtable th, .mtable td { text-align: start; padding: 6px 4px; border-bottom: 1px solid var(--color-border); vertical-align: top; }
+.mtable td.r, .mtable th.r { text-align: end; font-variant-numeric: tabular-nums; }
+.scroll { overflow-x: auto; }
+.split { margin-top: var(--space-sm); }
+.split-row + .split-row { margin-top: var(--space-md); }
+.split-title { font-size: .875rem; color: var(--color-text-muted); margin: 0 0 var(--space-xs); }
+.bar { display: flex; height: 40px; border-radius: 4px; overflow: hidden; border: 1px solid var(--color-border); }
+.seg.keep { background: var(--color-secondary); }
+.seg.lose { background: var(--color-accent); }
+.seg.hatch { background: repeating-linear-gradient(135deg, var(--color-accent) 0 2px, transparent 2px 8px); }
+.seg.dim { background: var(--color-accent); opacity: .35; }
+.legend { display: flex; justify-content: space-between; gap: var(--space-sm); margin-top: var(--space-xs); font-size: .875rem; }
+.legend div { color: var(--color-text-muted); }
+.legend strong { display: block; font-size: 1rem; color: var(--color-text); font-weight: 600; }
+.legend .right { text-align: right; }
+ol.timeline { list-style: none; margin: var(--space-sm) 0 0; padding: 0; border-left: 2px solid var(--color-border); }
+ol.timeline li { position: relative; padding: 0 0 var(--space-sm) var(--space-md); max-width: 64ch; }
+ol.timeline li::before { content: ''; position: absolute; left: -6px; top: 8px; width: 10px; height: 10px; border-radius: 50%; background: var(--color-accent); }
+ol.timeline time { display: block; font-size: .875rem; color: var(--color-text-muted); }
+table.data { width: 100%; border-collapse: collapse; font-size: .875rem; margin-top: var(--space-sm); }
+table.data th, table.data td { text-align: right; padding: 4px 8px; border-bottom: 1px solid var(--color-border); white-space: nowrap; }
+table.data th:first-child, table.data td:first-child { text-align: left; }
+details.tbl { margin-top: var(--space-xs); font-size: .875rem; }
+details.tbl summary { cursor: pointer; color: var(--color-secondary); }
+.tbl-wrap { overflow-x: auto; }
+footer { margin-top: var(--space-2xl); padding-top: var(--space-md); border-top: 1px solid var(--color-border); font-size: .875rem; color: var(--color-text-muted); }
+footer h2 { font-family: var(--sans); font-size: 1rem; color: var(--color-text); font-weight: 600; }
+footer p, footer ul { max-width: 68ch; margin: var(--space-xs) 0 var(--space-md); }
+footer ul { padding-left: var(--space-sm); }
+footer li + li { margin-top: var(--space-xs); }
+</style>
+<!-- pub:og -->
+<meta name="author" content="David Gerbino">
+<meta property="article:author" content="David Gerbino">
+<meta property="article:published_time" content="2026-12-17T18:48:20-05:00">
+<meta property="article:modified_time" content="2026-12-17T23:13:34-05:00">
+<meta property="og:updated_time" content="2026-12-17T23:13:34-05:00">
+<meta name="publish_date" content="2026-12-17T18:48:20-05:00">
+<meta property="og:publish_date" content="2026-12-17T18:48:20-05:00">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="U.S. Credit Union Failures">
+<meta property="og:title" content="Jackson Area Federal Credit Union failure, Sep 30, 2026">
+<meta property="og:description" content="Jackson Area Federal Credit Union looked healthy in its call reports until a $93.2 million expense in Q1 2026 wiped out its net worth and most of its cash.">
+<meta property="og:url" content="https://dmgerbino.github.io/us-credit-union-failures/2026/jackson-area-federal-credit-union/">
+<meta property="og:image" content="https://dmgerbino.github.io/us-credit-union-failures/2026/jackson-area-federal-credit-union/og.png?v=20261217T231334-1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Jackson Area Federal Credit Union failure card: net worth ratio, total assets and estimated loss to the Share Insurance Fund">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Jackson Area Federal Credit Union failure, Sep 30, 2026">
+<meta name="twitter:description" content="Jackson Area Federal Credit Union looked healthy in its call reports until a $93.2 million expense in Q1 2026 wiped out its net worth and most of its cash.">
+<meta name="twitter:image" content="https://dmgerbino.github.io/us-credit-union-failures/2026/jackson-area-federal-credit-union/og.png?v=20261217T231334-1">
+<meta name="twitter:image:alt" content="Jackson Area Federal Credit Union failure card: net worth ratio, total assets and estimated loss to the Share Insurance Fund">
+<!-- /pub:og -->
+<link rel="canonical" href="https://dmgerbino.github.io/us-credit-union-failures/2026/jackson-area-federal-credit-union/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Jackson Area Federal Credit Union failure, Sep 30, 2026", "description": "Jackson Area Federal Credit Union looked healthy in its call reports until a $93.2 million expense in Q1 2026 wiped out its net worth and most of its cash.", "datePublished": "2026-12-17T18:48:20-05:00", "dateModified": "2026-12-17T23:13:34-05:00", "url": "https://dmgerbino.github.io/us-credit-union-failures/2026/jackson-area-federal-credit-union/", "image": "https://dmgerbino.github.io/us-credit-union-failures/2026/jackson-area-federal-credit-union/og.png", "author": {"@type": "Person", "name": "David Gerbino", "url": "https://dmgerbino.com"}, "about": {"@type": "BankOrCreditUnion", "name": "Jackson Area Federal Credit Union", "address": "Jackson, MS"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Jackson Area Federal Credit Union call report series", "description": "Quarterly call report figures for Jackson Area Federal Credit Union before its failure.", "url": "https://dmgerbino.github.io/us-credit-union-failures/2026/jackson-area-federal-credit-union/", "creator": {"@type": "Person", "name": "David Gerbino", "url": "https://dmgerbino.com"}, "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://dmgerbino.github.io/us-credit-union-failures/2026/jackson-area-federal-credit-union/data.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://dmgerbino.github.io/us-credit-union-failures/2026/jackson-area-federal-credit-union/data.csv"}]}</script>
+</head>
+<body>
+<style>
+.pub-nav{max-width:760px;margin:0 auto;padding:12px 16px 0;font:600 .875rem/1.4 var(--sans,system-ui,-apple-system,sans-serif)}
+.pub-nav a{color:var(--color-secondary,#2C4A6E)}
+.pub-pre{max-width:760px;margin:8px auto 0;padding:0 16px;font:.875rem/1.5 var(--sans,system-ui,sans-serif);color:var(--color-warning,#7A4F00)}
+.pub-pre span{display:block;background:var(--color-warning-lt,#FFF4DC);border:1px solid var(--color-border,#E2DFD8);border-radius:8px;padding:8px 16px}
+.pub-dl{font-size:.875rem}
+</style><nav class="pub-nav"><a href="../../">← All U.S. credit union failures</a></nav>
+
+<div class="page">
+<header class="top">
+  <span class="byline">U.S. credit union failure report by <a href="https://dmgerbino.com">David Gerbino</a></span>
+  <div class="theme">
+    <span id="theme-label" aria-live="polite">Dark mode</span>
+    <label class="toggle" for="theme-toggle">
+      <input type="checkbox" id="theme-toggle" role="switch" aria-label="Dark mode" aria-checked="true" checked>
+      <span class="toggle-track"></span>
+    </label>
+  </div>
+</header>
+<main>
+<section class="hero" style="padding-top:0"><h1>How Jackson Area Federal Credit Union failed</h1><p class="dek">The NCUA liquidated Jackson Area Federal Credit Union of Jackson, Mississippi, on September 30, 2026, after running it as conservator since May 6, 2026. In Q4 2025 it reported $112 million in cash and a 9.1% net worth ratio; one quarter later cash was $17.8 million and net worth was −$77.0 million. Five Star Credit Union took its members' share accounts, and the NCUA's inspector general estimates a $97.0 million loss to the Share Insurance Fund.</p>
+<p>The CU Texas ratio never came near the 100% warning line. It peaked at 6.4% in Q4 2025, the last quarter before the loss, when only 1.9% of loans were two or more months late. After that the ratio has no meaning, because net worth plus reserves, less intangibles, fell below zero. Books this clean right up to a loss 1.6 times the assets it last reported suggest the call reports did not show the credit union's true condition.</p>
+<figure><figcaption>CU Texas ratio: loans two or more months delinquent plus foreclosed assets, as a share of net worth plus loan loss reserves, minus goodwill and other intangibles</figcaption><div class="chart" id="c-texas"></div><p class="readout" id="c-texas-readout" aria-live="polite"></p><details class="tbl"><summary>Show the numbers</summary><div class="tbl-wrap"><table class="data"><thead><tr><th>Quarter</th><th>CU Texas ratio</th></tr></thead><tbody><tr><td>Q3 2021</td><td>0.8%</td></tr><tr><td>Q4 2021</td><td>1.1%</td></tr><tr><td>Q1 2022</td><td>1.0%</td></tr><tr><td>Q2 2022</td><td>1.7%</td></tr><tr><td>Q3 2022</td><td>2.2%</td></tr><tr><td>Q4 2022</td><td>2.7%</td></tr><tr><td>Q1 2023</td><td>3.0%</td></tr><tr><td>Q2 2023</td><td>3.6%</td></tr><tr><td>Q3 2023</td><td>3.7%</td></tr><tr><td>Q4 2023</td><td>4.2%</td></tr><tr><td>Q1 2024</td><td>4.9%</td></tr><tr><td>Q2 2024</td><td>5.0%</td></tr><tr><td>Q3 2024</td><td>4.4%</td></tr><tr><td>Q4 2024</td><td>6.0%</td></tr><tr><td>Q1 2025</td><td>5.8%</td></tr><tr><td>Q2 2025</td><td>5.6%</td></tr><tr><td>Q3 2025</td><td>4.5%</td></tr><tr><td>Q4 2025</td><td>6.4%</td></tr><tr><td>Q1 2026</td><td>n/a</td></tr><tr><td>Q2 2026</td><td>n/a</td></tr></tbody></table></div></details></figure></section>
+<section><h2>Delinquent loans stayed small; bad loans did not sink it</h2><p>Loans two or more months delinquent went from $61,000 to $627,000, small next to a loan book of $42.1 million. Reserves covered 89% of them at the end. Loans barely moved in the quarter of the loss, from $45.1 million to $43.7 million.</p><figure><figcaption>Loans two or more months delinquent vs. allowance for loan losses</figcaption><div class="chart" id="c-credit"></div><p class="readout" id="c-credit-readout" aria-live="polite"></p><details class="tbl"><summary>Show the numbers</summary><div class="tbl-wrap"><table class="data"><thead><tr><th>Quarter</th><th>Delinquent</th><th>Reserves</th><th>Coverage</th></tr></thead><tbody><tr><td>Q3 2021</td><td>$0.1M</td><td>$0.6M</td><td>1040%</td></tr><tr><td>Q4 2021</td><td>$0.1M</td><td>$0.6M</td><td>654%</td></tr><tr><td>Q1 2022</td><td>$0.1M</td><td>$0.6M</td><td>744%</td></tr><tr><td>Q2 2022</td><td>$0.2M</td><td>$0.6M</td><td>354%</td></tr><tr><td>Q3 2022</td><td>$0.2M</td><td>$0.6M</td><td>314%</td></tr><tr><td>Q4 2022</td><td>$0.3M</td><td>$0.5M</td><td>192%</td></tr><tr><td>Q1 2023</td><td>$0.2M</td><td>$0.4M</td><td>161%</td></tr><tr><td>Q2 2023</td><td>$0.4M</td><td>$0.3M</td><td>87%</td></tr><tr><td>Q3 2023</td><td>$0.4M</td><td>$0.3M</td><td>70%</td></tr><tr><td>Q4 2023</td><td>$0.5M</td><td>$0.3M</td><td>68%</td></tr><tr><td>Q1 2024</td><td>$0.5M</td><td>$0.3M</td><td>68%</td></tr><tr><td>Q2 2024</td><td>$0.5M</td><td>$0.3M</td><td>60%</td></tr><tr><td>Q3 2024</td><td>$0.5M</td><td>$0.3M</td><td>69%</td></tr><tr><td>Q4 2024</td><td>$0.6M</td><td>$0.3M</td><td>42%</td></tr><tr><td>Q1 2025</td><td>$0.6M</td><td>$0.4M</td><td>57%</td></tr><tr><td>Q2 2025</td><td>$0.7M</td><td>$0.3M</td><td>42%</td></tr><tr><td>Q3 2025</td><td>$0.6M</td><td>$0.5M</td><td>87%</td></tr><tr><td>Q4 2025</td><td>$0.8M</td><td>$0.5M</td><td>54%</td></tr><tr><td>Q1 2026</td><td>$0.5M</td><td>$0.5M</td><td>89%</td></tr><tr><td>Q2 2026</td><td>$0.6M</td><td>$0.6M</td><td>89%</td></tr></tbody></table></div></details></figure></section>
+<section><h2>Funding costs rose, but the margin held</h2><p>Cost of funds rose from 0.17% to 1.46%, while the net interest margin on assets went from 2.19% to 2.21%. Earnings were thin but positive until the loss; the margin does not explain the failure.</p><figure><figcaption>Cost of funds vs. net interest margin on assets, annualized by quarter</figcaption><div class="chart" id="c-margin"></div><p class="readout" id="c-margin-readout" aria-live="polite"></p><details class="tbl"><summary>Show the numbers</summary><div class="tbl-wrap"><table class="data"><thead><tr><th>Quarter</th><th>Cost of funds</th><th>NIM</th><th>Asset yield</th></tr></thead><tbody><tr><td>Q3 2021</td><td>0.17%</td><td>2.19%</td><td>2.34%</td></tr><tr><td>Q4 2021</td><td>0.21%</td><td>2.15%</td><td>2.34%</td></tr><tr><td>Q1 2022</td><td>0.16%</td><td>2.13%</td><td>2.27%</td></tr><tr><td>Q2 2022</td><td>0.20%</td><td>2.08%</td><td>2.26%</td></tr><tr><td>Q3 2022</td><td>0.46%</td><td>1.94%</td><td>2.35%</td></tr><tr><td>Q4 2022</td><td>0.61%</td><td>2.23%</td><td>2.77%</td></tr><tr><td>Q1 2023</td><td>0.72%</td><td>1.99%</td><td>2.64%</td></tr><tr><td>Q2 2023</td><td>1.10%</td><td>1.94%</td><td>2.92%</td></tr><tr><td>Q3 2023</td><td>1.28%</td><td>1.99%</td><td>3.14%</td></tr><tr><td>Q4 2023</td><td>1.32%</td><td>1.85%</td><td>3.04%</td></tr><tr><td>Q1 2024</td><td>1.38%</td><td>1.83%</td><td>3.07%</td></tr><tr><td>Q2 2024</td><td>1.04%</td><td>2.09%</td><td>3.03%</td></tr><tr><td>Q3 2024</td><td>1.50%</td><td>1.71%</td><td>3.07%</td></tr><tr><td>Q4 2024</td><td>1.54%</td><td>1.58%</td><td>2.97%</td></tr><tr><td>Q1 2025</td><td>1.48%</td><td>1.48%</td><td>2.82%</td></tr><tr><td>Q2 2025</td><td>1.54%</td><td>1.66%</td><td>3.06%</td></tr><tr><td>Q3 2025</td><td>1.63%</td><td>1.98%</td><td>3.45%</td></tr><tr><td>Q4 2025</td><td>1.50%</td><td>1.33%</td><td>2.69%</td></tr><tr><td>Q1 2026</td><td>1.14%</td><td>2.12%</td><td>3.57%</td></tr><tr><td>Q2 2026</td><td>1.46%</td><td>2.21%</td><td>5.49%</td></tr></tbody></table></div></details></figure></section>
+<section><h2>Outside money grew from almost nothing to more than a quarter of its funding</h2><p>Credit unions fund themselves mainly with members' shares. At Jackson Area, non-member deposits and borrowings went from 2.1% of funding in Q3 2021 to 28.3% in Q4 2025, when non-member deposits alone were $41.8 million. Checking accounts fell from 14.9% to 9.6% of shares.</p><figure><figcaption>Share of shares, deposits and borrowings</figcaption><div class="chart" id="c-funding"></div><p class="readout" id="c-funding-readout" aria-live="polite"></p><details class="tbl"><summary>Show the numbers</summary><div class="tbl-wrap"><table class="data"><thead><tr><th>Quarter</th><th>Checking</th><th>Outside money</th></tr></thead><tbody><tr><td>Q3 2021</td><td>14.9%</td><td>2.1%</td></tr><tr><td>Q4 2021</td><td>13.9%</td><td>4.8%</td></tr><tr><td>Q1 2022</td><td>16.0%</td><td>3.4%</td></tr><tr><td>Q2 2022</td><td>14.9%</td><td>7.9%</td></tr><tr><td>Q3 2022</td><td>13.6%</td><td>5.0%</td></tr><tr><td>Q4 2022</td><td>13.9%</td><td>4.2%</td></tr><tr><td>Q1 2023</td><td>13.7%</td><td>3.7%</td></tr><tr><td>Q2 2023</td><td>12.9%</td><td>3.5%</td></tr><tr><td>Q3 2023</td><td>11.6%</td><td>7.5%</td></tr><tr><td>Q4 2023</td><td>11.6%</td><td>10.7%</td></tr><tr><td>Q1 2024</td><td>12.0%</td><td>10.5%</td></tr><tr><td>Q2 2024</td><td>10.9%</td><td>17.1%</td></tr><tr><td>Q3 2024</td><td>10.2%</td><td>20.0%</td></tr><tr><td>Q4 2024</td><td>10.6%</td><td>21.2%</td></tr><tr><td>Q1 2025</td><td>11.3%</td><td>20.8%</td></tr><tr><td>Q2 2025</td><td>9.4%</td><td>23.2%</td></tr><tr><td>Q3 2025</td><td>9.1%</td><td>28.5%</td></tr><tr><td>Q4 2025</td><td>10.1%</td><td>28.3%</td></tr><tr><td>Q1 2026</td><td>10.0%</td><td>28.2%</td></tr><tr><td>Q2 2026</td><td>9.6%</td><td>34.3%</td></tr></tbody></table></div></details></figure></section>
+<section><h2>One quarter's $93.2 million expense erased five years of profit</h2><p>The credit union made a profit in all 18 quarters before Q1 2026. In Q1 2026 it reported non-interest expense of $93.2 million, against $1.1 million the quarter before, and a net loss of $91.7 million. In the same quarter its reported cash fell from $112 million to $17.8 million. A lawsuit filed after the NCUA took over says the former chief executive overstated balances recorded as deposits with a corporate credit union, leaving a gap of about $95 million between the books and reality; that fits the cash write-down seen here (trade press accounts of the complaint; we have not read the complaint itself).</p><figure><figcaption>Quarterly net income</figcaption><div class="chart" id="c-income"></div><p class="readout" id="c-income-readout" aria-live="polite"></p><details class="tbl"><summary>Show the numbers</summary><div class="tbl-wrap"><table class="data"><thead><tr><th>Quarter</th><th>Net income</th><th>Provision</th><th>Non-int. expense</th></tr></thead><tbody><tr><td>Q3 2021</td><td>$0.2M</td><td>$0.0M</td><td>$0.9M</td></tr><tr><td>Q4 2021</td><td>$0.2M</td><td>$0.0M</td><td>$0.9M</td></tr><tr><td>Q1 2022</td><td>$0.1M</td><td>$0.0M</td><td>$0.9M</td></tr><tr><td>Q2 2022</td><td>$0.1M</td><td>$0.0M</td><td>$1.0M</td></tr><tr><td>Q3 2022</td><td>$0.2M</td><td>$0.0M</td><td>$0.9M</td></tr><tr><td>Q4 2022</td><td>$0.2M</td><td>$0.0M</td><td>$1.0M</td></tr><tr><td>Q1 2023</td><td>$0.2M</td><td>$0.0M</td><td>$1.0M</td></tr><tr><td>Q2 2023</td><td>$0.1M</td><td>$0.0M</td><td>$1.1M</td></tr><tr><td>Q3 2023</td><td>$0.3M</td><td>$0.0M</td><td>$1.1M</td></tr><tr><td>Q4 2023</td><td>$0.1M</td><td>$0.2M</td><td>$1.0M</td></tr><tr><td>Q1 2024</td><td>$0.2M</td><td>$0.1M</td><td>$1.1M</td></tr><tr><td>Q2 2024</td><td>$0.2M</td><td>$0.1M</td><td>$1.3M</td></tr><tr><td>Q3 2024</td><td>$0.2M</td><td>$0.1M</td><td>$1.1M</td></tr><tr><td>Q4 2024</td><td>$0.2M</td><td>$0.0M</td><td>$1.1M</td></tr><tr><td>Q1 2025</td><td>$0.1M</td><td>$0.2M</td><td>$1.1M</td></tr><tr><td>Q2 2025</td><td>$0.3M</td><td>$0.0M</td><td>$1.3M</td></tr><tr><td>Q3 2025</td><td>$0.3M</td><td>$0.3M</td><td>$1.1M</td></tr><tr><td>Q4 2025</td><td>$0.6M</td><td>$0.1M</td><td>$1.1M</td></tr><tr><td>Q1 2026</td><td>−$91.7M</td><td>$0.2M</td><td>$93.2M</td></tr><tr><td>Q2 2026</td><td>−$11.3M</td><td>$0.2M</td><td>$11.6M</td></tr></tbody></table></div></details></figure></section>
+<section><h2>The net worth ratio went from 9.1% to -107.9% in one quarter</h2><p>The NCUA treats a credit union as well capitalized at a 7% net worth ratio and adequately capitalized at 6%. Jackson Area stayed above 7% every quarter through Q4 2025. In Q1 2026 net worth fell to −$77.0 million, and by Q2 2026 it was −$88.5 million, a ratio of -145.4%, as assets shrank from $162 million to $60.9 million.</p><figure><figcaption>Net worth ratio. Dashed lines mark the 7% well capitalized and 6% adequately capitalized levels</figcaption><div class="chart" id="c-capital"></div><p class="readout" id="c-capital-readout" aria-live="polite"></p><details class="tbl"><summary>Show the numbers</summary><div class="tbl-wrap"><table class="data"><thead><tr><th>Quarter</th><th>Net worth ratio</th><th>Net worth</th><th>Assets</th></tr></thead><tbody><tr><td>Q3 2021</td><td>10.18%</td><td>$10.7M</td><td>$104.6M</td></tr><tr><td>Q4 2021</td><td>10.32%</td><td>$10.8M</td><td>$104.8M</td></tr><tr><td>Q1 2022</td><td>10.14%</td><td>$11.0M</td><td>$108.1M</td></tr><tr><td>Q2 2022</td><td>9.86%</td><td>$11.1M</td><td>$112.4M</td></tr><tr><td>Q3 2022</td><td>9.97%</td><td>$11.2M</td><td>$112.7M</td></tr><tr><td>Q4 2022</td><td>9.96%</td><td>$11.4M</td><td>$114.7M</td></tr><tr><td>Q1 2023</td><td>9.92%</td><td>$11.7M</td><td>$118.2M</td></tr><tr><td>Q2 2023</td><td>10.24%</td><td>$12.4M</td><td>$120.9M</td></tr><tr><td>Q3 2023</td><td>10.06%</td><td>$12.6M</td><td>$125.6M</td></tr><tr><td>Q4 2023</td><td>9.78%</td><td>$12.7M</td><td>$130.2M</td></tr><tr><td>Q1 2024</td><td>9.78%</td><td>$12.9M</td><td>$132.4M</td></tr><tr><td>Q2 2024</td><td>9.43%</td><td>$13.1M</td><td>$139.1M</td></tr><tr><td>Q3 2024</td><td>9.56%</td><td>$13.3M</td><td>$139.5M</td></tr><tr><td>Q4 2024</td><td>9.64%</td><td>$13.5M</td><td>$139.9M</td></tr><tr><td>Q1 2025</td><td>9.51%</td><td>$13.6M</td><td>$143.2M</td></tr><tr><td>Q2 2025</td><td>9.70%</td><td>$13.9M</td><td>$143.2M</td></tr><tr><td>Q3 2025</td><td>9.20%</td><td>$14.1M</td><td>$153.7M</td></tr><tr><td>Q4 2025</td><td>9.06%</td><td>$14.7M</td><td>$162.4M</td></tr><tr><td>Q1 2026</td><td>-107.94%</td><td>−$77.0M</td><td>$71.4M</td></tr><tr><td>Q2 2026</td><td>-145.36%</td><td>−$88.5M</td><td>$60.9M</td></tr></tbody></table></div></details></figure></section>
+<section><h2>The estimated loss is 1.6 times the assets it last reported</h2><p>The NCUA placed Jackson Area into conservatorship on May 6, 2026, then found it insolvent, in violation of numerous provisions of the Federal Credit Union Act and run in an unsafe and unsound manner, and liquidated it on September 30, 2026. Five Star Credit Union bought some assets and assumed its share accounts, so members kept their insured accounts. The inspector general put the estimated loss to the Share Insurance Fund at $97.0 million, large enough to require a material loss review.</p><figure><figcaption>Resolution, $ millions</figcaption><div class="split" role="img" aria-label="Total assets $60.9M; estimated loss to the Share Insurance Fund $97.0M."><div class="split-row"><p class="split-title">Total assets, Q2 2026 call report</p><div class="bar"><div class="seg keep" style="flex:60.869"></div><div class="seg dim" style="flex:36.131"></div></div><div class="legend"><div>Assets<strong>$60.9M</strong></div></div></div><div class="split-row"><p class="split-title">Estimated loss to the Share Insurance Fund</p><div class="bar"><div class="seg hatch" style="flex:97.0"></div><div class="seg dim" style="flex:0.0"></div></div><div class="legend"><div>Est. loss<strong>$97.0M</strong></div></div></div></div><p class="readout">Source: Q2 2026 call report; loss estimate from the NCUA Office of Inspector General.</p></figure></section>
+<section><h2>How regulators responded</h2><ol class="timeline"><li><time datetime="2026">2026</time>The NCUA inspector general reports an estimated loss of $97.0 million to the Share Insurance Fund as of September 30, 2026 and says a material loss review will follow. <a href="https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf" target="_blank" rel="noopener">Source</a></li><li><time datetime="2026-05-06">May 6, 2026</time>The NCUA places Jackson Area Federal Credit Union into conservatorship and appoints itself conservator. <a href="https://ncua.gov/newsroom/press-release/2026/jackson-area-federal-credit-union-closes-five-star-credit-union-assumes-members-and-shares" target="_blank" rel="noopener">Source</a></li><li><time datetime="2026-09-30">September 30, 2026</time>The NCUA liquidates the credit union after finding it insolvent with no prospect of restoring viable operations; Five Star Credit Union buys some assets and assumes its share accounts. <a href="https://ncua.gov/newsroom/press-release/2026/jackson-area-federal-credit-union-closes-five-star-credit-union-assumes-members-and-shares" target="_blank" rel="noopener">Source</a></li></ol></section>
+<section id="measures"><h2>Six credit union measures, drafted for you to choose from</h2><p>Each measure below is a candidate for every report. The tag on each says how well sourced it is here.</p><div class="lens" id="measure-nwr"><h3>1. Net worth ratio over time</h3><span class="tag">Call report, checked against the filed ratio</span><p>Credit unions build capital only from retained earnings, so the net worth ratio is their core health measure. Jackson Area was well capitalized, at 7% or more, in 18 of 20 quarters. It fell below 7% and below 2%, the NCUA's lowest band, in the same quarter, Q1 2026, and bottomed at -145.4%.</p><div class="bands" role="img" aria-label="Capital band each quarter, Q3 2021 to Q2 2026"><span class="b-well" title="Q3 2021: 10.2%"></span><span class="b-well" title="Q4 2021: 10.3%"></span><span class="b-well" title="Q1 2022: 10.1%"></span><span class="b-well" title="Q2 2022: 9.9%"></span><span class="b-well" title="Q3 2022: 10.0%"></span><span class="b-well" title="Q4 2022: 10.0%"></span><span class="b-well" title="Q1 2023: 9.9%"></span><span class="b-well" title="Q2 2023: 10.2%"></span><span class="b-well" title="Q3 2023: 10.1%"></span><span class="b-well" title="Q4 2023: 9.8%"></span><span class="b-well" title="Q1 2024: 9.8%"></span><span class="b-well" title="Q2 2024: 9.4%"></span><span class="b-well" title="Q3 2024: 9.6%"></span><span class="b-well" title="Q4 2024: 9.6%"></span><span class="b-well" title="Q1 2025: 9.5%"></span><span class="b-well" title="Q2 2025: 9.7%"></span><span class="b-well" title="Q3 2025: 9.2%"></span><span class="b-well" title="Q4 2025: 9.1%"></span><span class="b-crit" title="Q1 2026: -107.9%"></span><span class="b-crit" title="Q2 2026: -145.4%"></span></div><p class="src" style="display:flex;justify-content:space-between"><span>Q3 2021</span><span>Q2 2026</span></p><div class="bands-key"><span><i class="b-well"></i>Well capitalized, 7% or more</span><span><i class="b-adequate"></i>Adequate, 6% to 7%</span><span><i class="b-under"></i>Undercapitalized, 4% to 6%</span><span><i class="b-sig"></i>Significantly under, 2% to 4%</span><span><i class="b-crit"></i>Critically under, below 2%</span></div><p class="src">Sources: <a href="https://ncua.gov/analysis/credit-union-corporate-call-report-data/quarterly-data" target="_blank" rel="noopener">NCUA 5300 call reports</a> · <a href="https://ncua.gov/regulation-supervision/regulatory-compliance-resources/net-worth-ratio-plan-and-prompt-corrective-action-resources/prompt-corrective-action-faqs" target="_blank" rel="noopener">NCUA prompt corrective action bands</a></p></div><div class="lens" id="measure-fraud"><h3>2. Fraud or insider misconduct: flagged, alleged</h3><span class="tag">Alleged; trade press only</span><p>The NCUA's own notices say only that the credit union was insolvent and run in an unsafe and unsound manner. Trade press reports a lawsuit, brought in the credit union's name after the NCUA took over, accusing the former chief executive and the executive's husband of taking about $95 million through false entries. None of this is proven in court, and we could not read the complaint itself.</p><p class="src">Sources: <a href="https://tyfone.com/news/breaking-news/former-mississippi-credit-union-ceo-accused-of-misappropriating-95-million-in-lawsuit/" target="_blank" rel="noopener">Tyfone, summary of the complaint</a> · <a href="https://www.cutimes.com/amp/2026/06/10/ncua-sues-former-jackson-area-fcu-ceo-husband-over-alleged-95m-embezzlement-scheme/" target="_blank" rel="noopener">CU Times, headline only</a> · <a href="https://ncua.gov/newsroom/press-release/2026/jackson-area-federal-credit-union-conserved" target="_blank" rel="noopener">NCUA conservatorship notice</a></p></div><div class="lens" id="measure-fom"><h3>3. Field of membership: who could join</h3><span class="tag">Call report codes; code meanings from one outside source</span><p>The call report codes Jackson Area as a multiple common bond, mostly government credit union, chartered in 1953, with a low-income designation and minority depository institution status. Call reports do not say how many members come from one employer or town, so a true concentration figure is not available.</p><div class="facts"><div>Membership type<strong>Multiple common bond, mostly government</strong></div><div>Chartered<strong>1953</strong></div><div>Low-income designation<strong>Yes</strong></div><div>Minority depository institution<strong>Yes</strong></div></div><p class="src">Sources: <a href="https://ncua.gov/analysis/credit-union-corporate-call-report-data/quarterly-data" target="_blank" rel="noopener">NCUA 5300 call report profile file</a> · <a href="https://callahan-associates-inc.helpscoutdocs.com/article/292-understanding-tom-codes" target="_blank" rel="noopener">Callahan, meaning of the membership codes</a></p></div><div class="lens" id="measure-fund"><h3>4. Cost to the credit unions' own insurance fund</h3><span class="tag">Inspector general estimate plus NCUA briefing</span><p>Losses come out of the National Credit Union Share Insurance Fund, which insured credit unions fund themselves. The estimated $97.0 million loss is 0.4% of the fund's $24.4 billion in assets. The NCUA says its 8 failures in 2026 so far cost the fund $119 million, and the fund still earned $120 million in the third quarter. If the fund's equity ratio falls below 1.20%, the NCUA must charge every insured credit union a premium or adopt a restoration plan, so a large loss can reach healthy credit unions.</p><div class="facts"><div>Est. loss, this failure<strong>$97.0M</strong></div><div>Fund assets, Q3 2026<strong>$24.4B</strong></div><div>Share of the fund<strong>0.40%</strong></div><div>All failures in 2026 so far, NCUA<strong>$119M</strong></div></div><p class="src">Sources: <a href="https://ncua.gov/newsroom/press-release/2026/ncua-board-briefed-2027-2028-budget-share-insurance-fund-regulatory-updates-and-agency" target="_blank" rel="noopener">NCUA Board briefing, Dec 17, 2026</a> · <a href="https://ncua.gov/support-services/share-insurance-fund/equity-ratio-normal-operating-level/projecting-equity-ratio" target="_blank" rel="noopener">NCUA, projecting the equity ratio</a> · <a href="https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf" target="_blank" rel="noopener">NCUA inspector general, Sept 2026</a></p></div><div class="lens" id="measure-mergers"><h3>5. Forced mergers and what the NCUA paid</h3><span class="tag">Inspector general estimates; one source each</span><p>Jackson Area was liquidated, not merged, and the NCUA has not broken out what it paid Five Star Credit Union inside the estimated loss. Forced mergers are easy to miss because the credit union simply disappears into another. The NCUA and its inspector general list 8 in 2025 and 2026. The ones with a published cost come to $7.5 million; the two most recent have no cost published yet.</p><div class="scroll"><table class="mtable"><thead><tr><th>Credit union</th><th>Merged into</th><th class="r">Date</th><th class="r">Fund cost</th></tr></thead><tbody><tr><td>WeDevelopment Federal Credit Union</td><td>CommunityAmerica Federal Credit Union</td><td class="r">Sep 2026</td><td class="r">Not yet published</td></tr><tr><td>Beverly Hills City Employees Federal Credit Union</td><td>Nuvision Federal Credit Union</td><td class="r">Jun 2026</td><td class="r">Not yet published</td></tr><tr><td>Noteworthy Federal Credit Union</td><td>Cardinal Credit Union</td><td class="r">Apr 2026</td><td class="r">$275,000</td></tr><tr><td>North Bay Credit Union</td><td>Alero Financial Credit Union</td><td class="r">Mar 2026</td><td class="r">$4.2M</td></tr><tr><td>Teamsters Local 92 Federal Credit Union</td><td>Seven Seventeen Credit Union</td><td class="r">Dec 2025</td><td class="r">$787,000</td></tr><tr><td>Team Financial Federal Credit Union</td><td>Cy-Fair Federal Credit Union</td><td class="r">Dec 2025</td><td class="r">$699,000</td></tr><tr><td>Eastern Kentucky Federal Credit Union</td><td>Commonwealth Federal Credit Union</td><td class="r">Jun 2025</td><td class="r">$1.5M</td></tr><tr><td>Total Community Action Federal Credit Union</td><td>New Orleans Firemen's Federal Credit Union</td><td class="r">Mar 2025</td><td class="r">$5,380</td></tr></tbody></table></div><p class="src">Sources: <a href="https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf" target="_blank" rel="noopener">NCUA inspector general semiannual reports</a></p></div><div class="lens" id="measure-loans"><h3>6. Loan concentration: mostly car loans</h3><span class="tag">Call report</span><p>Before the loss, 79% of its $45.1 million in loans were vehicle loans. It reported 0% of loans made through dealers and other third parties (indirect loans), and none bought from other lenders. The call report has no separate line for taxi medallion loans; they fall under business loans, which Jackson Area did not report.</p><p class="src">Share of loans, Q4 2025 call report, total $45.1M</p><div class="hbar"><span>Vehicle</span><span class="track"><span class="fill" style="display:block;width:79.3%"></span></span><span class="num">79%</span><span>Other unsecured</span><span class="track"><span class="fill" style="display:block;width:11.9%"></span></span><span class="num">12%</span><span>Credit cards</span><span class="track"><span class="fill" style="display:block;width:4.2%"></span></span><span class="num">4%</span><span>Everything else</span><span class="track"><span class="fill" style="display:block;width:3.9%"></span></span><span class="num">4%</span><span>First mortgages</span><span class="track"><span class="fill" style="display:block;width:0.6%"></span></span><span class="num">1%</span></div><p class="src">Sources: <a href="https://ncua.gov/analysis/credit-union-corporate-call-report-data/quarterly-data" target="_blank" rel="noopener">NCUA 5300 call reports</a></p></div></section>
+</main>
+<footer>
+<h2>Data notes</h2>
+<p>Figures are from the credit union's 5300 call reports as published by the NCUA, Q3 2021 to Q2 2026, and from the NCUA's announcements and its Office of Inspector General. Income is filed year to date; quarterly figures are the differences.</p>
+<p>CU Texas ratio = (loans two or more months delinquent + foreclosed and repossessed assets) / (net worth + allowance for loan losses - goodwill - other intangible assets), from call report lines (041B + 798A) / (997 + AS0048 - 009D2 - AS0032), with 719 in place of AS0048 before a credit union adopted CECL loss accounting. It adapts the bank Texas ratio to credit unions: net worth stands in for bank equity, intangibles are taken out as banks take them out of tangible equity, and delinquency starts at two months rather than the 90 days banks use. Net worth ratio = net worth / total assets; the NCUA treats 7% as well capitalized and 6% as adequately capitalized. Net interest margin and asset yield are each quarter's interest income (net of interest expense for the margin), annualized, over average total assets; credit unions do not report earning assets. Cost of funds is interest and dividend expense, annualized, over average shares, deposits and borrowings. Outside money is non-member deposits plus borrowings, as a share of shares, deposits and borrowings.</p>
+<ul><li>The estimated loss to the Share Insurance Fund comes from one source, the NCUA inspector general's semiannual report; treat it as provisional until the material loss review is published.</li><li>The NCUA's December 17, 2026 board briefing counts 8 credit union failures in 2026 so far, and this site now lists all of them. Two, Beverly Hills City Employees and WeDevelopment, were mergers the NCUA arranged after running them in conservatorship; the NCUA has not yet published what either cost the fund.</li><li>The CU Texas ratio is not shown for Q1 2026, Q2 2026, when net worth plus loan loss reserves, less intangibles, was zero or negative; the ratio has no meaning there.</li></ul>
+<p class="pub-dl">Download the data: <a href="data.json">JSON</a>, <a href="data.csv">CSV</a></p>
+<!-- pub:method -->
+<style>
+.ms p{font-family:var(--sans,"IBM Plex Sans",system-ui,-apple-system,sans-serif);font-size:.875rem;line-height:1.6;color:var(--fg,inherit);margin:.5rem 0;max-width:65ch}
+.ms ul{font-family:var(--sans,"IBM Plex Sans",system-ui,-apple-system,sans-serif);font-size:.875rem;line-height:1.6;list-style:disc;padding-left:1.1rem;margin:.5rem 0}
+.ms li{margin:.35rem 0;max-width:65ch}
+.ms a{color:var(--accent,var(--brand,#2A6DB0))}
+.ms p.ms-note{color:var(--muted,#5A626C)}
+</style>
+<section class="ms" aria-labelledby="h-method">
+<h2 id="h-method">Method and sources</h2>
+<p>Quarterly figures cover Q3 2021 to Q2 2026 and come from Jackson Area Federal Credit Union's 5300 call reports as published by the NCUA, in dollars as filed. Income items are filed year to date and converted to single quarters; margins and cost of funds use average balances. The CU Texas ratio and other ratios are computed from the call report lines (definitions in Data notes), and every figure was recomputed independently before publishing. The estimated loss to the Share Insurance Fund is from the NCUA Office of Inspector General; the closing date, acquirer and grounds for closing are from the NCUA's announcement. Data was read on Dec 18, 2026.</p>
+<ul>
+<li><a href="https://ncua.gov/analysis/credit-union-corporate-call-report-data/quarterly-data" target="_blank" rel="noopener">NCUA 5300 call report data, Q3 2021 to Q2 2026</a></li>
+<li><a href="https://ncua.gov/newsroom/press-release/2026/jackson-area-federal-credit-union-closes-five-star-credit-union-assumes-members-and-shares" target="_blank" rel="noopener">NCUA announcement</a></li>
+<li><a href="https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf" target="_blank" rel="noopener">NCUA Office of Inspector General semiannual report</a></li>
+<li><a href="https://tyfone.com/news/breaking-news/former-mississippi-credit-union-ceo-accused-of-misappropriating-95-million-in-lawsuit/" target="_blank" rel="noopener">Gap between reported and actual position alleged in the credit union's lawsuit against its former CEO, as reported by trade press</a></li>
+<li><a href="https://ncua.gov/support-services/share-insurance-fund/equity-ratio-normal-operating-level/projecting-equity-ratio" target="_blank" rel="noopener">Equity ratio below which the NCUA must charge a premium or adopt a restoration plan</a></li>
+</ul>
+<p class="ms-note">Not investment advice.</p>
+</section>
+<!-- /pub:method -->
+</footer>
+</div>
+<script type="application/json" id="report-data">{"quarters": ["Q3 2021", "Q4 2021", "Q1 2022", "Q2 2022", "Q3 2022", "Q4 2022", "Q1 2023", "Q2 2023", "Q3 2023", "Q4 2023", "Q1 2024", "Q2 2024", "Q3 2024", "Q4 2024", "Q1 2025", "Q2 2025", "Q3 2025", "Q4 2025", "Q1 2026", "Q2 2026"], "series": {"texas_ratio": [0.84, 1.11, 1.02, 1.73, 2.2, 2.66, 3.01, 3.61, 3.69, 4.19, 4.91, 5.01, 4.44, 5.95, 5.76, 5.59, 4.45, 6.44, null, null], "delinquent_m": [0.061, 0.093, 0.078, 0.168, 0.18, 0.266, 0.247, 0.391, 0.375, 0.459, 0.473, 0.528, 0.48, 0.648, 0.631, 0.678, 0.586, 0.841, 0.52, 0.627], "allowance_m": [0.639, 0.607, 0.579, 0.595, 0.565, 0.509, 0.397, 0.338, 0.261, 0.314, 0.323, 0.318, 0.33, 0.274, 0.362, 0.288, 0.508, 0.451, 0.464, 0.556], "intangibles_m": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "reserve_coverage": [1039.96, 653.69, 744.36, 354.07, 314.28, 191.81, 161.02, 86.52, 69.71, 68.28, 68.35, 60.13, 68.71, 42.3, 57.39, 42.45, 86.72, 53.6, 89.13, 88.66], "delinquency_rate": [0.16, 0.24, 0.21, 0.41, 0.44, 0.64, 0.59, 0.88, 0.83, 1.02, 1.07, 1.13, 1.04, 1.41, 1.39, 1.48, 1.29, 1.86, 1.19, 1.49], "nim": [2.19, 2.15, 2.13, 2.08, 1.94, 2.23, 1.99, 1.94, 1.99, 1.85, 1.83, 2.09, 1.71, 1.58, 1.48, 1.66, 1.98, 1.33, 2.12, 2.21], "cost_of_funds": [0.17, 0.21, 0.16, 0.2, 0.46, 0.61, 0.72, 1.1, 1.28, 1.32, 1.38, 1.04, 1.5, 1.54, 1.48, 1.54, 1.63, 1.5, 1.14, 1.46], "asset_yield": [2.34, 2.34, 2.27, 2.26, 2.35, 2.77, 2.64, 2.92, 3.14, 3.04, 3.07, 3.03, 3.07, 2.97, 2.82, 3.06, 3.45, 2.69, 3.57, 5.49], "checking_share": [14.95, 13.9, 15.98, 14.91, 13.6, 13.94, 13.72, 12.93, 11.55, 11.64, 12.03, 10.86, 10.23, 10.57, 11.28, 9.39, 9.07, 10.14, 9.96, 9.58], "outside_share": [2.14, 4.81, 3.41, 7.94, 4.95, 4.18, 3.66, 3.5, 7.49, 10.66, 10.47, 17.09, 20.03, 21.25, 20.76, 23.17, 28.54, 28.33, 28.21, 34.32], "net_income_m": [0.214, 0.163, 0.149, 0.116, 0.152, 0.194, 0.207, 0.103, 0.251, 0.103, 0.214, 0.166, 0.214, 0.151, 0.136, 0.273, 0.252, 0.572, -91.737, -11.281], "provision_m": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.045, 0.036, 0.153, 0.085, 0.095, 0.125, 0.047, 0.208, 0.0, 0.348, 0.131, 0.165, 0.244], "noninterest_expense_m": [0.881, 0.9, 0.886, 0.952, 0.904, 1.0, 0.974, 1.077, 1.068, 1.021, 1.115, 1.261, 1.059, 1.089, 1.081, 1.255, 1.13, 1.082, 93.243, 11.552], "net_worth_ratio": [10.18, 10.32, 10.14, 9.86, 9.97, 9.96, 9.92, 10.24, 10.06, 9.78, 9.78, 9.43, 9.56, 9.64, 9.51, 9.7, 9.2, 9.06, -107.94, -145.36], "net_worth_m": [10.65, 10.812, 10.962, 11.077, 11.229, 11.424, 11.725, 12.381, 12.632, 12.736, 12.949, 13.116, 13.33, 13.48, 13.616, 13.889, 14.142, 14.713, -77.024, -88.48], "assets_m": [104.598, 104.764, 108.127, 112.359, 112.687, 114.698, 118.194, 120.857, 125.611, 130.194, 132.431, 139.061, 139.477, 139.874, 143.181, 143.15, 153.702, 162.361, 71.356, 60.869], "loans_m": [37.426, 37.962, 37.254, 41.396, 40.745, 41.594, 41.798, 44.226, 45.224, 44.941, 44.1, 46.594, 46.108, 45.874, 45.343, 45.931, 45.473, 45.145, 43.656, 42.114], "shares_m": [91.456, 89.014, 93.42, 92.779, 95.932, 98.522, 102.526, 104.647, 112.852, 117.114, 119.293, 125.705, 125.881, 125.161, 129.446, 129.177, 135.135, 147.522, 148.178, 136.238], "cash_m": [51.422, 50.514, 66.347, 66.519, 67.367, 68.157, 71.213, 71.2, 74.951, 79.195, 82.743, 86.901, 87.896, 88.358, 91.984, 91.56, 102.966, 111.82, 17.828, 9.037], "nonmember_m": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 8.454, 12.49, 12.49, 21.48, 25.214, 25.813, 26.867, 29.925, 35.5, 41.8, 41.8, 38.253], "borrowings_m": [2.0, 4.5, 3.3, 8.0, 5.0, 4.3, 3.9, 3.8, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 4.3, 0.0, 0.0, 12.954], "members": [14060, 14037, 14061, 14155, 14147, 14237, 14054, 14172, 14644, 14744, 14689, 14848, 15007, 15112, 15650, 15562, 15543, 15651, 15704, 15704]}, "charts": {"texas": {"aria": "Line chart: Jackson Area Federal Credit Union CU Texas ratio went from 0.8% in Q3 2021 to 6.4% in Q4 2025.", "readout": "Tap or hover a chart for any quarter. 20 quarters of call reports, Q3 2021 to Q2 2026."}, "credit": {"aria": "Line chart: delinquent loans went from $61,000 to $627,000; reserves from $639,000 to $556,000.", "readout": "Reserves covered 88.7% of delinquent loans in Q2 2026."}, "margin": {"aria": "Line chart: cost of funds went from 0.2% to 1.5%; net interest margin from 2.2% to 2.2%.", "readout": "Assets yielded 5.5% in Q2 2026."}, "funding": {"aria": "Line chart: checking (share drafts) went from 14.9% to 9.6% of shares; outside money (non-member deposits and borrowings) from 2.1% to 34.3%.", "readout": "Outside money peaked at 34.3% of funding in Q2 2026."}, "income": {"aria": "Bar chart of quarterly net income; the largest loss was \u2212$91.7M in Q1 2026.", "readout": "Cumulative net income, Q3 2021 to Q2 2026: \u2212$99.4M."}, "capital": {"aria": "Line chart: net worth ratio went from 10.2% to -145.4%.", "readout": "Net worth went from $10.7M to \u2212$88.5M."}}, "annotations": [{"chart": "income", "quarter": "Q1 2026", "text": "\u2212$91.7 million loss", "dx": -16, "dy": 8, "anchor": "end"}, {"chart": "funding", "series": "outside_share", "quarter": "Q4 2025", "text": "Outside money\n28%", "dx": -16, "dy": -24, "anchor": "end"}, {"chart": "capital", "series": "net_worth_ratio", "quarter": "Q1 2026", "text": "Net worth below zero", "dx": -16, "dy": 8, "anchor": "end"}]}</script>
+<script src="../../assets/d3.min.js"></script>
+<script>
+(function(){
+  // ---------- theme: dark unless the reader chose light ----------
+  var KEY = 'usbf-theme', root = document.documentElement;
+  var toggle = document.getElementById('theme-toggle'), label = document.getElementById('theme-label');
+  var saved = null; try { saved = localStorage.getItem(KEY); } catch(e) {}
+  function apply(d){ root.setAttribute('data-theme', d ? 'dark' : 'light'); toggle.checked = d; toggle.setAttribute('aria-checked', String(d)); label.textContent = d ? 'Dark mode' : 'Light mode'; }
+  apply(saved !== 'light');
+  toggle.addEventListener('change', function(){ apply(toggle.checked); try { localStorage.setItem(KEY, toggle.checked ? 'dark' : 'light'); } catch(e) {} });
+
+  var R = JSON.parse(document.getElementById('report-data').textContent);
+  var Q = R.quarters;
+  // Year ticks: the first quarter of each year shown (Q1), labelled with the year.
+  var YEARS = []; Q.forEach(function(q, i){ if (q.slice(0,2) === 'Q1') YEARS.push([i, q.slice(3)]); });
+
+  var fmtPct = function(d){ return function(v){ return v == null ? 'n/a' : v.toFixed(d) + '%'; }; };
+  var pct0 = fmtPct(0), pct1 = fmtPct(1), pct2 = fmtPct(2);
+  function usd(v){ if (v == null) return 'n/a'; var a = Math.abs(v), s = v < 0 ? '−$' : '$';
+    return a >= 1000 ? s + (a/1000).toFixed(2) + 'B' : a >= 100 ? s + a.toFixed(0) + 'M' : s + a.toFixed(1) + 'M'; }
+  function usd0(v){ var a = Math.abs(v), s = v < 0 ? "−$" : "$"; return a >= 1000 ? s + (a/1000).toFixed(1) + "B" : a < 10 && a > 0 ? s + a.toFixed(1) + "M" : s + a.toFixed(0) + "M"; }
+  var FMT = { pct0: pct0, pct1: pct1, pct2: pct2, usd: usd, usd0: usd0 };
+  function narrow(){ return window.innerWidth < 520; }
+
+  function mount(id, draw){
+    var host = document.getElementById(id); if (!host) return;
+    var lastW = 0;
+    function redraw(){ var w = host.clientWidth; if (w) { lastW = w; host.innerHTML = ''; draw(host, w); } }
+    new ResizeObserver(function(){ if (Math.abs(host.clientWidth - lastW) > 1) redraw(); }).observe(host);
+    // Label widths are measured, so draw again once the web fonts arrive.
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(redraw);
+  }
+  function frame(host, W, H, aria){
+    return d3.select(host).append('svg').attr('width', W).attr('height', H).attr('viewBox', '0 0 ' + W + ' ' + H)
+      .attr('role', 'img').attr('aria-label', aria);
+  }
+  function measure(svg, strings, weight){
+    var t = svg.append('text').attr('font-weight', weight || 400), w = 0;
+    strings.forEach(function(s){ t.text(s); w = Math.max(w, t.node().getComputedTextLength()); });
+    t.remove(); return Math.ceil(w);
+  }
+  // Year labels thin out instead of overlapping.
+  function xAxis(svg, x, H, m){
+    var g = svg.append('g'), lastRight = -Infinity;
+    YEARS.forEach(function(y){
+      var t = g.append('text').attr('x', x(y[0])).attr('y', H - 6).attr('text-anchor','middle').text(y[1]);
+      var bb = t.node().getBBox();
+      if (bb.x < lastRight + 12 || bb.x < 0 || bb.x + bb.width > +svg.attr('width')) { t.remove(); return; }
+      lastRight = bb.x + bb.width;
+      g.append('line').attr('class','grid').attr('x1', x(y[0])).attr('x2', x(y[0])).attr('y1', H - m.b).attr('y2', H - m.b + 6);
+    });
+  }
+  // Notes never overlap other text: try four placements, else drop the note.
+  function hit(a, b){ return a.x < b.x + b.width + 4 && b.x < a.x + a.width + 4 && a.y < b.y + b.height + 2 && b.y < a.y + a.height + 2; }
+  function place(svg, draw){
+    var W = +svg.attr('width'), H = +svg.attr('height');
+    var others = svg.selectAll('text').nodes().map(function(el){ return el.getBBox(); });
+    return function(tries){
+      for (var k = 0; k < tries.length; k++){
+        var g = svg.append('g'); var t = draw(g, tries[k]); var bb = t.node().getBBox();
+        if (bb.x >= 0 && bb.x + bb.width <= W && bb.y >= 0 && bb.y + bb.height <= H && !others.some(function(o){ return hit(bb, o); })) return true;
+        g.remove();
+      }
+      return false;
+    };
+  }
+  function addNote(svg, px, py, n){
+    var flip = { start: 'end', end: 'start' }, dx = n.dx || 0, dy = n.dy || 0, an = n.anchor || 'start';
+    place(svg, function(g, c){
+      var tx = px + c.dx, ty = py + c.dy;
+      g.append('line').attr('class','note-line').attr('x1', px).attr('y1', py).attr('x2', tx).attr('y2', ty + (c.dy < 0 ? 6 : -14));
+      var t = g.append('text').attr('class','note').attr('x', tx).attr('y', ty).attr('text-anchor', c.anchor);
+      n.text.split('\n').forEach(function(line, j){ t.append('tspan').attr('x', tx).attr('dy', j ? '1.25em' : 0).text(line); });
+      return t;
+    })([{dx: dx, dy: dy, anchor: an}, {dx: dx, dy: -dy, anchor: an}, {dx: -dx, dy: dy, anchor: flip[an]}, {dx: -dx, dy: -dy, anchor: flip[an]}]);
+  }
+  function thresholdLabel(svg, x0, y, label, shortLabel){
+    [label, shortLabel].filter(Boolean).some(function(txt){
+      return place(svg, function(g, c){ return g.append('text').attr('class', 'th-label').attr('x', x0 + 4).attr('y', y + c.dy).text(txt); })([{dy: -8}, {dy: 18}]);
+    });
+  }
+
+  // ---------- line chart ----------
+  function lineChart(id, cfg){
+    var readout = document.getElementById(id + '-readout'); if (!readout) return;
+    readout.textContent = cfg.readout || '';
+    mount(id, function(host, W){
+      var H = cfg.height || 260, m = { t: 24, r: 16, b: 32, l: 16 };
+      var svg = frame(host, W, H, cfg.aria);
+      var all = [].concat.apply([], cfg.series.map(function(s){ return s.values.filter(function(v){ return v != null; }); }));
+      var lo = Math.min(0, d3.min(all)), hi = Math.max(d3.max(all), cfg.minTop || 0) * 1.08;
+      var y = d3.scaleLinear().domain([lo, hi]).nice(4).range([H - m.b, m.t]);
+      var ticks = y.ticks(4);
+      m.l = measure(svg, ticks.map(cfg.tickFmt)) + 12;
+      m.r = 18 + Math.max(
+        measure(svg, cfg.series.map(function(s){ return cfg.fmt(last(s.values)); }), 600),
+        measure(svg, cfg.series.map(function(s){ return s.label; })));
+      var x = d3.scaleLinear().domain([0, Q.length - 1]).range([m.l, W - m.r]);
+      ticks.forEach(function(t){
+        svg.append('line').attr('class', t === 0 ? 'zero' : 'grid').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(t)).attr('y2', y(t));
+        svg.append('text').attr('x', m.l - 8).attr('y', y(t)).attr('dy', '0.32em').attr('text-anchor','end').text(cfg.tickFmt(t));
+      });
+      xAxis(svg, x, H, m);
+      (cfg.thresholds || []).forEach(function(th){
+        if (th.y < y.domain()[0] || th.y > y.domain()[1]) return;
+        svg.append('line').attr('class','threshold').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(th.y)).attr('y2', y(th.y));
+      });
+      var ends = [];
+      cfg.series.forEach(function(s){
+        var line = d3.line().defined(function(d){ return d != null; }).x(function(d,i){ return x(i); }).y(function(d){ return y(d); }).curve(d3.curveMonotoneX);
+        svg.append('path').attr('d', line(s.values)).attr('fill','none').style('stroke', s.color)
+          .attr('stroke-width', s.w || 2).attr('stroke-linejoin','round').attr('stroke-linecap','round');
+        var li = lastIndex(s.values); if (li < 0) return;
+        svg.append('circle').attr('cx', x(li)).attr('cy', y(s.values[li])).attr('r', 4).style('fill', s.color);
+        ends.push({ s: s, y: y(s.values[li]), x: x(li) });
+      });
+      // End labels: spread apart vertically so two lines ending close never collide.
+      ends.sort(function(a, b){ return a.y - b.y; });
+      for (var i = 1; i < ends.length; i++) if (ends[i].y - ends[i-1].y < 36) ends[i].y = ends[i-1].y + 36;
+      // Keep the lowest two-line label clear of the year labels under the axis.
+      var over = ends.length ? ends[ends.length - 1].y - (H - m.b - 12) : 0;
+      if (over > 0) ends.forEach(function(e){ e.y -= over; });
+      ends.forEach(function(e){
+        var t = svg.append('text').attr('x', e.x + 10).attr('y', Math.max(m.t, e.y));
+        t.append('tspan').attr('x', e.x + 10).attr('dy', '-0.15em').style('fill', e.s.color).attr('font-weight', 600).text(cfg.fmt(last(e.s.values)));
+        t.append('tspan').attr('x', e.x + 10).attr('dy', '1.25em').text(e.s.label);
+      });
+      (cfg.thresholds || []).forEach(function(th){
+        if (th.y < y.domain()[0] || th.y > y.domain()[1]) return;
+        thresholdLabel(svg, m.l, y(th.y), narrow() ? (th.short || th.label) : th.label, th.short);
+      });
+      (cfg.notes || []).forEach(function(n){
+        if (n.wide_only && narrow()) return;
+        var i = Q.indexOf(n.quarter); if (i < 0) return;
+        var s = cfg.series.filter(function(s){ return s.key === n.series; })[0] || cfg.series[0];
+        if (s.values[i] == null) return;
+        addNote(svg, x(i), y(s.values[i]), n);
+      });
+      var focus = svg.append('g').style('display','none');
+      focus.append('line').attr('class','rule').attr('y1', m.t).attr('y2', H - m.b);
+      var dots = cfg.series.map(function(s){ return focus.append('circle').attr('r', 5).style('fill', s.color).style('stroke','var(--color-surface)').attr('stroke-width', 2); });
+      function show(ev){
+        var i = Math.max(0, Math.min(Q.length - 1, Math.round(x.invert(d3.pointer(ev)[0]))));
+        focus.style('display', null); focus.select('line').attr('x1', x(i)).attr('x2', x(i));
+        cfg.series.forEach(function(s, k){ dots[k].style('display', s.values[i] == null ? 'none' : null).attr('cx', x(i)).attr('cy', s.values[i] == null ? 0 : y(s.values[i])); });
+        readout.textContent = Q[i] + ': ' + cfg.series.map(function(s){ return s.label + ' ' + cfg.fmt(s.values[i]); }).join(', ');
+      }
+      svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', Math.max(0, W - m.l - m.r)).attr('height', H - m.t - m.b)
+        .attr('fill','transparent').on('pointermove', show).on('pointerdown', show)
+        .on('pointerleave', function(){ focus.style('display','none'); readout.textContent = cfg.readout || ''; });
+    });
+  }
+  function last(a){ var i = lastIndex(a); return i < 0 ? null : a[i]; }
+  function lastIndex(a){ for (var i = a.length - 1; i >= 0; i--) if (a[i] != null) return i; return -1; }
+
+  // ---------- bar chart (net income) ----------
+  function barChart(id, cfg){
+    var readout = document.getElementById(id + '-readout'); if (!readout) return;
+    readout.textContent = cfg.readout || '';
+    mount(id, function(host, W){
+      var H = 260, m = { t: 24, r: 16, b: 32, l: 16 };
+      var svg = frame(host, W, H, cfg.aria);
+      var lo = Math.min(0, d3.min(cfg.values)), hi = Math.max(0, d3.max(cfg.values));
+      var y = d3.scaleLinear().domain([lo * 1.08, hi * 1.08 || 1]).nice(4).range([H - m.b, m.t]);
+      var ticks = y.ticks(4);
+      m.l = measure(svg, ticks.map(usd0)) + 12;
+      var x = d3.scaleBand().domain(d3.range(Q.length)).range([m.l, W - m.r]).padding(0.25);
+      var xc = function(i){ return x(i) + x.bandwidth() / 2; };
+      ticks.forEach(function(t){
+        svg.append('line').attr('class', t === 0 ? 'zero' : 'grid').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(t)).attr('y2', y(t));
+        svg.append('text').attr('x', m.l - 8).attr('y', y(t)).attr('dy', '0.32em').attr('text-anchor','end').text(usd0(t));
+      });
+      xAxis(svg, xc, H, m);
+      var bars = svg.append('g').selectAll('rect').data(cfg.values).enter().append('rect')
+        .attr('x', function(d,i){ return x(i); }).attr('width', x.bandwidth())
+        .attr('y', function(d){ return y(Math.max(0, d)); })
+        .attr('height', function(d){ return Math.max(1, Math.abs(y(d) - y(0))); })
+        .style('fill', function(d){ return d < 0 ? 'var(--color-accent)' : 'var(--color-secondary)'; });
+      (cfg.notes || []).forEach(function(n){
+        if (n.wide_only && narrow()) return;
+        var i = Q.indexOf(n.quarter); if (i < 0) return;
+        addNote(svg, xc(i), y(cfg.values[i]), n);
+      });
+      function show(ev){
+        var i = Math.max(0, Math.min(Q.length - 1, Math.floor((d3.pointer(ev)[0] - m.l) / x.step())));
+        bars.style('opacity', function(d, k){ return k === i ? 1 : 0.45; });
+        readout.textContent = Q[i] + ': net income ' + usd(cfg.values[i]);
+      }
+      svg.append('rect').attr('x', m.l).attr('y', m.t).attr('width', W - m.l - m.r).attr('height', H - m.t - m.b).attr('fill','transparent')
+        .on('pointermove', show).on('pointerdown', show)
+        .on('pointerleave', function(){ bars.style('opacity', 1); readout.textContent = cfg.readout || ''; });
+    });
+  }
+
+  // ---------- wire the fixed chart set to the data ----------
+  var S = R.series, C = R.charts;
+  var ACC = 'var(--color-accent)', SEC = 'var(--color-secondary)', TXT = 'var(--color-text)';
+  function notes(id){ return (R.annotations || []).filter(function(a){ return a.chart === id; }); }
+
+  lineChart('c-texas', { aria: C.texas.aria, readout: C.texas.readout, tickFmt: pct0, fmt: pct1, height: 300, minTop: 110,
+    series: [{ key: 'texas_ratio', label: 'CU Texas ratio', values: S.texas_ratio, color: ACC, w: 2.5 }],
+    thresholds: [{ y: 100, label: '100%: insolvency warning', short: '100% warning' }], notes: notes('texas') });
+  lineChart('c-credit', { aria: C.credit.aria, readout: C.credit.readout, tickFmt: usd0, fmt: usd,
+    series: [{ key: 'delinquent_m', label: 'Delinquent', values: S.delinquent_m, color: ACC, w: 2.5 },
+             { key: 'allowance_m', label: 'Reserves', values: S.allowance_m, color: SEC }], notes: notes('credit') });
+  lineChart('c-margin', { aria: C.margin.aria, readout: C.margin.readout, tickFmt: pct0, fmt: pct2,
+    series: [{ key: 'cost_of_funds', label: 'Cost of funds', values: S.cost_of_funds, color: ACC, w: 2.5 },
+             { key: 'nim', label: 'Net int. margin', values: S.nim, color: SEC }], notes: notes('margin') });
+  lineChart('c-funding', { aria: C.funding.aria, readout: C.funding.readout, tickFmt: pct0, fmt: pct1,
+    series: [{ key: 'checking_share', label: 'Checking', values: S.checking_share, color: SEC },
+             { key: 'outside_share', label: 'Outside money', values: S.outside_share, color: ACC, w: 2.5 }], notes: notes('funding') });
+  barChart('c-income', { aria: C.income.aria, readout: C.income.readout, values: S.net_income_m, notes: notes('income') });
+  // Credit unions: net worth ratio, well capitalized at 7%, adequately capitalized at 6%.
+  lineChart('c-capital', { aria: C.capital.aria, readout: C.capital.readout, tickFmt: pct0, fmt: pct1,
+    series: [{ key: 'net_worth_ratio', label: 'Net worth ratio', values: S.net_worth_ratio, color: TXT, w: 2.5 }],
+    thresholds: [{ y: 7, label: '7% well capitalized', short: '7% line' }, { y: 6, label: '6% adequately capitalized', short: '6% line' }, { y: 2, label: 'Below 2%: critically undercapitalized', short: '2% line' }],
+    notes: notes('capital') });
+})();
+</script>
+</body>
+</html>

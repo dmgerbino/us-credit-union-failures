@@ -1,0 +1,4222 @@
+{
+ "generated": "2026-12-18T01:57:31+00:00",
+ "basis": "NCUA 5300 call report, whole dollars as filed; shown in $ millions",
+ "credit_union": {
+  "name": "North Bay Credit Union",
+  "charter": 63373,
+  "city": "Santa Rosa",
+  "state": "CA",
+  "name_in_call_report": "NORTH BAY"
+ },
+ "failure": {
+  "credit_union": "North Bay Credit Union",
+  "charter": 63373,
+  "city": "Santa Rosa",
+  "state": "CA",
+  "closed": "2026-03-02",
+  "kind": "merger",
+  "slug": "north-bay-credit-union",
+  "last_call_report": "2025-12",
+  "est_loss_m": 4.24,
+  "assets_m": null,
+  "cause": "Growth into higher-risk lines, including marijuana-related businesses and fintechs",
+  "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf",
+  "source2": "https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf",
+  "ncua_confirmed": true,
+  "acquirer": "Alero Financial Credit Union"
+ },
+ "prior_period": "2020-12",
+ "prior_raw": {
+  "name": "NORTH BAY",
+  "city": "Santa Rosa",
+  "state": "CA",
+  "cu_type": "2",
+  "tom_code": "99",
+  "limited_inc": "1",
+  "year_opened": "1948",
+  "ACCT_010": 97387197.0,
+  "ACCT_018": 78734611.0,
+  "ACCT_025B": 70302809.0,
+  "ACCT_041B": 136156.0,
+  "ACCT_719": 210163.0,
+  "ACCT_671": 5613496.0,
+  "ACCT_300": 43000.0,
+  "ACCT_550": 7104.0,
+  "ACCT_551": 309.0,
+  "ACCT_083": 2645.0,
+  "ACCT_860C": 9000000.0,
+  "ACCT_880": 3237000.0,
+  "ACCT_902": 26424130.0,
+  "ACCT_068": 0.0,
+  "ACCT_703": 56555838.0,
+  "ACCT_400A": 652154.0,
+  "ACCT_997": 8339735.0,
+  "ACCT_998": 856.0,
+  "ACCT_115": 3412272.0,
+  "ACCT_350": 732989.0,
+  "ACCT_117": 4645892.0,
+  "ACCT_661A": 1668679.0,
+  "ACCT_798A": 0.0,
+  "ACCT_730A": 4544000.0,
+  "ACCT_730B": 2605048.0,
+  "ACCT_385": 301246.0,
+  "ACCT_370": 429924.0,
+  "ACCT_396": 542599.0,
+  "ACCT_397": 94736.0,
+  "ACCT_618A": 189374.0,
+  "ACCT_619": 0.0,
+  "ACCT_009D2": 0.0,
+  "ACCT_397A": 0.0,
+  "ACCT_698A": 41379.0,
+  "ACCT_703A": 55903685.0,
+  "ACCT_386A": 3167308.0,
+  "ACCT_386B": 0.0,
+  "ACCT_400T1": 652154.0,
+  "ACCT_AS0048": 0.0,
+  "ACCT_IS0017": 0.0
+ },
+ "quarters": [
+  {
+   "quarter": "Q1 2021",
+   "period": "2021-03",
+   "prev_period": "2020-12",
+   "raw": {
+    "name": "NORTH BAY",
+    "city": "Santa Rosa",
+    "state": "CA",
+    "cu_type": "2",
+    "tom_code": "99",
+    "limited_inc": "1",
+    "year_opened": "1948",
+    "ACCT_010": 92204490.0,
+    "ACCT_018": 82605736.0,
+    "ACCT_025B": 75283261.0,
+    "ACCT_041B": 9856.0,
+    "ACCT_719": 219592.0,
+    "ACCT_671": 1480942.0,
+    "ACCT_300": 9000.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 428.0,
+    "ACCT_083": 2712.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 3237000.0,
+    "ACCT_902": 25894773.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 60781027.0,
+    "ACCT_400A": 652154.0,
+    "ACCT_997": 8671445.0,
+    "ACCT_998": 940.0,
+    "ACCT_115": 972482.0,
+    "ACCT_350": 176741.0,
+    "ACCT_117": 1025910.0,
+    "ACCT_661A": 331709.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 4505803.0,
+    "ACCT_730B": 8580039.0,
+    "ACCT_385": 266162.0,
+    "ACCT_370": 388641.0,
+    "ACCT_396": 517539.0,
+    "ACCT_397": 81654.0,
+    "ACCT_618A": 164641.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 32933.0,
+    "ACCT_703A": 60128874.0,
+    "ACCT_386A": 3530971.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 652154.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 972482.0,
+    "ACCT_350": 176741.0,
+    "ACCT_117": 1025910.0,
+    "ACCT_671": 1480942.0,
+    "ACCT_661A": 331709.0,
+    "ACCT_300": 9000.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 428.0
+   },
+   "metrics": {
+    "texas_ratio": 0.11,
+    "delinquent_m": 0.01,
+    "allowance_m": 0.22,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 2228.0,
+    "delinquency_rate": 0.01,
+    "nim": 3.36,
+    "cost_of_funds": 0.83,
+    "asset_yield": 4.1,
+    "checking_share": 31.35,
+    "outside_share": 3.92,
+    "net_income_m": 0.332,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 1.481,
+    "net_worth_ratio": 9.4,
+    "net_worth_m": 8.671,
+    "assets_m": 92.204,
+    "loans_m": 75.283,
+    "shares_m": 82.606,
+    "cash_m": 13.086,
+    "nonmember_m": 3.237,
+    "borrowings_m": 0.0,
+    "members": 2712
+   }
+  },
+  {
+   "quarter": "Q2 2021",
+   "period": "2021-06",
+   "prev_period": "2021-03",
+   "raw": {
+    "name": "NORTH BAY",
+    "city": "Santa Rosa",
+    "state": "CA",
+    "cu_type": "2",
+    "tom_code": "99",
+    "limited_inc": "1",
+    "year_opened": "1948",
+    "ACCT_010": 97483468.0,
+    "ACCT_018": 86901922.0,
+    "ACCT_025B": 82804009.0,
+    "ACCT_041B": 495337.0,
+    "ACCT_719": 228638.0,
+    "ACCT_671": 3127859.0,
+    "ACCT_300": 18000.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 475.0,
+    "ACCT_083": 2675.0,
+    "ACCT_860C": 290450.0,
+    "ACCT_880": 2239000.0,
+    "ACCT_902": 26137752.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 67086029.0,
+    "ACCT_400A": 307406.0,
+    "ACCT_997": 9032556.0,
+    "ACCT_998": 926.5731,
+    "ACCT_115": 2082345.0,
+    "ACCT_350": 353100.0,
+    "ACCT_117": 2189435.0,
+    "ACCT_661A": 772821.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 3562800.0,
+    "ACCT_730B": 6330365.0,
+    "ACCT_385": 227305.0,
+    "ACCT_370": 331965.0,
+    "ACCT_396": 454245.0,
+    "ACCT_397": 359534.0,
+    "ACCT_618A": 143453.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 22349.0,
+    "ACCT_703A": 66778623.0,
+    "ACCT_386A": 3804194.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 307406.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 1109863.0,
+    "ACCT_350": 176359.0,
+    "ACCT_117": 1163525.0,
+    "ACCT_671": 1646917.0,
+    "ACCT_661A": 441112.0,
+    "ACCT_300": 9000.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 47.0
+   },
+   "metrics": {
+    "texas_ratio": 5.35,
+    "delinquent_m": 0.495,
+    "allowance_m": 0.229,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 46.16,
+    "delinquency_rate": 0.6,
+    "nim": 3.94,
+    "cost_of_funds": 0.83,
+    "asset_yield": 4.68,
+    "checking_share": 30.08,
+    "outside_share": 2.9,
+    "net_income_m": 0.441,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 1.647,
+    "net_worth_ratio": 9.27,
+    "net_worth_m": 9.033,
+    "assets_m": 97.483,
+    "loans_m": 82.804,
+    "shares_m": 86.902,
+    "cash_m": 9.893,
+    "nonmember_m": 2.239,
+    "borrowings_m": 0.29,
+    "members": 2675
+   }
+  },
+  {
+   "quarter": "Q3 2021",
+   "period": "2021-09",
+   "prev_period": "2021-06",
+   "raw": {
+    "name": "NORTH BAY",
+    "city": "Santa Rosa",
+    "state": "CA",
+    "cu_type": "2",
+    "tom_code": "99",
+    "limited_inc": "1",
+    "year_opened": "1948",
+    "ACCT_010": 104898188.0,
+    "ACCT_018": 93884368.0,
+    "ACCT_025B": 85067464.0,
+    "ACCT_041B": 0.0,
+    "ACCT_719": 217720.0,
+    "ACCT_671": 4941228.0,
+    "ACCT_300": 27000.0,
+    "ACCT_550": 19919.0,
+    "ACCT_551": 475.0,
+    "ACCT_083": 2738.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 2239000.0,
+    "ACCT_902": 31137139.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 68140886.0,
+    "ACCT_400A": 307406.0,
+    "ACCT_997": 9561601.0,
+    "ACCT_998": 911.5125,
+    "ACCT_115": 3390463.0,
+    "ACCT_350": 522919.0,
+    "ACCT_117": 3402550.0,
+    "ACCT_661A": 1301866.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 3590257.0,
+    "ACCT_730B": 7991234.0,
+    "ACCT_385": 236741.0,
+    "ACCT_370": 303057.0,
+    "ACCT_396": 418887.0,
+    "ACCT_397": 48317.0,
+    "ACCT_618A": 117720.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 18583.0,
+    "ACCT_703A": 67833479.0,
+    "ACCT_386A": 4480502.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 307406.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 1308118.0,
+    "ACCT_350": 169819.0,
+    "ACCT_117": 1213115.0,
+    "ACCT_671": 1813369.0,
+    "ACCT_661A": 529045.0,
+    "ACCT_300": 9000.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 19919.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 0.0,
+    "delinquent_m": 0.0,
+    "allowance_m": 0.218,
+    "intangibles_m": 0.0,
+    "reserve_coverage": null,
+    "delinquency_rate": 0.0,
+    "nim": 4.5,
+    "cost_of_funds": 0.75,
+    "asset_yield": 5.17,
+    "checking_share": 33.17,
+    "outside_share": 2.38,
+    "net_income_m": 0.529,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 1.813,
+    "net_worth_ratio": 9.12,
+    "net_worth_m": 9.562,
+    "assets_m": 104.898,
+    "loans_m": 85.067,
+    "shares_m": 93.884,
+    "cash_m": 11.581,
+    "nonmember_m": 2.239,
+    "borrowings_m": 0.0,
+    "members": 2738
+   }
+  },
+  {
+   "quarter": "Q4 2021",
+   "period": "2021-12",
+   "prev_period": "2021-09",
+   "raw": {
+    "name": "NORTH BAY",
+    "city": "Santa Rosa",
+    "state": "CA",
+    "cu_type": "2",
+    "tom_code": "99",
+    "limited_inc": "1",
+    "year_opened": "1948",
+    "ACCT_010": 94656551.0,
+    "ACCT_018": 83406961.0,
+    "ACCT_025B": 69723744.0,
+    "ACCT_041B": 0.0,
+    "ACCT_719": 226720.0,
+    "ACCT_671": 6842060.0,
+    "ACCT_300": 36000.0,
+    "ACCT_550": 19919.0,
+    "ACCT_551": 475.0,
+    "ACCT_083": 2738.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 6608000.0,
+    "ACCT_902": 17650816.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 53213913.0,
+    "ACCT_400A": 307406.0,
+    "ACCT_997": 9970856.0,
+    "ACCT_998": 1053.372,
+    "ACCT_115": 4680003.0,
+    "ACCT_350": 700849.0,
+    "ACCT_117": 4610028.0,
+    "ACCT_661A": 1711122.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 5413494.0,
+    "ACCT_730B": 10697851.0,
+    "ACCT_385": 206102.0,
+    "ACCT_370": 296787.0,
+    "ACCT_396": 469278.0,
+    "ACCT_397": 30576.0,
+    "ACCT_618A": 105166.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 17052.0,
+    "ACCT_703A": 52906507.0,
+    "ACCT_386A": 4527461.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 307406.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 1289540.0,
+    "ACCT_350": 177930.0,
+    "ACCT_117": 1207478.0,
+    "ACCT_671": 1900832.0,
+    "ACCT_661A": 409256.0,
+    "ACCT_300": 9000.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 0.0,
+    "delinquent_m": 0.0,
+    "allowance_m": 0.227,
+    "intangibles_m": 0.0,
+    "reserve_coverage": null,
+    "delinquency_rate": 0.0,
+    "nim": 4.46,
+    "cost_of_funds": 0.8,
+    "asset_yield": 5.17,
+    "checking_share": 21.16,
+    "outside_share": 7.92,
+    "net_income_m": 0.409,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 1.901,
+    "net_worth_ratio": 10.53,
+    "net_worth_m": 9.971,
+    "assets_m": 94.657,
+    "loans_m": 69.724,
+    "shares_m": 83.407,
+    "cash_m": 16.111,
+    "nonmember_m": 6.608,
+    "borrowings_m": 0.0,
+    "members": 2738
+   }
+  },
+  {
+   "quarter": "Q1 2022",
+   "period": "2022-03",
+   "prev_period": "2021-12",
+   "raw": {
+    "name": "NORTH BAY",
+    "city": "Santa Rosa",
+    "state": "CA",
+    "cu_type": "2",
+    "tom_code": "99",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1948",
+    "ACCT_010": 96523300.0,
+    "ACCT_018": 84328876.0,
+    "ACCT_025B": 71578249.0,
+    "ACCT_041B": 0.0,
+    "ACCT_719": 235831.0,
+    "ACCT_671": 2026674.0,
+    "ACCT_300": 9000.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 112.0,
+    "ACCT_083": 2750.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 6609800.0,
+    "ACCT_902": 19287468.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 9877237.0,
+    "ACCT_998": 1023.0,
+    "ACCT_115": 929785.0,
+    "ACCT_350": 174289.0,
+    "ACCT_117": 1545966.0,
+    "ACCT_661A": 265788.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 5690504.0,
+    "ACCT_730B": 4727259.0,
+    "ACCT_385": 266463.0,
+    "ACCT_370": 306749.0,
+    "ACCT_396": 460890.0,
+    "ACCT_397": 261536.0,
+    "ACCT_618A": 271127.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 15881.0,
+    "ACCT_703A": 54170476.0,
+    "ACCT_386A": 4865842.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 307406.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 17563914.0,
+    "ACCT_AS0013": 4033420.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 929785.0,
+    "ACCT_350": 174289.0,
+    "ACCT_117": 1545966.0,
+    "ACCT_671": 2026674.0,
+    "ACCT_661A": 265788.0,
+    "ACCT_300": 9000.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 112.0
+   },
+   "metrics": {
+    "texas_ratio": 0.0,
+    "delinquent_m": 0.0,
+    "allowance_m": 0.236,
+    "intangibles_m": 0.0,
+    "reserve_coverage": null,
+    "delinquency_rate": 0.0,
+    "nim": 3.16,
+    "cost_of_funds": 0.83,
+    "asset_yield": 3.89,
+    "checking_share": 22.87,
+    "outside_share": 7.84,
+    "net_income_m": 0.266,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 2.027,
+    "net_worth_ratio": 10.23,
+    "net_worth_m": 9.877,
+    "assets_m": 96.523,
+    "loans_m": 71.578,
+    "shares_m": 84.329,
+    "cash_m": 17.564,
+    "nonmember_m": 6.61,
+    "borrowings_m": 0.0,
+    "members": 2750
+   }
+  },
+  {
+   "quarter": "Q2 2022",
+   "period": "2022-06",
+   "prev_period": "2022-03",
+   "raw": {
+    "name": "NORTH BAY",
+    "city": "Santa Rosa",
+    "state": "CA",
+    "cu_type": "2",
+    "tom_code": "99",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1948",
+    "ACCT_010": 100824589.0,
+    "ACCT_018": 89526567.0,
+    "ACCT_025B": 71607703.0,
+    "ACCT_041B": 688.0,
+    "ACCT_719": 244831.0,
+    "ACCT_671": 4614050.0,
+    "ACCT_300": 18000.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 112.0,
+    "ACCT_083": 2713.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 5863000.0,
+    "ACCT_902": 23479323.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 300660.0,
+    "ACCT_997": 9981735.0,
+    "ACCT_998": 990.0,
+    "ACCT_115": 1943643.0,
+    "ACCT_350": 347122.0,
+    "ACCT_117": 3290384.0,
+    "ACCT_661A": 254855.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 5413624.0,
+    "ACCT_730B": 11680386.0,
+    "ACCT_385": 227775.0,
+    "ACCT_370": 288201.0,
+    "ACCT_396": 397313.0,
+    "ACCT_397": 57257.0,
+    "ACCT_618A": 280611.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 14787.0,
+    "ACCT_703A": 53849480.0,
+    "ACCT_386A": 5206328.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 300660.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 22126016.0,
+    "ACCT_AS0013": 9765.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 1013858.0,
+    "ACCT_350": 172833.0,
+    "ACCT_117": 1744418.0,
+    "ACCT_671": 2587376.0,
+    "ACCT_661A": -10933.0,
+    "ACCT_300": 9000.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 0.01,
+    "delinquent_m": 0.001,
+    "allowance_m": 0.245,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 35585.9,
+    "delinquency_rate": 0.0,
+    "nim": 3.41,
+    "cost_of_funds": 0.8,
+    "asset_yield": 4.11,
+    "checking_share": 26.23,
+    "outside_share": 6.55,
+    "net_income_m": -0.011,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 2.587,
+    "net_worth_ratio": 9.9,
+    "net_worth_m": 9.982,
+    "assets_m": 100.825,
+    "loans_m": 71.608,
+    "shares_m": 89.527,
+    "cash_m": 22.126,
+    "nonmember_m": 5.863,
+    "borrowings_m": 0.0,
+    "members": 2713
+   }
+  },
+  {
+   "quarter": "Q3 2022",
+   "period": "2022-09",
+   "prev_period": "2022-06",
+   "raw": {
+    "name": "NORTH BAY",
+    "city": "Santa Rosa",
+    "state": "CA",
+    "cu_type": "2",
+    "tom_code": "99",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1948",
+    "ACCT_010": 106788842.0,
+    "ACCT_018": 91073423.0,
+    "ACCT_025B": 79377554.0,
+    "ACCT_041B": 0.0,
+    "ACCT_719": 253079.0,
+    "ACCT_671": 6542967.0,
+    "ACCT_300": 27000.0,
+    "ACCT_550": 753.0,
+    "ACCT_551": 112.0,
+    "ACCT_083": 2754.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 5113000.0,
+    "ACCT_902": 25815940.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 9779026.0,
+    "ACCT_997": 10041827.0,
+    "ACCT_998": 940.0,
+    "ACCT_115": 3171087.0,
+    "ACCT_350": 516885.0,
+    "ACCT_117": 4258694.0,
+    "ACCT_661A": 342929.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 1333175.0,
+    "ACCT_730B": 10229327.0,
+    "ACCT_385": 224869.0,
+    "ACCT_370": 283761.0,
+    "ACCT_396": 398347.0,
+    "ACCT_397": 3008413.0,
+    "ACCT_618A": 244333.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 13684.0,
+    "ACCT_703A": 56115207.0,
+    "ACCT_386A": 5109975.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 1999858.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 18367802.0,
+    "ACCT_AS0013": 9914.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 1227444.0,
+    "ACCT_350": 169763.0,
+    "ACCT_117": 968310.0,
+    "ACCT_671": 1928917.0,
+    "ACCT_661A": 88074.0,
+    "ACCT_300": 9000.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 753.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 0.0,
+    "delinquent_m": 0.0,
+    "allowance_m": 0.253,
+    "intangibles_m": 0.0,
+    "reserve_coverage": null,
+    "delinquency_rate": 0.0,
+    "nim": 4.08,
+    "cost_of_funds": 0.75,
+    "asset_yield": 4.73,
+    "checking_share": 28.35,
+    "outside_share": 5.61,
+    "net_income_m": 0.088,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 1.929,
+    "net_worth_ratio": 9.4,
+    "net_worth_m": 10.042,
+    "assets_m": 106.789,
+    "loans_m": 79.378,
+    "shares_m": 91.073,
+    "cash_m": 18.368,
+    "nonmember_m": 5.113,
+    "borrowings_m": 0.0,
+    "members": 2754
+   }
+  },
+  {
+   "quarter": "Q4 2022",
+   "period": "2022-12",
+   "prev_period": "2022-09",
+   "raw": {
+    "name": "NORTH BAY",
+    "city": "Santa Rosa",
+    "state": "CA",
+    "cu_type": "2",
+    "tom_code": "99",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1948",
+    "ACCT_010": 112535700.0,
+    "ACCT_018": 96896837.0,
+    "ACCT_025B": 83040590.0,
+    "ACCT_041B": 0.0,
+    "ACCT_719": 261959.0,
+    "ACCT_671": 8948857.0,
+    "ACCT_300": 36000.0,
+    "ACCT_550": 872.0,
+    "ACCT_551": 112.0,
+    "ACCT_083": 2761.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 8048000.0,
+    "ACCT_902": 34233700.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 11510928.0,
+    "ACCT_997": 10288827.0,
+    "ACCT_998": 914.0,
+    "ACCT_115": 4366189.0,
+    "ACCT_350": 705166.0,
+    "ACCT_117": 5785782.0,
+    "ACCT_661A": 461948.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 5287830.0,
+    "ACCT_730B": 8738048.0,
+    "ACCT_385": 416541.0,
+    "ACCT_370": 413532.0,
+    "ACCT_396": 392095.0,
+    "ACCT_397": 32948.0,
+    "ACCT_618A": 349332.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 12656.0,
+    "ACCT_703A": 62383889.0,
+    "ACCT_386A": 5483960.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 1999858.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 19119907.0,
+    "ACCT_AS0013": 11271.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 1195102.0,
+    "ACCT_350": 188281.0,
+    "ACCT_117": 1527088.0,
+    "ACCT_671": 2405890.0,
+    "ACCT_661A": 119019.0,
+    "ACCT_300": 9000.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 119.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 0.0,
+    "delinquent_m": 0.0,
+    "allowance_m": 0.262,
+    "intangibles_m": 0.0,
+    "reserve_coverage": null,
+    "delinquency_rate": 0.0,
+    "nim": 3.67,
+    "cost_of_funds": 0.8,
+    "asset_yield": 4.36,
+    "checking_share": 35.33,
+    "outside_share": 8.31,
+    "net_income_m": 0.119,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 2.406,
+    "net_worth_ratio": 9.14,
+    "net_worth_m": 10.289,
+    "assets_m": 112.536,
+    "loans_m": 83.041,
+    "shares_m": 96.897,
+    "cash_m": 19.12,
+    "nonmember_m": 8.048,
+    "borrowings_m": 0.0,
+    "members": 2761
+   }
+  },
+  {
+   "quarter": "Q1 2023",
+   "period": "2023-03",
+   "prev_period": "2022-12",
+   "raw": {
+    "name": "NORTH BAY",
+    "city": "Santa Rosa",
+    "state": "CA",
+    "cu_type": "2",
+    "tom_code": "99",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1948",
+    "ACCT_010": 111085309.0,
+    "ACCT_018": 100143745.0,
+    "ACCT_025B": 89503523.0,
+    "ACCT_041B": 201450.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 1458734.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 2784.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 9727000.0,
+    "ACCT_902": 36532653.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 7189858.0,
+    "ACCT_997": 10469694.0,
+    "ACCT_998": 942.0,
+    "ACCT_115": 1328334.0,
+    "ACCT_350": 257977.0,
+    "ACCT_117": 578244.0,
+    "ACCT_661A": 180867.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 404822.0,
+    "ACCT_730B": 7382258.0,
+    "ACCT_385": 598854.0,
+    "ACCT_370": 413345.0,
+    "ACCT_396": 376498.0,
+    "ACCT_397": 28009.0,
+    "ACCT_618A": 491553.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 11292.0,
+    "ACCT_703A": 63014206.0,
+    "ACCT_386A": 6045298.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 7189858.0,
+    "ACCT_AS0048": 270959.0,
+    "ACCT_IS0017": 9000.0,
+    "ACCT_AS0009": 12919335.0,
+    "ACCT_AS0013": 13319.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 1328334.0,
+    "ACCT_350": 257977.0,
+    "ACCT_117": 578244.0,
+    "ACCT_671": 1458734.0,
+    "ACCT_661A": 180867.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 9000.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 1.88,
+    "delinquent_m": 0.201,
+    "allowance_m": 0.271,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 134.5,
+    "delinquency_rate": 0.23,
+    "nim": 3.83,
+    "cost_of_funds": 1.05,
+    "asset_yield": 4.75,
+    "checking_share": 36.48,
+    "outside_share": 9.71,
+    "net_income_m": 0.181,
+    "provision_m": 0.009,
+    "noninterest_expense_m": 1.459,
+    "net_worth_ratio": 9.42,
+    "net_worth_m": 10.47,
+    "assets_m": 111.085,
+    "loans_m": 89.504,
+    "shares_m": 100.144,
+    "cash_m": 12.919,
+    "nonmember_m": 9.727,
+    "borrowings_m": 0.0,
+    "members": 2784
+   }
+  },
+  {
+   "quarter": "Q2 2023",
+   "period": "2023-06",
+   "prev_period": "2023-03",
+   "raw": {
+    "name": "NORTH BAY",
+    "city": "Santa Rosa",
+    "state": "CA",
+    "cu_type": "2",
+    "tom_code": "99",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1948",
+    "ACCT_010": 122402468.0,
+    "ACCT_018": 109203488.0,
+    "ACCT_025B": 99140301.0,
+    "ACCT_041B": 57213.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 4221612.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 1009.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 2789.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 26276839.0,
+    "ACCT_902": 26071787.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 14489227.0,
+    "ACCT_997": 10537579.0,
+    "ACCT_998": 861.0,
+    "ACCT_115": 3152249.0,
+    "ACCT_350": 706630.0,
+    "ACCT_117": 2121745.0,
+    "ACCT_661A": 328752.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 492140.0,
+    "ACCT_730B": 5131079.0,
+    "ACCT_385": 564402.0,
+    "ACCT_370": 409920.0,
+    "ACCT_396": 372257.0,
+    "ACCT_397": 24236.0,
+    "ACCT_618A": 450989.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 10853.0,
+    "ACCT_703A": 65506170.0,
+    "ACCT_386A": 5775422.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 14489227.0,
+    "ACCT_AS0048": 277950.0,
+    "ACCT_IS0017": 17000.0,
+    "ACCT_AS0009": 10799791.0,
+    "ACCT_AS0013": 14374.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 1823915.0,
+    "ACCT_350": 448653.0,
+    "ACCT_117": 1543501.0,
+    "ACCT_671": 2762878.0,
+    "ACCT_661A": 147885.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 8000.0,
+    "ACCT_550": 1009.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 0.53,
+    "delinquent_m": 0.057,
+    "allowance_m": 0.278,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 485.82,
+    "delinquency_rate": 0.06,
+    "nim": 4.71,
+    "cost_of_funds": 1.71,
+    "asset_yield": 6.25,
+    "checking_share": 23.87,
+    "outside_share": 24.06,
+    "net_income_m": 0.148,
+    "provision_m": 0.008,
+    "noninterest_expense_m": 2.763,
+    "net_worth_ratio": 8.61,
+    "net_worth_m": 10.538,
+    "assets_m": 122.402,
+    "loans_m": 99.14,
+    "shares_m": 109.203,
+    "cash_m": 10.8,
+    "nonmember_m": 26.277,
+    "borrowings_m": 0.0,
+    "members": 2789
+   }
+  },
+  {
+   "quarter": "Q3 2023",
+   "period": "2023-09",
+   "prev_period": "2023-06",
+   "raw": {
+    "name": "NORTH BAY",
+    "city": "Santa Rosa",
+    "state": "CA",
+    "cu_type": "2",
+    "tom_code": "99",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1948",
+    "ACCT_010": 117982253.0,
+    "ACCT_018": 104297218.0,
+    "ACCT_025B": 98982834.0,
+    "ACCT_041B": 0.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 6566935.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 1009.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 2891.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 12719397.0,
+    "ACCT_902": 22174722.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 14527328.0,
+    "ACCT_997": 10396444.0,
+    "ACCT_998": 881.0,
+    "ACCT_115": 4902160.0,
+    "ACCT_350": 1294762.0,
+    "ACCT_117": 3164154.0,
+    "ACCT_661A": 187617.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 592161.0,
+    "ACCT_730B": 6216951.0,
+    "ACCT_385": 528365.0,
+    "ACCT_370": 409106.0,
+    "ACCT_396": 409354.0,
+    "ACCT_397": 35255.0,
+    "ACCT_618A": 512519.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 9894.0,
+    "ACCT_703A": 64513193.0,
+    "ACCT_386A": 6302551.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 14527328.0,
+    "ACCT_AS0048": 277950.0,
+    "ACCT_IS0017": 17000.0,
+    "ACCT_AS0009": 6811566.0,
+    "ACCT_AS0013": 15430.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 1749911.0,
+    "ACCT_350": 588132.0,
+    "ACCT_117": 1042409.0,
+    "ACCT_671": 2345323.0,
+    "ACCT_661A": -141135.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 0.0,
+    "delinquent_m": 0.0,
+    "allowance_m": 0.278,
+    "intangibles_m": 0.0,
+    "reserve_coverage": null,
+    "delinquency_rate": 0.0,
+    "nim": 3.87,
+    "cost_of_funds": 2.2,
+    "asset_yield": 5.82,
+    "checking_share": 21.26,
+    "outside_share": 12.2,
+    "net_income_m": -0.141,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 2.345,
+    "net_worth_ratio": 8.81,
+    "net_worth_m": 10.396,
+    "assets_m": 117.982,
+    "loans_m": 98.983,
+    "shares_m": 104.297,
+    "cash_m": 6.812,
+    "nonmember_m": 12.719,
+    "borrowings_m": 0.0,
+    "members": 2891
+   }
+  },
+  {
+   "quarter": "Q4 2023",
+   "period": "2023-12",
+   "prev_period": "2023-09",
+   "raw": {
+    "name": "NORTH BAY",
+    "city": "Santa Rosa",
+    "state": "CA",
+    "cu_type": "2",
+    "tom_code": "99",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1948",
+    "ACCT_010": 120937576.0,
+    "ACCT_018": 107077943.0,
+    "ACCT_025B": 100665434.0,
+    "ACCT_041B": 967167.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 8756702.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 1009.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 2941.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 10294677.0,
+    "ACCT_902": 24157327.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 15692047.0,
+    "ACCT_997": 10216118.0,
+    "ACCT_998": 845.0,
+    "ACCT_115": 6733774.0,
+    "ACCT_350": 1880581.0,
+    "ACCT_117": 3867800.0,
+    "ACCT_661A": -52709.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 6085155.0,
+    "ACCT_730B": 3511696.0,
+    "ACCT_385": 553573.0,
+    "ACCT_370": 428712.0,
+    "ACCT_396": 384235.0,
+    "ACCT_397": 366993.0,
+    "ACCT_618A": 452860.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 8915.0,
+    "ACCT_703A": 63821747.0,
+    "ACCT_386A": 6667875.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 15692047.0,
+    "ACCT_AS0048": 277950.0,
+    "ACCT_IS0017": 17000.0,
+    "ACCT_AS0009": 9599308.0,
+    "ACCT_AS0013": 21579.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 1831614.0,
+    "ACCT_350": 585819.0,
+    "ACCT_117": 703646.0,
+    "ACCT_671": 2189767.0,
+    "ACCT_661A": -240326.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 9.22,
+    "delinquent_m": 0.967,
+    "allowance_m": 0.278,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 28.74,
+    "delinquency_rate": 0.96,
+    "nim": 4.17,
+    "cost_of_funds": 2.22,
+    "asset_yield": 6.13,
+    "checking_share": 22.56,
+    "outside_share": 9.61,
+    "net_income_m": -0.24,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 2.19,
+    "net_worth_ratio": 8.45,
+    "net_worth_m": 10.216,
+    "assets_m": 120.938,
+    "loans_m": 100.665,
+    "shares_m": 107.078,
+    "cash_m": 9.599,
+    "nonmember_m": 10.295,
+    "borrowings_m": 0.0,
+    "members": 2941
+   }
+  },
+  {
+   "quarter": "Q1 2024",
+   "period": "2024-03",
+   "prev_period": "2023-12",
+   "raw": {
+    "name": "NORTH BAY",
+    "city": "Santa Rosa",
+    "state": "CA",
+    "cu_type": "2",
+    "tom_code": "99",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1948",
+    "ACCT_010": 118665511.0,
+    "ACCT_018": 106840884.0,
+    "ACCT_025B": 102728161.0,
+    "ACCT_041B": 896372.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 2217949.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 3003.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 11400509.0,
+    "ACCT_902": 15463010.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 17653296.0,
+    "ACCT_997": 9987631.0,
+    "ACCT_998": 842.0,
+    "ACCT_115": 1655290.0,
+    "ACCT_350": 690285.0,
+    "ACCT_117": 1024870.0,
+    "ACCT_661A": -228074.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 3614956.0,
+    "ACCT_730B": 4248929.0,
+    "ACCT_385": 514744.0,
+    "ACCT_370": 424568.0,
+    "ACCT_396": 374276.0,
+    "ACCT_397": 61675.0,
+    "ACCT_618A": 426298.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 5053.0,
+    "ACCT_703A": 63881498.0,
+    "ACCT_386A": 6810029.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 17653596.0,
+    "ACCT_AS0048": 277950.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 7866594.0,
+    "ACCT_AS0013": 22397.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 1655290.0,
+    "ACCT_350": 690285.0,
+    "ACCT_117": 1024870.0,
+    "ACCT_671": 2217949.0,
+    "ACCT_661A": -228074.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 8.73,
+    "delinquent_m": 0.896,
+    "allowance_m": 0.278,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 31.01,
+    "delinquency_rate": 0.87,
+    "nim": 3.22,
+    "cost_of_funds": 2.58,
+    "asset_yield": 5.53,
+    "checking_share": 14.47,
+    "outside_share": 10.67,
+    "net_income_m": -0.228,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 2.218,
+    "net_worth_ratio": 8.42,
+    "net_worth_m": 9.988,
+    "assets_m": 118.666,
+    "loans_m": 102.728,
+    "shares_m": 106.841,
+    "cash_m": 7.867,
+    "nonmember_m": 11.401,
+    "borrowings_m": 0.0,
+    "members": 3003
+   }
+  },
+  {
+   "quarter": "Q2 2024",
+   "period": "2024-06",
+   "prev_period": "2024-03",
+   "raw": {
+    "name": "NORTH BAY",
+    "city": "Santa Rosa",
+    "state": "CA",
+    "cu_type": "2",
+    "tom_code": "99",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1948",
+    "ACCT_010": 120947436.0,
+    "ACCT_018": 109785574.0,
+    "ACCT_025B": 105552810.0,
+    "ACCT_041B": 1170633.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 4549568.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 4173.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 2984.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 8052555.0,
+    "ACCT_902": 27064380.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 17617539.0,
+    "ACCT_997": 9627724.0,
+    "ACCT_998": 796.0,
+    "ACCT_115": 3378620.0,
+    "ACCT_350": 1413772.0,
+    "ACCT_117": 1996740.0,
+    "ACCT_661A": -587980.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 5296619.0,
+    "ACCT_730B": 1694760.0,
+    "ACCT_385": 551791.0,
+    "ACCT_370": 391505.0,
+    "ACCT_396": 365087.0,
+    "ACCT_397": 52748.0,
+    "ACCT_618A": 401284.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 4655.0,
+    "ACCT_703A": 66404937.0,
+    "ACCT_386A": 6522091.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 17617239.0,
+    "ACCT_AS0048": 273777.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 6994231.0,
+    "ACCT_AS0013": 20934.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 1723330.0,
+    "ACCT_350": 723487.0,
+    "ACCT_117": 971870.0,
+    "ACCT_671": 2331619.0,
+    "ACCT_661A": -359906.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 4173.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 11.82,
+    "delinquent_m": 1.171,
+    "allowance_m": 0.274,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 23.39,
+    "delinquency_rate": 1.11,
+    "nim": 3.34,
+    "cost_of_funds": 2.67,
+    "asset_yield": 5.75,
+    "checking_share": 24.65,
+    "outside_share": 7.33,
+    "net_income_m": -0.36,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 2.332,
+    "net_worth_ratio": 7.96,
+    "net_worth_m": 9.628,
+    "assets_m": 120.947,
+    "loans_m": 105.553,
+    "shares_m": 109.786,
+    "cash_m": 6.994,
+    "nonmember_m": 8.053,
+    "borrowings_m": 0.0,
+    "members": 2984
+   }
+  },
+  {
+   "quarter": "Q3 2024",
+   "period": "2024-09",
+   "prev_period": "2024-06",
+   "raw": {
+    "name": "NORTH BAY",
+    "city": "Santa Rosa",
+    "state": "CA",
+    "cu_type": "2",
+    "tom_code": "99",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1948",
+    "ACCT_010": 118639328.0,
+    "ACCT_018": 109108452.0,
+    "ACCT_025B": 106328245.0,
+    "ACCT_041B": 1645582.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 6771308.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 19407.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 2935.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 5404011.0,
+    "ACCT_902": 28100490.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 18103188.0,
+    "ACCT_997": 8204977.0,
+    "ACCT_998": 692.0,
+    "ACCT_115": 5117933.0,
+    "ACCT_350": 2069569.0,
+    "ACCT_117": 2867365.0,
+    "ACCT_661A": -855579.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 4777288.0,
+    "ACCT_730B": 873795.0,
+    "ACCT_385": 518424.0,
+    "ACCT_370": 352151.0,
+    "ACCT_396": 345978.0,
+    "ACCT_397": 55504.0,
+    "ACCT_618A": 367793.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 3678.0,
+    "ACCT_703A": 64883896.0,
+    "ACCT_386A": 7560632.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 18103188.0,
+    "ACCT_AS0048": 258543.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 5654079.0,
+    "ACCT_AS0013": 21737.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 1739313.0,
+    "ACCT_350": 655797.0,
+    "ACCT_117": 870625.0,
+    "ACCT_671": 2221740.0,
+    "ACCT_661A": -267599.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 15234.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 19.44,
+    "delinquent_m": 1.646,
+    "allowance_m": 0.259,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 15.71,
+    "delinquency_rate": 1.55,
+    "nim": 3.62,
+    "cost_of_funds": 2.4,
+    "asset_yield": 5.81,
+    "checking_share": 25.75,
+    "outside_share": 4.95,
+    "net_income_m": -0.268,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 2.222,
+    "net_worth_ratio": 6.92,
+    "net_worth_m": 8.205,
+    "assets_m": 118.639,
+    "loans_m": 106.328,
+    "shares_m": 109.108,
+    "cash_m": 5.654,
+    "nonmember_m": 5.404,
+    "borrowings_m": 0.0,
+    "members": 2935
+   }
+  },
+  {
+   "quarter": "Q4 2024",
+   "period": "2024-12",
+   "prev_period": "2024-09",
+   "raw": {
+    "ACCT_AS0009": 3269611.0,
+    "ACCT_AS0013": 22832.0,
+    "ACCT_AS0032": 0.0,
+    "ACCT_AS0048": 245689.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_703A": 63639943.0,
+    "ACCT_386A": 7803450.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 19111306.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 2963.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_997": 8263942.0,
+    "ACCT_998": 705.0,
+    "ACCT_115": 7161122.0,
+    "ACCT_350": 2654545.0,
+    "ACCT_117": 4373267.0,
+    "ACCT_661A": -1971764.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 2880863.0,
+    "ACCT_730B": 385611.0,
+    "ACCT_385": 467394.0,
+    "ACCT_370": 317385.0,
+    "ACCT_396": 342628.0,
+    "ACCT_397": 41520.0,
+    "ACCT_618A": 323954.0,
+    "ACCT_010": 117149595.0,
+    "ACCT_018": 106856421.0,
+    "ACCT_025B": 106673752.0,
+    "ACCT_041B": 1259417.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 10851608.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 32261.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 2967.0,
+    "ACCT_860C": 620778.0,
+    "ACCT_880": 4905010.0,
+    "ACCT_902": 33077720.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 19111306.0,
+    "name": "NORTH BAY",
+    "city": "Santa Rosa",
+    "state": "CA",
+    "cu_type": "2",
+    "tom_code": "99",
+    "limited_inc": "1",
+    "ismdi": "False",
+    "year_opened": "1948"
+   },
+   "flows": {
+    "ACCT_115": 2043189.0,
+    "ACCT_350": 584976.0,
+    "ACCT_117": 1505902.0,
+    "ACCT_671": 4080300.0,
+    "ACCT_661A": -1116185.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 12854.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 14.8,
+    "delinquent_m": 1.259,
+    "allowance_m": 0.246,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 19.51,
+    "delinquency_rate": 1.18,
+    "nim": 4.95,
+    "cost_of_funds": 2.16,
+    "asset_yield": 6.93,
+    "checking_share": 30.96,
+    "outside_share": 5.14,
+    "net_income_m": -1.116,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 4.08,
+    "net_worth_ratio": 7.05,
+    "net_worth_m": 8.264,
+    "assets_m": 117.15,
+    "loans_m": 106.674,
+    "shares_m": 106.856,
+    "cash_m": 3.27,
+    "nonmember_m": 4.905,
+    "borrowings_m": 0.621,
+    "members": 2967
+   }
+  },
+  {
+   "quarter": "Q1 2025",
+   "period": "2025-03",
+   "prev_period": "2024-12",
+   "raw": {
+    "name": "NORTH BAY",
+    "city": "Santa Rosa",
+    "state": "CA",
+    "cu_type": "2",
+    "tom_code": "99",
+    "limited_inc": "1",
+    "ismdi": "False",
+    "year_opened": "1948",
+    "ACCT_010": 118851187.0,
+    "ACCT_018": 109449749.0,
+    "ACCT_025B": 105033346.0,
+    "ACCT_041B": 753908.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 2919174.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 879.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 2930.0,
+    "ACCT_860C": 373650.0,
+    "ACCT_880": 4656010.0,
+    "ACCT_902": 41695016.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 21886310.0,
+    "ACCT_997": 7617024.0,
+    "ACCT_998": 641.0,
+    "ACCT_115": 1728878.0,
+    "ACCT_350": 492532.0,
+    "ACCT_117": 1552826.0,
+    "ACCT_661A": -130002.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 5089808.0,
+    "ACCT_730B": 999589.0,
+    "ACCT_385": 492449.0,
+    "ACCT_370": 287496.0,
+    "ACCT_396": 322898.0,
+    "ACCT_397": 37489.0,
+    "ACCT_618A": 269253.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 701.0,
+    "ACCT_703A": 58582514.0,
+    "ACCT_386A": 8160280.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 21886310.0,
+    "ACCT_AS0048": 244810.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 6092684.0,
+    "ACCT_AS0013": 22077.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 1728878.0,
+    "ACCT_350": 492532.0,
+    "ACCT_117": 1552826.0,
+    "ACCT_671": 2919174.0,
+    "ACCT_661A": -130002.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 879.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 9.59,
+    "delinquent_m": 0.754,
+    "allowance_m": 0.245,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 32.47,
+    "delinquency_rate": 0.72,
+    "nim": 4.19,
+    "cost_of_funds": 1.81,
+    "asset_yield": 5.86,
+    "checking_share": 38.1,
+    "outside_share": 4.58,
+    "net_income_m": -0.13,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 2.919,
+    "net_worth_ratio": 6.41,
+    "net_worth_m": 7.617,
+    "assets_m": 118.851,
+    "loans_m": 105.033,
+    "shares_m": 109.45,
+    "cash_m": 6.093,
+    "nonmember_m": 4.656,
+    "borrowings_m": 0.374,
+    "members": 2930
+   }
+  },
+  {
+   "quarter": "Q2 2025",
+   "period": "2025-06",
+   "prev_period": "2025-03",
+   "raw": {
+    "name": "NORTH BAY",
+    "city": "Santa Rosa",
+    "state": "CA",
+    "cu_type": "2",
+    "tom_code": "99",
+    "limited_inc": "1",
+    "ismdi": "False",
+    "year_opened": "1948",
+    "ACCT_010": 118363989.0,
+    "ACCT_018": 110206365.0,
+    "ACCT_025B": 106068508.0,
+    "ACCT_041B": 1331609.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 5919458.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 976.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 2850.0,
+    "ACCT_860C": 809932.0,
+    "ACCT_880": 2181010.0,
+    "ACCT_902": 46504367.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 23631110.0,
+    "ACCT_997": 7528539.0,
+    "ACCT_998": 636.0,
+    "ACCT_115": 3642360.0,
+    "ACCT_350": 905341.0,
+    "ACCT_117": 2964108.0,
+    "ACCT_661A": -218331.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 4800963.0,
+    "ACCT_730B": 152608.0,
+    "ACCT_385": 458402.0,
+    "ACCT_370": 263213.0,
+    "ACCT_396": 327262.0,
+    "ACCT_397": 308488.0,
+    "ACCT_618A": 247894.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 163.0,
+    "ACCT_703A": 57715714.0,
+    "ACCT_386A": 8294650.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 23631110.0,
+    "ACCT_AS0048": 244714.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 4957008.0,
+    "ACCT_AS0013": 22904.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 1913482.0,
+    "ACCT_350": 412809.0,
+    "ACCT_117": 1411282.0,
+    "ACCT_671": 3000284.0,
+    "ACCT_661A": -88329.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 97.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 17.13,
+    "delinquent_m": 1.332,
+    "allowance_m": 0.245,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 18.38,
+    "delinquency_rate": 1.26,
+    "nim": 5.06,
+    "cost_of_funds": 1.5,
+    "asset_yield": 6.45,
+    "checking_share": 42.2,
+    "outside_share": 2.69,
+    "net_income_m": -0.088,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 3.0,
+    "net_worth_ratio": 6.36,
+    "net_worth_m": 7.529,
+    "assets_m": 118.364,
+    "loans_m": 106.069,
+    "shares_m": 110.206,
+    "cash_m": 4.957,
+    "nonmember_m": 2.181,
+    "borrowings_m": 0.81,
+    "members": 2850
+   }
+  },
+  {
+   "quarter": "Q3 2025",
+   "period": "2025-09",
+   "prev_period": "2025-06",
+   "raw": {
+    "name": "NORTH BAY",
+    "city": "Santa Rosa",
+    "state": "CA",
+    "cu_type": "2",
+    "tom_code": "99",
+    "limited_inc": "1",
+    "ismdi": "False",
+    "year_opened": "1948",
+    "ACCT_010": 115036866.0,
+    "ACCT_018": 98291944.0,
+    "ACCT_025B": 104339445.0,
+    "ACCT_041B": 4277941.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 8162584.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 32676.0,
+    "ACCT_551": 489.0,
+    "ACCT_083": 2947.0,
+    "ACCT_860C": 8762896.0,
+    "ACCT_880": 2181010.0,
+    "ACCT_902": 42826859.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 23848050.0,
+    "ACCT_997": 5852502.0,
+    "ACCT_998": 509.0,
+    "ACCT_115": 5405430.0,
+    "ACCT_350": 1344937.0,
+    "ACCT_117": 3626549.0,
+    "ACCT_661A": -1725572.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 3963156.0,
+    "ACCT_730B": 871404.0,
+    "ACCT_385": 394230.0,
+    "ACCT_370": 277051.0,
+    "ACCT_396": 278874.0,
+    "ACCT_397": 226519.0,
+    "ACCT_618A": 196705.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 71220286.0,
+    "ACCT_386A": 8309529.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 23548049.0,
+    "ACCT_AS0048": 1463533.0,
+    "ACCT_IS0017": 1250030.0,
+    "ACCT_AS0009": 4838186.0,
+    "ACCT_AS0013": 16798.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 1763070.0,
+    "ACCT_350": 439596.0,
+    "ACCT_117": 662441.0,
+    "ACCT_671": 2243126.0,
+    "ACCT_661A": -1507241.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 1250030.0,
+    "ACCT_550": 31700.0,
+    "ACCT_551": 489.0
+   },
+   "metrics": {
+    "texas_ratio": 58.47,
+    "delinquent_m": 4.278,
+    "allowance_m": 1.464,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 34.21,
+    "delinquency_rate": 4.1,
+    "nim": 4.54,
+    "cost_of_funds": 1.61,
+    "asset_yield": 6.04,
+    "checking_share": 43.57,
+    "outside_share": 10.22,
+    "net_income_m": -1.507,
+    "provision_m": 1.25,
+    "noninterest_expense_m": 2.243,
+    "net_worth_ratio": 5.09,
+    "net_worth_m": 5.853,
+    "assets_m": 115.037,
+    "loans_m": 104.339,
+    "shares_m": 98.292,
+    "cash_m": 4.838,
+    "nonmember_m": 2.181,
+    "borrowings_m": 8.763,
+    "members": 2947
+   }
+  },
+  {
+   "quarter": "Q4 2025",
+   "period": "2025-12",
+   "prev_period": "2025-09",
+   "raw": {
+    "name": "NORTH BAY",
+    "city": "Santa Rosa",
+    "state": "CA",
+    "cu_type": "2",
+    "tom_code": "99",
+    "limited_inc": "1",
+    "ismdi": "False",
+    "year_opened": "1948",
+    "ACCT_010": 114376710.0,
+    "ACCT_018": 92243925.0,
+    "ACCT_025B": 98397566.0,
+    "ACCT_041B": 3281826.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 10806571.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 169420.0,
+    "ACCT_551": 5491.0,
+    "ACCT_083": 2830.0,
+    "ACCT_860C": 14753378.0,
+    "ACCT_880": 22459391.0,
+    "ACCT_902": 19514466.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 21199872.0,
+    "ACCT_997": 5362673.0,
+    "ACCT_998": 469.0,
+    "ACCT_115": 7110445.0,
+    "ACCT_350": 1789943.0,
+    "ACCT_117": 4525078.0,
+    "ACCT_661A": -2215400.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 7115341.0,
+    "ACCT_730B": 2638080.0,
+    "ACCT_385": 364920.0,
+    "ACCT_370": 197836.0,
+    "ACCT_396": 318611.0,
+    "ACCT_397": 133174.0,
+    "ACCT_618A": 180909.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 68276012.0,
+    "ACCT_386A": 7827945.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 21199872.0,
+    "ACCT_AS0048": 1336169.0,
+    "ACCT_IS0017": 1254409.0,
+    "ACCT_AS0009": 9757197.0,
+    "ACCT_AS0013": 17557.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 1705015.0,
+    "ACCT_350": 445006.0,
+    "ACCT_117": 898529.0,
+    "ACCT_671": 2643987.0,
+    "ACCT_661A": -489828.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 4379.0,
+    "ACCT_550": 136744.0,
+    "ACCT_551": 5002.0
+   },
+   "metrics": {
+    "texas_ratio": 48.99,
+    "delinquent_m": 3.282,
+    "allowance_m": 1.336,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 40.71,
+    "delinquency_rate": 3.34,
+    "nim": 4.39,
+    "cost_of_funds": 1.66,
+    "asset_yield": 5.95,
+    "checking_share": 21.16,
+    "outside_share": 34.78,
+    "net_income_m": -0.49,
+    "provision_m": 0.004,
+    "noninterest_expense_m": 2.644,
+    "net_worth_ratio": 4.69,
+    "net_worth_m": 5.363,
+    "assets_m": 114.377,
+    "loans_m": 98.398,
+    "shares_m": 92.244,
+    "cash_m": 9.757,
+    "nonmember_m": 22.459,
+    "borrowings_m": 14.753,
+    "members": 2830
+   }
+  }
+ ],
+ "series": {
+  "texas_ratio": [
+   {
+    "quarter": "Q1 2021",
+    "value": 0.11
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 5.35
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.01
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 1.88
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.53
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 9.22
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 8.73
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 11.82
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 19.44
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 14.8
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 9.59
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 17.13
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 58.47
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 48.99
+   }
+  ],
+  "delinquent_m": [
+   {
+    "quarter": "Q1 2021",
+    "value": 0.01
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.495
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.001
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.201
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.057
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.967
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.896
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 1.171
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 1.646
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 1.259
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.754
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 1.332
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 4.278
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 3.282
+   }
+  ],
+  "allowance_m": [
+   {
+    "quarter": "Q1 2021",
+    "value": 0.22
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.229
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.218
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.227
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.236
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.245
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.253
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.262
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.271
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.278
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.278
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.278
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.278
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.274
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.259
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.246
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.245
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.245
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 1.464
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 1.336
+   }
+  ],
+  "intangibles_m": [
+   {
+    "quarter": "Q1 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.0
+   }
+  ],
+  "reserve_coverage": [
+   {
+    "quarter": "Q1 2021",
+    "value": 2228.0
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 46.16
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": null
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": null
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": null
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 35585.9
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": null
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": null
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 134.5
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 485.82
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": null
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 28.74
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 31.01
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 23.39
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 15.71
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 19.51
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 32.47
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 18.38
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 34.21
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 40.71
+   }
+  ],
+  "delinquency_rate": [
+   {
+    "quarter": "Q1 2021",
+    "value": 0.01
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.6
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.23
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.06
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.96
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.87
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 1.11
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 1.55
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 1.18
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.72
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 1.26
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 4.1
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 3.34
+   }
+  ],
+  "nim": [
+   {
+    "quarter": "Q1 2021",
+    "value": 3.36
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 3.94
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 4.5
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 4.46
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 3.16
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 3.41
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 4.08
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 3.67
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 3.83
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 4.71
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 3.87
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 4.17
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 3.22
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 3.34
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 3.62
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 4.95
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 4.19
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 5.06
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 4.54
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 4.39
+   }
+  ],
+  "cost_of_funds": [
+   {
+    "quarter": "Q1 2021",
+    "value": 0.83
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.83
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.75
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.8
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.83
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.8
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.75
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.8
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 1.05
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 1.71
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 2.2
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 2.22
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 2.58
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 2.67
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 2.4
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 2.16
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 1.81
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 1.5
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 1.61
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 1.66
+   }
+  ],
+  "asset_yield": [
+   {
+    "quarter": "Q1 2021",
+    "value": 4.1
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 4.68
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 5.17
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 5.17
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 3.89
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 4.11
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 4.73
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 4.36
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 4.75
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 6.25
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 5.82
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 6.13
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 5.53
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 5.75
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 5.81
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 6.93
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 5.86
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 6.45
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 6.04
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 5.95
+   }
+  ],
+  "checking_share": [
+   {
+    "quarter": "Q1 2021",
+    "value": 31.35
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 30.08
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 33.17
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 21.16
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 22.87
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 26.23
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 28.35
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 35.33
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 36.48
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 23.87
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 21.26
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 22.56
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 14.47
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 24.65
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 25.75
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 30.96
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 38.1
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 42.2
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 43.57
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 21.16
+   }
+  ],
+  "outside_share": [
+   {
+    "quarter": "Q1 2021",
+    "value": 3.92
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 2.9
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 2.38
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 7.92
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 7.84
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 6.55
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 5.61
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 8.31
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 9.71
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 24.06
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 12.2
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 9.61
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 10.67
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 7.33
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 4.95
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 5.14
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 4.58
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 2.69
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 10.22
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 34.78
+   }
+  ],
+  "net_income_m": [
+   {
+    "quarter": "Q1 2021",
+    "value": 0.332
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.441
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.529
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.409
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.266
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": -0.011
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.088
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.119
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.181
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.148
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": -0.141
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": -0.24
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": -0.228
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": -0.36
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": -0.268
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": -1.116
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": -0.13
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": -0.088
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": -1.507
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": -0.49
+   }
+  ],
+  "provision_m": [
+   {
+    "quarter": "Q1 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.009
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.008
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 1.25
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.004
+   }
+  ],
+  "noninterest_expense_m": [
+   {
+    "quarter": "Q1 2021",
+    "value": 1.481
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 1.647
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 1.813
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 1.901
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 2.027
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 2.587
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 1.929
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 2.406
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 1.459
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 2.763
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 2.345
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 2.19
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 2.218
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 2.332
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 2.222
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 4.08
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 2.919
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 3.0
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 2.243
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 2.644
+   }
+  ],
+  "net_worth_ratio": [
+   {
+    "quarter": "Q1 2021",
+    "value": 9.4
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 9.27
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 9.12
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 10.53
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 10.23
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 9.9
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 9.4
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 9.14
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 9.42
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 8.61
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 8.81
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 8.45
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 8.42
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 7.96
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 6.92
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 7.05
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 6.41
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 6.36
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 5.09
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 4.69
+   }
+  ],
+  "net_worth_m": [
+   {
+    "quarter": "Q1 2021",
+    "value": 8.671
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 9.033
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 9.562
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 9.971
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 9.877
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 9.982
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 10.042
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 10.289
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 10.47
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 10.538
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 10.396
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 10.216
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 9.988
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 9.628
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 8.205
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 8.264
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 7.617
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 7.529
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 5.853
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 5.363
+   }
+  ],
+  "assets_m": [
+   {
+    "quarter": "Q1 2021",
+    "value": 92.204
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 97.483
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 104.898
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 94.657
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 96.523
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 100.825
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 106.789
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 112.536
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 111.085
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 122.402
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 117.982
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 120.938
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 118.666
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 120.947
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 118.639
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 117.15
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 118.851
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 118.364
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 115.037
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 114.377
+   }
+  ],
+  "loans_m": [
+   {
+    "quarter": "Q1 2021",
+    "value": 75.283
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 82.804
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 85.067
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 69.724
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 71.578
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 71.608
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 79.378
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 83.041
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 89.504
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 99.14
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 98.983
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 100.665
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 102.728
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 105.553
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 106.328
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 106.674
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 105.033
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 106.069
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 104.339
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 98.398
+   }
+  ],
+  "shares_m": [
+   {
+    "quarter": "Q1 2021",
+    "value": 82.606
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 86.902
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 93.884
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 83.407
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 84.329
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 89.527
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 91.073
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 96.897
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 100.144
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 109.203
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 104.297
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 107.078
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 106.841
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 109.786
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 109.108
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 106.856
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 109.45
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 110.206
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 98.292
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 92.244
+   }
+  ],
+  "cash_m": [
+   {
+    "quarter": "Q1 2021",
+    "value": 13.086
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 9.893
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 11.581
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 16.111
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 17.564
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 22.126
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 18.368
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 19.12
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 12.919
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 10.8
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 6.812
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 9.599
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 7.867
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 6.994
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 5.654
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 3.27
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 6.093
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 4.957
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 4.838
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 9.757
+   }
+  ],
+  "nonmember_m": [
+   {
+    "quarter": "Q1 2021",
+    "value": 3.237
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 2.239
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 2.239
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 6.608
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 6.61
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 5.863
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 5.113
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 8.048
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 9.727
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 26.277
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 12.719
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 10.295
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 11.401
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 8.053
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 5.404
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 4.905
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 4.656
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 2.181
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 2.181
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 22.459
+   }
+  ],
+  "borrowings_m": [
+   {
+    "quarter": "Q1 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.29
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.621
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.374
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.81
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 8.763
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 14.753
+   }
+  ],
+  "members": [
+   {
+    "quarter": "Q1 2021",
+    "value": 2712
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 2675
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 2738
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 2738
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 2750
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 2713
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 2754
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 2761
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 2784
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 2789
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 2891
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 2941
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 3003
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 2984
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 2935
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 2967
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 2930
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 2850
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 2947
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 2830
+   }
+  ]
+ },
+ "facts": {
+  "first_quarter": "Q1 2021",
+  "last_quarter": "Q4 2025",
+  "n_quarters": 20,
+  "texas_first": 0.11,
+  "texas_last": 48.99,
+  "delinquent_first_m": 0.01,
+  "delinquent_last_m": 3.282,
+  "allowance_first_m": 0.22,
+  "allowance_last_m": 1.336,
+  "coverage_first": 2228.0,
+  "coverage_last": 40.71,
+  "delinquency_rate_first": 0.01,
+  "delinquency_rate_last": 3.34,
+  "nim_first": 3.36,
+  "nim_last": 4.39,
+  "cof_first": 0.83,
+  "cof_last": 1.66,
+  "yield_first": 4.1,
+  "yield_last": 5.95,
+  "checking_first": 31.35,
+  "checking_last": 21.16,
+  "outside_first": 3.92,
+  "outside_last": 34.78,
+  "nwr_first": 9.4,
+  "nwr_last": 4.69,
+  "net_worth_first_m": 8.671,
+  "net_worth_last_m": 5.363,
+  "assets_first_m": 92.204,
+  "assets_last_m": 114.377,
+  "loans_first_m": 75.283,
+  "loans_last_m": 98.398,
+  "shares_first_m": 82.606,
+  "shares_last_m": 92.244,
+  "cash_first_m": 13.086,
+  "cash_last_m": 9.757,
+  "nonmember_first_m": 3.237,
+  "nonmember_last_m": 22.459,
+  "borrowings_first_m": 0.0,
+  "borrowings_last_m": 14.753,
+  "members_first": 2712,
+  "members_last": 2830,
+  "texas_peak": 58.47,
+  "texas_peak_quarter": "Q3 2025",
+  "outside_peak": 34.78,
+  "outside_peak_quarter": "Q4 2025",
+  "nwr_peak": 10.53,
+  "nwr_peak_quarter": "Q4 2021",
+  "assets_peak_m": 122.402,
+  "assets_peak_quarter": "Q2 2023",
+  "cash_peak_m": 22.126,
+  "cash_peak_quarter": "Q2 2022",
+  "texas_cross_100": null,
+  "texas_last_defined_quarter": "Q4 2025",
+  "worst_quarter": "Q3 2025",
+  "worst_net_income_m": -1.507,
+  "cum_net_income_m": -2.066,
+  "before_worst_quarter": "Q2 2025",
+  "expense_worst_m": 2.243,
+  "expense_before_m": 3.0,
+  "cash_before_m": 4.957,
+  "cash_worst_m": 4.838,
+  "cash_drop_m": 0.119,
+  "loans_before_m": 106.069,
+  "loans_worst_m": 104.339,
+  "assets_before_m": 118.364,
+  "assets_worst_m": 115.037,
+  "nwr_before": 6.36,
+  "nwr_worst": 5.09,
+  "net_worth_before_m": 7.529,
+  "net_worth_worst_m": 5.853,
+  "delinquency_rate_before": 1.26,
+  "texas_before": 17.13,
+  "outside_before": 2.69,
+  "nonmember_before_m": 2.181,
+  "members_before": 2850,
+  "loss_quarters": 11,
+  "profit_quarters_before_worst": 9,
+  "closed": "2026-03-02",
+  "est_loss_m": 4.24,
+  "ncua_assets_m": null,
+  "acquirer": "Alero Financial Credit Union",
+  "kind": "merger",
+  "loss_to_assets": 0.04,
+  "tom_label": "state-chartered (no federal code)",
+  "year_opened": "1948",
+  "quarters_well": 15,
+  "nwr_first_below7": "Q3 2024",
+  "nwr_first_below2": null,
+  "nwr_min": 4.69,
+  "top_loan_label": "first mortgages",
+  "top_loan_share": 54.4,
+  "indirect_share_before": 0.2,
+  "participation_share_before": 0.0,
+  "loans_mix_total_m": 106.069,
+  "fund_assets_m": 24400,
+  "fund_q3_losses_m": 106.9,
+  "fund_ytd_losses_m": 119,
+  "fund_ytd_failures": 8,
+  "fund_q3_net_income_m": 120,
+  "year_failures": 8,
+  "year_losses_m": 107.522,
+  "merger_count": 8,
+  "merger_cost_m": 7.478,
+  "loss_share_of_fund": 0.02
+ },
+ "lenses": {
+  "fom": {
+   "tom_code": "99",
+   "tom_label": "state-chartered (no federal code)",
+   "low_income": true,
+   "mdi": false,
+   "year_opened": "1948"
+  },
+  "loan_mix_before": {
+   "total_m": 106.069,
+   "rows": [
+    {
+     "label": "First mortgages",
+     "m": 57.716,
+     "share": 54.4
+    },
+    {
+     "label": "Business",
+     "m": 23.631,
+     "share": 22.3
+    },
+    {
+     "label": "Everything else",
+     "m": 15.07,
+     "share": 14.2
+    },
+    {
+     "label": "Other real estate",
+     "m": 8.295,
+     "share": 7.8
+    },
+    {
+     "label": "Vehicle",
+     "m": 0.722,
+     "share": 0.7
+    },
+    {
+     "label": "Credit cards",
+     "m": 0.327,
+     "share": 0.3
+    },
+    {
+     "label": "Other unsecured",
+     "m": 0.308,
+     "share": 0.3
+    },
+    {
+     "label": "Student",
+     "m": 0.0,
+     "share": 0.0
+    }
+   ],
+   "indirect_share": 0.2,
+   "participation_share": 0.0,
+   "quarter": "Q2 2025"
+  },
+  "loan_mix_first": {
+   "total_m": 75.283,
+   "rows": [
+    {
+     "label": "First mortgages",
+     "m": 60.129,
+     "share": 79.9
+    },
+    {
+     "label": "Everything else",
+     "m": 9.684,
+     "share": 12.9
+    },
+    {
+     "label": "Other real estate",
+     "m": 3.531,
+     "share": 4.7
+    },
+    {
+     "label": "Vehicle",
+     "m": 0.655,
+     "share": 0.9
+    },
+    {
+     "label": "Business",
+     "m": 0.652,
+     "share": 0.9
+    },
+    {
+     "label": "Credit cards",
+     "m": 0.518,
+     "share": 0.7
+    },
+    {
+     "label": "Other unsecured",
+     "m": 0.082,
+     "share": 0.1
+    },
+    {
+     "label": "Student",
+     "m": 0.033,
+     "share": 0.0
+    }
+   ],
+   "indirect_share": 0.2,
+   "participation_share": 0.0,
+   "quarter": "Q1 2021"
+  },
+  "net_worth": [
+   {
+    "quarter": "Q1 2021",
+    "value": 9.4
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 9.27
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 9.12
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 10.53
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 10.23
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 9.9
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 9.4
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 9.14
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 9.42
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 8.61
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 8.81
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 8.45
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 8.42
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 7.96
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 6.92
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 7.05
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 6.41
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 6.36
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 5.09
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 4.69
+   }
+  ],
+  "fund": {
+   "as_of": "Q3 2026",
+   "total_assets_m": 24400,
+   "q3_losses_m": 106.9,
+   "q3_failures": 2,
+   "ytd_failures": 8,
+   "ytd_losses_m": 119,
+   "q3_net_income_m": 120,
+   "normal_operating_level": "1.33%",
+   "premium_floor": "1.20%",
+   "url": "https://ncua.gov/newsroom/press-release/2026/ncua-board-briefed-2027-2028-budget-share-insurance-fund-regulatory-updates-and-agency",
+   "url_equity": "https://ncua.gov/support-services/share-insurance-fund/equity-ratio-normal-operating-level/projecting-equity-ratio"
+  },
+  "mergers": [
+   {
+    "credit_union": "WeDevelopment Federal Credit Union",
+    "closed": "2026-09-01",
+    "acquirer": "CommunityAmerica Federal Credit Union",
+    "cost_m": null,
+    "source": "https://ncua.gov/newsroom/press-release/2026/wedevelopment-federal-credit-union-merges-communityamerica-federal-credit-union"
+   },
+   {
+    "credit_union": "Beverly Hills City Employees Federal Credit Union",
+    "closed": "2026-06-01",
+    "acquirer": "Nuvision Federal Credit Union",
+    "cost_m": null,
+    "source": "https://ncua.gov/newsroom/press-release/2026/beverly-hills-city-employees-federal-credit-union-merges-nuvision-federal-credit-union"
+   },
+   {
+    "credit_union": "Noteworthy Federal Credit Union",
+    "closed": "2026-04-21",
+    "acquirer": "Cardinal Credit Union",
+    "cost_m": 0.275,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf"
+   },
+   {
+    "credit_union": "North Bay Credit Union",
+    "closed": "2026-03-02",
+    "acquirer": "Alero Financial Credit Union",
+    "cost_m": 4.24,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Teamsters Local 92 Federal Credit Union",
+    "closed": "2025-12-29",
+    "acquirer": "Seven Seventeen Credit Union",
+    "cost_m": 0.787,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Team Financial Federal Credit Union",
+    "closed": "2025-12-23",
+    "acquirer": "Cy-Fair Federal Credit Union",
+    "cost_m": 0.699,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Eastern Kentucky Federal Credit Union",
+    "closed": "2025-06-05",
+    "acquirer": "Commonwealth Federal Credit Union",
+    "cost_m": 1.472,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-september-2025.pdf"
+   },
+   {
+    "credit_union": "Total Community Action Federal Credit Union",
+    "closed": "2025-03-18",
+    "acquirer": "New Orleans Firemen's Federal Credit Union",
+    "cost_m": 0.00537985,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2025.pdf"
+   }
+  ]
+ },
+ "checks": [
+  {
+   "id": "quarters",
+   "status": "info",
+   "detail": "20 quarters of 5300 call reports."
+  },
+  {
+   "id": "net_worth_ratio",
+   "status": "info",
+   "detail": "Computed net worth ratio matches the ratio filed every quarter."
+  }
+ ],
+ "sources": [
+  {
+   "label": "NCUA 5300 call report data, Q1 2021 to Q4 2025",
+   "url": "https://ncua.gov/analysis/credit-union-corporate-call-report-data/quarterly-data"
+  },
+  {
+   "label": "NCUA Office of Inspector General",
+   "url": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+  },
+  {
+   "label": "NCUA Office of Inspector General semiannual report",
+   "url": "https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf"
+  }
+ ]
+}

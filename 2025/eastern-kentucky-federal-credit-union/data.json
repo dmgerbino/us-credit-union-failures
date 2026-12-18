@@ -1,0 +1,4161 @@
+{
+ "generated": "2026-12-18T01:56:51+00:00",
+ "basis": "NCUA 5300 call report, whole dollars as filed; shown in $ millions",
+ "credit_union": {
+  "name": "Eastern Kentucky Federal Credit Union",
+  "charter": 19280,
+  "city": "Prestonsburg",
+  "state": "KY",
+  "name_in_call_report": "EASTERN KENTUCKY"
+ },
+ "failure": {
+  "credit_union": "Eastern Kentucky Federal Credit Union",
+  "charter": 19280,
+  "city": "Prestonsburg",
+  "state": "KY",
+  "closed": "2025-06-05",
+  "kind": "merger",
+  "slug": "eastern-kentucky-federal-credit-union",
+  "last_call_report": "2025-03",
+  "est_loss_m": 1.472,
+  "assets_m": null,
+  "cause": "Management didn't follow up on or know its loan book",
+  "source": "https://ncua.gov/files/oig/semiannual-report-congress-september-2025.pdf",
+  "source2": null,
+  "ncua_confirmed": true,
+  "acquirer": "Commonwealth Federal Credit Union"
+ },
+ "prior_period": "2020-03",
+ "prior_raw": {
+  "name": "EASTERN KENTUCKY",
+  "city": "Prestonsburg",
+  "state": "KY",
+  "cu_type": "1",
+  "tom_code": "23",
+  "limited_inc": "1",
+  "year_opened": "1969",
+  "ACCT_010": 6384717.0,
+  "ACCT_018": 5849224.0,
+  "ACCT_025B": 3954611.0,
+  "ACCT_041B": 216500.0,
+  "ACCT_719": 78496.0,
+  "ACCT_671": 103713.0,
+  "ACCT_300": 33123.0,
+  "ACCT_550": 0.0,
+  "ACCT_551": 4643.0,
+  "ACCT_083": 714.0,
+  "ACCT_860C": 0.0,
+  "ACCT_880": 0.0,
+  "ACCT_902": 586008.0,
+  "ACCT_068": 0.0,
+  "ACCT_703": 0.0,
+  "ACCT_400A": 0.0,
+  "ACCT_997": 530421.0,
+  "ACCT_998": 830.0,
+  "ACCT_115": 76815.0,
+  "ACCT_350": 22057.0,
+  "ACCT_117": 18723.0,
+  "ACCT_661A": -63355.0,
+  "ACCT_798A": 0.0,
+  "ACCT_730A": 61058.0,
+  "ACCT_730B": 1714298.0,
+  "ACCT_385": 1066245.0,
+  "ACCT_370": 1109552.0,
+  "ACCT_396": 0.0,
+  "ACCT_397": 1237707.0,
+  "ACCT_618A": 0.0,
+  "ACCT_619": 0.0,
+  "ACCT_009D2": 0.0,
+  "ACCT_397A": 0.0,
+  "ACCT_698A": 0.0,
+  "ACCT_703A": 0.0,
+  "ACCT_386A": 0.0,
+  "ACCT_386B": 0.0,
+  "ACCT_400T1": 0.0,
+  "ACCT_AS0048": 0.0,
+  "ACCT_IS0017": 0.0
+ },
+ "quarters": [
+  {
+   "quarter": "Q2 2020",
+   "period": "2020-06",
+   "prev_period": "2020-03",
+   "raw": {
+    "name": "EASTERN KENTUCKY",
+    "city": "Prestonsburg",
+    "state": "KY",
+    "cu_type": "1",
+    "tom_code": "23",
+    "limited_inc": "1",
+    "year_opened": "1969",
+    "ACCT_010": 6487560.0,
+    "ACCT_018": 5985971.0,
+    "ACCT_025B": 4011723.0,
+    "ACCT_041B": 158281.0,
+    "ACCT_719": 72751.0,
+    "ACCT_671": 207859.0,
+    "ACCT_300": 33376.0,
+    "ACCT_550": 9068.0,
+    "ACCT_551": 7712.0,
+    "ACCT_083": 752.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 811551.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 494342.0,
+    "ACCT_998": 761.0,
+    "ACCT_115": 156244.0,
+    "ACCT_350": 45007.0,
+    "ACCT_117": 30565.0,
+    "ACCT_661A": -99433.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 88894.0,
+    "ACCT_730B": 1724925.0,
+    "ACCT_385": 1075841.0,
+    "ACCT_370": 1139727.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 1248813.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 79429.0,
+    "ACCT_350": 22950.0,
+    "ACCT_117": 11842.0,
+    "ACCT_671": 104146.0,
+    "ACCT_661A": -36078.0,
+    "ACCT_300": 253.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 9068.0,
+    "ACCT_551": 3069.0
+   },
+   "metrics": {
+    "texas_ratio": 27.91,
+    "delinquent_m": 0.158,
+    "allowance_m": 0.073,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 45.96,
+    "delinquency_rate": 3.95,
+    "nim": 3.51,
+    "cost_of_funds": 1.55,
+    "asset_yield": 4.94,
+    "checking_share": 13.56,
+    "outside_share": 0.0,
+    "net_income_m": -0.036,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.104,
+    "net_worth_ratio": 7.62,
+    "net_worth_m": 0.494,
+    "assets_m": 6.488,
+    "loans_m": 4.012,
+    "shares_m": 5.986,
+    "cash_m": 1.814,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 752
+   }
+  },
+  {
+   "quarter": "Q3 2020",
+   "period": "2020-09",
+   "prev_period": "2020-06",
+   "raw": {
+    "name": "EASTERN KENTUCKY",
+    "city": "Prestonsburg",
+    "state": "KY",
+    "cu_type": "1",
+    "tom_code": "23",
+    "limited_inc": "1",
+    "year_opened": "1969",
+    "ACCT_010": 7078226.0,
+    "ACCT_018": 6594032.0,
+    "ACCT_025B": 4143309.0,
+    "ACCT_041B": 188131.0,
+    "ACCT_719": 70055.0,
+    "ACCT_671": 307164.0,
+    "ACCT_300": 27869.0,
+    "ACCT_550": 9068.0,
+    "ACCT_551": 10524.0,
+    "ACCT_083": 754.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 772696.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 477664.0,
+    "ACCT_998": 674.0,
+    "ACCT_115": 236541.0,
+    "ACCT_350": 69365.0,
+    "ACCT_117": 51745.0,
+    "ACCT_661A": -116112.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 177456.0,
+    "ACCT_730B": 2105595.0,
+    "ACCT_385": 1167007.0,
+    "ACCT_370": 1149954.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 1265979.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 80297.0,
+    "ACCT_350": 24358.0,
+    "ACCT_117": 21180.0,
+    "ACCT_671": 99305.0,
+    "ACCT_661A": -16679.0,
+    "ACCT_300": -5507.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 2812.0
+   },
+   "metrics": {
+    "texas_ratio": 34.35,
+    "delinquent_m": 0.188,
+    "allowance_m": 0.07,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 37.24,
+    "delinquency_rate": 4.54,
+    "nim": 3.3,
+    "cost_of_funds": 1.55,
+    "asset_yield": 4.74,
+    "checking_share": 11.72,
+    "outside_share": 0.0,
+    "net_income_m": -0.017,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.099,
+    "net_worth_ratio": 6.75,
+    "net_worth_m": 0.478,
+    "assets_m": 7.078,
+    "loans_m": 4.143,
+    "shares_m": 6.594,
+    "cash_m": 2.283,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 754
+   }
+  },
+  {
+   "quarter": "Q4 2020",
+   "period": "2020-12",
+   "prev_period": "2020-09",
+   "raw": {
+    "name": "EASTERN KENTUCKY",
+    "city": "Prestonsburg",
+    "state": "KY",
+    "cu_type": "1",
+    "tom_code": "23",
+    "limited_inc": "1",
+    "year_opened": "1969",
+    "ACCT_010": 7575298.0,
+    "ACCT_018": 7109709.0,
+    "ACCT_025B": 4133801.0,
+    "ACCT_041B": 143329.0,
+    "ACCT_719": 41258.0,
+    "ACCT_671": 401044.0,
+    "ACCT_300": 37907.0,
+    "ACCT_550": 55207.0,
+    "ACCT_551": 17627.0,
+    "ACCT_083": 754.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 1111197.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 457377.0,
+    "ACCT_998": 603.0,
+    "ACCT_115": 316513.0,
+    "ACCT_350": 91613.0,
+    "ACCT_117": 77652.0,
+    "ACCT_661A": -136399.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 388082.0,
+    "ACCT_730B": 2370170.0,
+    "ACCT_385": 1159705.0,
+    "ACCT_370": 1089772.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 1256603.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 79972.0,
+    "ACCT_350": 22248.0,
+    "ACCT_117": 25907.0,
+    "ACCT_671": 93880.0,
+    "ACCT_661A": -20287.0,
+    "ACCT_300": 10038.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 46139.0,
+    "ACCT_551": 7103.0
+   },
+   "metrics": {
+    "texas_ratio": 28.74,
+    "delinquent_m": 0.143,
+    "allowance_m": 0.041,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 28.79,
+    "delinquency_rate": 3.47,
+    "nim": 3.15,
+    "cost_of_funds": 1.3,
+    "asset_yield": 4.37,
+    "checking_share": 15.63,
+    "outside_share": 0.0,
+    "net_income_m": -0.02,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.094,
+    "net_worth_ratio": 6.04,
+    "net_worth_m": 0.457,
+    "assets_m": 7.575,
+    "loans_m": 4.134,
+    "shares_m": 7.11,
+    "cash_m": 2.758,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 754
+   }
+  },
+  {
+   "quarter": "Q1 2021",
+   "period": "2021-03",
+   "prev_period": "2020-12",
+   "raw": {
+    "name": "EASTERN KENTUCKY",
+    "city": "Prestonsburg",
+    "state": "KY",
+    "cu_type": "1",
+    "tom_code": "23",
+    "limited_inc": "1",
+    "year_opened": "1969",
+    "ACCT_010": 7833289.0,
+    "ACCT_018": 7413469.0,
+    "ACCT_025B": 4144571.0,
+    "ACCT_041B": 136928.0,
+    "ACCT_719": 78375.0,
+    "ACCT_671": 99070.0,
+    "ACCT_300": 31581.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 5536.0,
+    "ACCT_083": 778.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 1171967.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 412796.0,
+    "ACCT_998": 526.0,
+    "ACCT_115": 86496.0,
+    "ACCT_350": 21568.0,
+    "ACCT_117": 20450.0,
+    "ACCT_661A": -45273.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 259698.0,
+    "ACCT_730B": 2887326.0,
+    "ACCT_385": 1124994.0,
+    "ACCT_370": 1096884.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 1330427.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 86496.0,
+    "ACCT_350": 21568.0,
+    "ACCT_117": 20450.0,
+    "ACCT_671": 99070.0,
+    "ACCT_661A": -45273.0,
+    "ACCT_300": 31581.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 5536.0
+   },
+   "metrics": {
+    "texas_ratio": 27.88,
+    "delinquent_m": 0.137,
+    "allowance_m": 0.078,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 57.24,
+    "delinquency_rate": 3.3,
+    "nim": 3.37,
+    "cost_of_funds": 1.19,
+    "asset_yield": 4.49,
+    "checking_share": 15.81,
+    "outside_share": 0.0,
+    "net_income_m": -0.045,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.099,
+    "net_worth_ratio": 5.27,
+    "net_worth_m": 0.413,
+    "assets_m": 7.833,
+    "loans_m": 4.145,
+    "shares_m": 7.413,
+    "cash_m": 3.147,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 778
+   }
+  },
+  {
+   "quarter": "Q2 2021",
+   "period": "2021-06",
+   "prev_period": "2021-03",
+   "raw": {
+    "name": "EASTERN KENTUCKY",
+    "city": "Prestonsburg",
+    "state": "KY",
+    "cu_type": "1",
+    "tom_code": "23",
+    "limited_inc": "1",
+    "year_opened": "1969",
+    "ACCT_010": 7381320.0,
+    "ACCT_018": 7008011.0,
+    "ACCT_025B": 4168997.0,
+    "ACCT_041B": 66335.0,
+    "ACCT_719": 80683.0,
+    "ACCT_671": 189154.0,
+    "ACCT_300": 84862.0,
+    "ACCT_550": 54925.0,
+    "ACCT_551": 9489.0,
+    "ACCT_083": 774.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 1129711.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 236910.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 357042.0,
+    "ACCT_998": 483.7102,
+    "ACCT_115": 171176.0,
+    "ACCT_350": 40254.0,
+    "ACCT_117": 42167.0,
+    "ACCT_661A": -100927.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 79612.0,
+    "ACCT_730B": 2591452.0,
+    "ACCT_385": 1056023.0,
+    "ACCT_370": 1017144.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 1192139.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 236910.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 84680.0,
+    "ACCT_350": 18686.0,
+    "ACCT_117": 21717.0,
+    "ACCT_671": 90084.0,
+    "ACCT_661A": -55654.0,
+    "ACCT_300": 53281.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 54925.0,
+    "ACCT_551": 3953.0
+   },
+   "metrics": {
+    "texas_ratio": 15.15,
+    "delinquent_m": 0.066,
+    "allowance_m": 0.081,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 121.63,
+    "delinquency_rate": 1.59,
+    "nim": 3.47,
+    "cost_of_funds": 1.04,
+    "asset_yield": 4.45,
+    "checking_share": 16.12,
+    "outside_share": 0.0,
+    "net_income_m": -0.056,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.09,
+    "net_worth_ratio": 4.84,
+    "net_worth_m": 0.357,
+    "assets_m": 7.381,
+    "loans_m": 4.169,
+    "shares_m": 7.008,
+    "cash_m": 2.671,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 774
+   }
+  },
+  {
+   "quarter": "Q3 2021",
+   "period": "2021-09",
+   "prev_period": "2021-06",
+   "raw": {
+    "name": "EASTERN KENTUCKY",
+    "city": "Prestonsburg",
+    "state": "KY",
+    "cu_type": "1",
+    "tom_code": "23",
+    "limited_inc": "1",
+    "year_opened": "1969",
+    "ACCT_010": 7000543.0,
+    "ACCT_018": 6600075.0,
+    "ACCT_025B": 4194945.0,
+    "ACCT_041B": 103448.0,
+    "ACCT_719": 82691.0,
+    "ACCT_671": 263391.0,
+    "ACCT_300": 79491.0,
+    "ACCT_550": 54925.0,
+    "ACCT_551": 16867.0,
+    "ACCT_083": 792.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 1124863.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 257096.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 383403.0,
+    "ACCT_998": 547.6761,
+    "ACCT_115": 256565.0,
+    "ACCT_350": 55124.0,
+    "ACCT_117": 66775.0,
+    "ACCT_661A": -74666.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 181125.0,
+    "ACCT_730B": 2076308.0,
+    "ACCT_385": 1009900.0,
+    "ACCT_370": 1058039.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 1187954.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 257096.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 85389.0,
+    "ACCT_350": 14870.0,
+    "ACCT_117": 24608.0,
+    "ACCT_671": 74237.0,
+    "ACCT_661A": 26261.0,
+    "ACCT_300": -5371.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 7378.0
+   },
+   "metrics": {
+    "texas_ratio": 22.19,
+    "delinquent_m": 0.103,
+    "allowance_m": 0.083,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 79.93,
+    "delinquency_rate": 2.47,
+    "nim": 3.92,
+    "cost_of_funds": 0.87,
+    "asset_yield": 4.75,
+    "checking_share": 17.04,
+    "outside_share": 0.0,
+    "net_income_m": 0.026,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.074,
+    "net_worth_ratio": 5.48,
+    "net_worth_m": 0.383,
+    "assets_m": 7.001,
+    "loans_m": 4.195,
+    "shares_m": 6.6,
+    "cash_m": 2.257,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 792
+   }
+  },
+  {
+   "quarter": "Q4 2021",
+   "period": "2021-12",
+   "prev_period": "2021-09",
+   "raw": {
+    "name": "EASTERN KENTUCKY",
+    "city": "Prestonsburg",
+    "state": "KY",
+    "cu_type": "1",
+    "tom_code": "23",
+    "limited_inc": "1",
+    "year_opened": "1969",
+    "ACCT_010": 6273400.0,
+    "ACCT_018": 5829945.0,
+    "ACCT_025B": 4232098.0,
+    "ACCT_041B": 82903.0,
+    "ACCT_719": 56763.0,
+    "ACCT_671": 358164.0,
+    "ACCT_300": 72264.0,
+    "ACCT_550": 77093.0,
+    "ACCT_551": 17517.0,
+    "ACCT_083": 818.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 1251616.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 252961.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 425002.0,
+    "ACCT_998": 677.4668,
+    "ACCT_115": 351260.0,
+    "ACCT_350": 66790.0,
+    "ACCT_117": 112890.0,
+    "ACCT_661A": -33068.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 179368.0,
+    "ACCT_730B": 1301974.0,
+    "ACCT_385": 928446.0,
+    "ACCT_370": 1118565.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 1232065.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 252961.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 94695.0,
+    "ACCT_350": 11666.0,
+    "ACCT_117": 46115.0,
+    "ACCT_671": 94773.0,
+    "ACCT_661A": 41598.0,
+    "ACCT_300": -7227.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 22168.0,
+    "ACCT_551": 650.0
+   },
+   "metrics": {
+    "texas_ratio": 17.21,
+    "delinquent_m": 0.083,
+    "allowance_m": 0.057,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 68.47,
+    "delinquency_rate": 1.96,
+    "nim": 5.0,
+    "cost_of_funds": 0.75,
+    "asset_yield": 5.71,
+    "checking_share": 21.47,
+    "outside_share": 0.0,
+    "net_income_m": 0.042,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.095,
+    "net_worth_ratio": 6.77,
+    "net_worth_m": 0.425,
+    "assets_m": 6.273,
+    "loans_m": 4.232,
+    "shares_m": 5.83,
+    "cash_m": 1.481,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 818
+   }
+  },
+  {
+   "quarter": "Q1 2022",
+   "period": "2022-03",
+   "prev_period": "2021-12",
+   "raw": {
+    "name": "EASTERN KENTUCKY",
+    "city": "Prestonsburg",
+    "state": "KY",
+    "cu_type": "1",
+    "tom_code": "23",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1969",
+    "ACCT_010": 6365039.0,
+    "ACCT_018": 5898764.0,
+    "ACCT_025B": 4538632.0,
+    "ACCT_041B": 157729.0,
+    "ACCT_719": 75221.0,
+    "ACCT_671": 91361.0,
+    "ACCT_300": 19146.0,
+    "ACCT_550": 7542.0,
+    "ACCT_551": 8434.0,
+    "ACCT_083": 804.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 1495960.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 440732.0,
+    "ACCT_998": 692.0,
+    "ACCT_115": 87466.0,
+    "ACCT_350": 7636.0,
+    "ACCT_117": 46410.0,
+    "ACCT_661A": 15733.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 201333.0,
+    "ACCT_730B": 1068600.0,
+    "ACCT_385": 965907.0,
+    "ACCT_370": 1225566.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 1278380.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 284426.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1269933.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 87466.0,
+    "ACCT_350": 7636.0,
+    "ACCT_117": 46410.0,
+    "ACCT_671": 91361.0,
+    "ACCT_661A": 15733.0,
+    "ACCT_300": 19146.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 7542.0,
+    "ACCT_551": 8434.0
+   },
+   "metrics": {
+    "texas_ratio": 30.57,
+    "delinquent_m": 0.158,
+    "allowance_m": 0.075,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 47.69,
+    "delinquency_rate": 3.48,
+    "nim": 5.05,
+    "cost_of_funds": 0.52,
+    "asset_yield": 5.54,
+    "checking_share": 25.36,
+    "outside_share": 0.0,
+    "net_income_m": 0.016,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.091,
+    "net_worth_ratio": 6.92,
+    "net_worth_m": 0.441,
+    "assets_m": 6.365,
+    "loans_m": 4.539,
+    "shares_m": 5.899,
+    "cash_m": 1.27,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 804
+   }
+  },
+  {
+   "quarter": "Q2 2022",
+   "period": "2022-06",
+   "prev_period": "2022-03",
+   "raw": {
+    "name": "EASTERN KENTUCKY",
+    "city": "Prestonsburg",
+    "state": "KY",
+    "cu_type": "1",
+    "tom_code": "23",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1969",
+    "ACCT_010": 6216994.0,
+    "ACCT_018": 5741728.0,
+    "ACCT_025B": 4382937.0,
+    "ACCT_041B": 69550.0,
+    "ACCT_719": 52786.0,
+    "ACCT_671": 173847.0,
+    "ACCT_300": 25299.0,
+    "ACCT_550": 55611.0,
+    "ACCT_551": 15881.0,
+    "ACCT_083": 815.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 1262047.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 464996.0,
+    "ACCT_998": 748.0,
+    "ACCT_115": 178529.0,
+    "ACCT_350": 13004.0,
+    "ACCT_117": 73615.0,
+    "ACCT_661A": 39994.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 411188.0,
+    "ACCT_730B": 968636.0,
+    "ACCT_385": 919812.0,
+    "ACCT_370": 1138938.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 1261298.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 273528.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1379824.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 91063.0,
+    "ACCT_350": 5368.0,
+    "ACCT_117": 27205.0,
+    "ACCT_671": 82486.0,
+    "ACCT_661A": 24261.0,
+    "ACCT_300": 6153.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 48069.0,
+    "ACCT_551": 7447.0
+   },
+   "metrics": {
+    "texas_ratio": 13.43,
+    "delinquent_m": 0.07,
+    "allowance_m": 0.053,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 75.9,
+    "delinquency_rate": 1.59,
+    "nim": 5.45,
+    "cost_of_funds": 0.37,
+    "asset_yield": 5.79,
+    "checking_share": 21.98,
+    "outside_share": 0.0,
+    "net_income_m": 0.024,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.082,
+    "net_worth_ratio": 7.48,
+    "net_worth_m": 0.465,
+    "assets_m": 6.217,
+    "loans_m": 4.383,
+    "shares_m": 5.742,
+    "cash_m": 1.38,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 815
+   }
+  },
+  {
+   "quarter": "Q3 2022",
+   "period": "2022-09",
+   "prev_period": "2022-06",
+   "raw": {
+    "name": "EASTERN KENTUCKY",
+    "city": "Prestonsburg",
+    "state": "KY",
+    "cu_type": "1",
+    "tom_code": "23",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1969",
+    "ACCT_010": 6229498.0,
+    "ACCT_018": 5734196.0,
+    "ACCT_025B": 4395223.0,
+    "ACCT_041B": 90435.0,
+    "ACCT_719": 51185.0,
+    "ACCT_671": 273490.0,
+    "ACCT_300": 26953.0,
+    "ACCT_550": 44868.0,
+    "ACCT_551": 26872.0,
+    "ACCT_083": 806.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 1313188.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 482988.0,
+    "ACCT_998": 775.0,
+    "ACCT_115": 271254.0,
+    "ACCT_350": 23246.0,
+    "ACCT_117": 110928.0,
+    "ACCT_661A": 58493.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 326114.0,
+    "ACCT_730B": 1043741.0,
+    "ACCT_385": 865065.0,
+    "ACCT_370": 1213877.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 1243109.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 270396.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1544855.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 92725.0,
+    "ACCT_350": 10242.0,
+    "ACCT_117": 37313.0,
+    "ACCT_671": 99643.0,
+    "ACCT_661A": 18499.0,
+    "ACCT_300": 1654.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": -10743.0,
+    "ACCT_551": 10991.0
+   },
+   "metrics": {
+    "texas_ratio": 16.93,
+    "delinquent_m": 0.09,
+    "allowance_m": 0.051,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 56.6,
+    "delinquency_rate": 2.06,
+    "nim": 5.3,
+    "cost_of_funds": 0.71,
+    "asset_yield": 5.96,
+    "checking_share": 22.9,
+    "outside_share": 0.0,
+    "net_income_m": 0.018,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.1,
+    "net_worth_ratio": 7.75,
+    "net_worth_m": 0.483,
+    "assets_m": 6.229,
+    "loans_m": 4.395,
+    "shares_m": 5.734,
+    "cash_m": 1.545,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 806
+   }
+  },
+  {
+   "quarter": "Q4 2022",
+   "period": "2022-12",
+   "prev_period": "2022-09",
+   "raw": {
+    "name": "EASTERN KENTUCKY",
+    "city": "Prestonsburg",
+    "state": "KY",
+    "cu_type": "1",
+    "tom_code": "23",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1969",
+    "ACCT_010": 7046463.0,
+    "ACCT_018": 6538916.0,
+    "ACCT_025B": 4685495.0,
+    "ACCT_041B": 81980.0,
+    "ACCT_719": 48745.0,
+    "ACCT_671": 382179.0,
+    "ACCT_300": 17872.0,
+    "ACCT_550": 44868.0,
+    "ACCT_551": 32451.0,
+    "ACCT_083": 823.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 1292065.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 497906.0,
+    "ACCT_998": 707.0,
+    "ACCT_115": 362989.0,
+    "ACCT_350": 36627.0,
+    "ACCT_117": 147099.0,
+    "ACCT_661A": 73410.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 535085.0,
+    "ACCT_730B": 1352238.0,
+    "ACCT_385": 985400.0,
+    "ACCT_370": 1273124.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 1282829.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 267597.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 2062323.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 91735.0,
+    "ACCT_350": 13381.0,
+    "ACCT_117": 36171.0,
+    "ACCT_671": 108689.0,
+    "ACCT_661A": 14917.0,
+    "ACCT_300": -9081.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 5579.0
+   },
+   "metrics": {
+    "texas_ratio": 15.0,
+    "delinquent_m": 0.082,
+    "allowance_m": 0.049,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 59.46,
+    "delinquency_rate": 1.75,
+    "nim": 4.72,
+    "cost_of_funds": 0.87,
+    "asset_yield": 5.53,
+    "checking_share": 19.76,
+    "outside_share": 0.0,
+    "net_income_m": 0.015,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.109,
+    "net_worth_ratio": 7.07,
+    "net_worth_m": 0.498,
+    "assets_m": 7.046,
+    "loans_m": 4.685,
+    "shares_m": 6.539,
+    "cash_m": 2.062,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 823
+   }
+  },
+  {
+   "quarter": "Q1 2023",
+   "period": "2023-03",
+   "prev_period": "2022-12",
+   "raw": {
+    "name": "EASTERN KENTUCKY",
+    "city": "Prestonsburg",
+    "state": "KY",
+    "cu_type": "1",
+    "tom_code": "23",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1969",
+    "ACCT_010": 6317312.0,
+    "ACCT_018": 5842792.0,
+    "ACCT_025B": 4743306.0,
+    "ACCT_041B": 51062.0,
+    "ACCT_719": 61707.0,
+    "ACCT_671": 81382.0,
+    "ACCT_300": 62987.0,
+    "ACCT_550": 54002.0,
+    "ACCT_551": 3978.0,
+    "ACCT_083": 805.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 1334502.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 468175.0,
+    "ACCT_998": 741.0,
+    "ACCT_115": 101218.0,
+    "ACCT_350": 19720.0,
+    "ACCT_117": 32646.0,
+    "ACCT_661A": -30225.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 122820.0,
+    "ACCT_730B": 733466.0,
+    "ACCT_385": 1065179.0,
+    "ACCT_370": 1357895.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 1216250.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 254147.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1282356.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 101218.0,
+    "ACCT_350": 19720.0,
+    "ACCT_117": 32646.0,
+    "ACCT_671": 81382.0,
+    "ACCT_661A": -30225.0,
+    "ACCT_300": 62987.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 54002.0,
+    "ACCT_551": 3978.0
+   },
+   "metrics": {
+    "texas_ratio": 9.64,
+    "delinquent_m": 0.051,
+    "allowance_m": 0.062,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 120.85,
+    "delinquency_rate": 1.08,
+    "nim": 4.88,
+    "cost_of_funds": 1.27,
+    "asset_yield": 6.06,
+    "checking_share": 22.84,
+    "outside_share": 0.0,
+    "net_income_m": -0.03,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.081,
+    "net_worth_ratio": 7.41,
+    "net_worth_m": 0.468,
+    "assets_m": 6.317,
+    "loans_m": 4.743,
+    "shares_m": 5.843,
+    "cash_m": 1.282,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 805
+   }
+  },
+  {
+   "quarter": "Q2 2023",
+   "period": "2023-06",
+   "prev_period": "2023-03",
+   "raw": {
+    "name": "EASTERN KENTUCKY",
+    "city": "Prestonsburg",
+    "state": "KY",
+    "cu_type": "1",
+    "tom_code": "23",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1969",
+    "ACCT_010": 6325706.0,
+    "ACCT_018": 5845185.0,
+    "ACCT_025B": 4872197.0,
+    "ACCT_041B": 58975.0,
+    "ACCT_719": 34496.0,
+    "ACCT_671": 180446.0,
+    "ACCT_300": 99716.0,
+    "ACCT_550": 101958.0,
+    "ACCT_551": 1527.0,
+    "ACCT_083": 801.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 1287484.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 443674.0,
+    "ACCT_998": 701.0,
+    "ACCT_115": 200528.0,
+    "ACCT_350": 42275.0,
+    "ACCT_117": 67677.0,
+    "ACCT_661A": -54232.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 31200.0,
+    "ACCT_730B": 737293.0,
+    "ACCT_385": 1203774.0,
+    "ACCT_370": 1274383.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 1260453.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 250958.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1193493.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 99310.0,
+    "ACCT_350": 22555.0,
+    "ACCT_117": 35031.0,
+    "ACCT_671": 99064.0,
+    "ACCT_661A": -24007.0,
+    "ACCT_300": 36729.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 47956.0,
+    "ACCT_551": -2451.0
+   },
+   "metrics": {
+    "texas_ratio": 12.33,
+    "delinquent_m": 0.059,
+    "allowance_m": 0.034,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 58.49,
+    "delinquency_rate": 1.21,
+    "nim": 4.86,
+    "cost_of_funds": 1.54,
+    "asset_yield": 6.28,
+    "checking_share": 22.03,
+    "outside_share": 0.0,
+    "net_income_m": -0.024,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.099,
+    "net_worth_ratio": 7.01,
+    "net_worth_m": 0.444,
+    "assets_m": 6.326,
+    "loans_m": 4.872,
+    "shares_m": 5.845,
+    "cash_m": 1.193,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 801
+   }
+  },
+  {
+   "quarter": "Q3 2023",
+   "period": "2023-09",
+   "prev_period": "2023-06",
+   "raw": {
+    "name": "EASTERN KENTUCKY",
+    "city": "Prestonsburg",
+    "state": "KY",
+    "cu_type": "1",
+    "tom_code": "23",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1969",
+    "ACCT_010": 6288869.0,
+    "ACCT_018": 5824719.0,
+    "ACCT_025B": 4689857.0,
+    "ACCT_041B": 155590.0,
+    "ACCT_719": 74912.0,
+    "ACCT_671": 260873.0,
+    "ACCT_300": 112023.0,
+    "ACCT_550": 117778.0,
+    "ACCT_551": 24643.0,
+    "ACCT_083": 797.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 1208151.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 462769.0,
+    "ACCT_998": 736.0,
+    "ACCT_115": 299776.0,
+    "ACCT_350": 64057.0,
+    "ACCT_117": 102175.0,
+    "ACCT_661A": -35002.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 83615.0,
+    "ACCT_730B": 818488.0,
+    "ACCT_385": 1119400.0,
+    "ACCT_370": 1255366.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 1213393.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 247531.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1327103.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 99248.0,
+    "ACCT_350": 21782.0,
+    "ACCT_117": 34498.0,
+    "ACCT_671": 80427.0,
+    "ACCT_661A": 19230.0,
+    "ACCT_300": 12307.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 15820.0,
+    "ACCT_551": 23116.0
+   },
+   "metrics": {
+    "texas_ratio": 28.94,
+    "delinquent_m": 0.156,
+    "allowance_m": 0.075,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 48.15,
+    "delinquency_rate": 3.32,
+    "nim": 4.91,
+    "cost_of_funds": 1.49,
+    "asset_yield": 6.29,
+    "checking_share": 20.74,
+    "outside_share": 0.0,
+    "net_income_m": 0.019,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.08,
+    "net_worth_ratio": 7.36,
+    "net_worth_m": 0.463,
+    "assets_m": 6.289,
+    "loans_m": 4.69,
+    "shares_m": 5.825,
+    "cash_m": 1.327,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 797
+   }
+  },
+  {
+   "quarter": "Q4 2023",
+   "period": "2023-12",
+   "prev_period": "2023-09",
+   "raw": {
+    "name": "EASTERN KENTUCKY",
+    "city": "Prestonsburg",
+    "state": "KY",
+    "cu_type": "1",
+    "tom_code": "23",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1969",
+    "ACCT_010": 6452518.0,
+    "ACCT_018": 5989037.0,
+    "ACCT_025B": 4558035.0,
+    "ACCT_041B": 290153.0,
+    "ACCT_719": 61832.0,
+    "ACCT_671": 353627.0,
+    "ACCT_300": 123162.0,
+    "ACCT_550": 143804.0,
+    "ACCT_551": 26430.0,
+    "ACCT_083": 1331.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 1136047.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 460796.0,
+    "ACCT_998": 714.0,
+    "ACCT_115": 391608.0,
+    "ACCT_350": 89272.0,
+    "ACCT_117": 137344.0,
+    "ACCT_661A": -37109.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 30061.0,
+    "ACCT_730B": 1143975.0,
+    "ACCT_385": 1033839.0,
+    "ACCT_370": 1235134.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 1199531.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 244287.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1599036.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 91832.0,
+    "ACCT_350": 25215.0,
+    "ACCT_117": 35169.0,
+    "ACCT_671": 92754.0,
+    "ACCT_661A": -2107.0,
+    "ACCT_300": 11139.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 26026.0,
+    "ACCT_551": 1787.0
+   },
+   "metrics": {
+    "texas_ratio": 55.52,
+    "delinquent_m": 0.29,
+    "allowance_m": 0.062,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 21.31,
+    "delinquency_rate": 6.37,
+    "nim": 4.18,
+    "cost_of_funds": 1.71,
+    "asset_yield": 5.77,
+    "checking_share": 18.97,
+    "outside_share": 0.0,
+    "net_income_m": -0.002,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.093,
+    "net_worth_ratio": 7.14,
+    "net_worth_m": 0.461,
+    "assets_m": 6.453,
+    "loans_m": 4.558,
+    "shares_m": 5.989,
+    "cash_m": 1.599,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1331
+   }
+  },
+  {
+   "quarter": "Q1 2024",
+   "period": "2024-03",
+   "prev_period": "2023-12",
+   "raw": {
+    "name": "EASTERN KENTUCKY",
+    "city": "Prestonsburg",
+    "state": "KY",
+    "cu_type": "1",
+    "tom_code": "23",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1969",
+    "ACCT_010": 7070841.0,
+    "ACCT_018": 6313088.0,
+    "ACCT_025B": 4374749.0,
+    "ACCT_041B": 183516.0,
+    "ACCT_719": 52987.0,
+    "ACCT_671": 88121.0,
+    "ACCT_300": 18175.0,
+    "ACCT_550": 52290.0,
+    "ACCT_551": 24366.0,
+    "ACCT_083": 799.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 1291511.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 460797.0,
+    "ACCT_998": 652.0,
+    "ACCT_115": 103223.0,
+    "ACCT_350": 27454.0,
+    "ACCT_117": 30527.0,
+    "ACCT_661A": 0.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 8222.0,
+    "ACCT_730B": 1870095.0,
+    "ACCT_385": 955509.0,
+    "ACCT_370": 1232668.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 1142831.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 217311.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 2403317.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 103223.0,
+    "ACCT_350": 27454.0,
+    "ACCT_117": 30527.0,
+    "ACCT_671": 88121.0,
+    "ACCT_661A": 0.0,
+    "ACCT_300": 18175.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 52290.0,
+    "ACCT_551": 24366.0
+   },
+   "metrics": {
+    "texas_ratio": 35.72,
+    "delinquent_m": 0.184,
+    "allowance_m": 0.053,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 28.87,
+    "delinquency_rate": 4.19,
+    "nim": 4.48,
+    "cost_of_funds": 1.79,
+    "asset_yield": 6.11,
+    "checking_share": 20.46,
+    "outside_share": 0.0,
+    "net_income_m": 0.0,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.088,
+    "net_worth_ratio": 6.52,
+    "net_worth_m": 0.461,
+    "assets_m": 7.071,
+    "loans_m": 4.375,
+    "shares_m": 6.313,
+    "cash_m": 2.403,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 799
+   }
+  },
+  {
+   "quarter": "Q2 2024",
+   "period": "2024-06",
+   "prev_period": "2024-03",
+   "raw": {
+    "name": "EASTERN KENTUCKY",
+    "city": "Prestonsburg",
+    "state": "KY",
+    "cu_type": "1",
+    "tom_code": "23",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1969",
+    "ACCT_010": 6482521.0,
+    "ACCT_018": 5818977.0,
+    "ACCT_025B": 4288874.0,
+    "ACCT_041B": 158369.0,
+    "ACCT_719": 99674.0,
+    "ACCT_671": 184601.0,
+    "ACCT_300": 128351.0,
+    "ACCT_550": 115170.0,
+    "ACCT_551": 63354.0,
+    "ACCT_083": 801.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 1231996.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 364752.0,
+    "ACCT_998": 563.0,
+    "ACCT_115": 206124.0,
+    "ACCT_350": 53997.0,
+    "ACCT_117": 64781.0,
+    "ACCT_661A": -96044.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 0.0,
+    "ACCT_730B": 1437726.0,
+    "ACCT_385": 959883.0,
+    "ACCT_370": 1200805.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 1150291.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 214491.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1962726.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 102901.0,
+    "ACCT_350": 26543.0,
+    "ACCT_117": 34254.0,
+    "ACCT_671": 96480.0,
+    "ACCT_661A": -96044.0,
+    "ACCT_300": 110176.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 62880.0,
+    "ACCT_551": 38988.0
+   },
+   "metrics": {
+    "texas_ratio": 34.1,
+    "delinquent_m": 0.158,
+    "allowance_m": 0.1,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 62.94,
+    "delinquency_rate": 3.69,
+    "nim": 4.51,
+    "cost_of_funds": 1.75,
+    "asset_yield": 6.07,
+    "checking_share": 21.17,
+    "outside_share": 0.0,
+    "net_income_m": -0.096,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.096,
+    "net_worth_ratio": 5.63,
+    "net_worth_m": 0.365,
+    "assets_m": 6.483,
+    "loans_m": 4.289,
+    "shares_m": 5.819,
+    "cash_m": 1.963,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 801
+   }
+  },
+  {
+   "quarter": "Q3 2024",
+   "period": "2024-09",
+   "prev_period": "2024-06",
+   "raw": {
+    "name": "EASTERN KENTUCKY",
+    "city": "Prestonsburg",
+    "state": "KY",
+    "cu_type": "1",
+    "tom_code": "23",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1969",
+    "ACCT_010": 5545957.0,
+    "ACCT_018": 5202178.0,
+    "ACCT_025B": 4049456.0,
+    "ACCT_041B": 184406.0,
+    "ACCT_719": 100935.0,
+    "ACCT_671": 298028.0,
+    "ACCT_300": 124379.0,
+    "ACCT_550": 127926.0,
+    "ACCT_551": 44502.0,
+    "ACCT_083": 783.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 1198239.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 356610.0,
+    "ACCT_998": 643.0,
+    "ACCT_115": 304133.0,
+    "ACCT_350": 76249.0,
+    "ACCT_117": 89832.0,
+    "ACCT_661A": -104691.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 49546.0,
+    "ACCT_730B": 844946.0,
+    "ACCT_385": 933736.0,
+    "ACCT_370": 1126260.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 1122016.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 211529.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1244492.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 98009.0,
+    "ACCT_350": 22252.0,
+    "ACCT_117": 25051.0,
+    "ACCT_671": 113427.0,
+    "ACCT_661A": -8647.0,
+    "ACCT_300": -3972.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 12756.0,
+    "ACCT_551": -18852.0
+   },
+   "metrics": {
+    "texas_ratio": 40.3,
+    "delinquent_m": 0.184,
+    "allowance_m": 0.101,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 54.74,
+    "delinquency_rate": 4.55,
+    "nim": 5.04,
+    "cost_of_funds": 1.62,
+    "asset_yield": 6.52,
+    "checking_share": 23.03,
+    "outside_share": 0.0,
+    "net_income_m": -0.009,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.113,
+    "net_worth_ratio": 6.43,
+    "net_worth_m": 0.357,
+    "assets_m": 5.546,
+    "loans_m": 4.049,
+    "shares_m": 5.202,
+    "cash_m": 1.244,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 783
+   }
+  },
+  {
+   "quarter": "Q4 2024",
+   "period": "2024-12",
+   "prev_period": "2024-09",
+   "raw": {
+    "ACCT_AS0009": 1224844.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_703A": 206275.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_997": 242597.0,
+    "ACCT_998": 469.0,
+    "ACCT_115": 390924.0,
+    "ACCT_350": 96893.0,
+    "ACCT_117": 121970.0,
+    "ACCT_661A": -216588.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 49712.0,
+    "ACCT_730B": 825132.0,
+    "ACCT_385": 837353.0,
+    "ACCT_370": 1053062.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 1050443.0,
+    "ACCT_618A": 0.0,
+    "ACCT_010": 5176724.0,
+    "ACCT_018": 4953500.0,
+    "ACCT_025B": 3743007.0,
+    "ACCT_041B": 206381.0,
+    "ACCT_719": 146010.0,
+    "ACCT_671": 384155.0,
+    "ACCT_300": 248434.0,
+    "ACCT_550": 208993.0,
+    "ACCT_551": 52496.0,
+    "ACCT_083": 790.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 1050005.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "name": "EASTERN KENTUCKY",
+    "city": "Prestonsburg",
+    "state": "KY",
+    "cu_type": "1",
+    "tom_code": "23",
+    "limited_inc": "1",
+    "ismdi": "False",
+    "year_opened": "1969"
+   },
+   "flows": {
+    "ACCT_115": 86791.0,
+    "ACCT_350": 20644.0,
+    "ACCT_117": 32138.0,
+    "ACCT_671": 86127.0,
+    "ACCT_661A": -111897.0,
+    "ACCT_300": 124055.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 81067.0,
+    "ACCT_551": 7994.0
+   },
+   "metrics": {
+    "texas_ratio": 53.11,
+    "delinquent_m": 0.206,
+    "allowance_m": 0.146,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 70.75,
+    "delinquency_rate": 5.51,
+    "nim": 4.94,
+    "cost_of_funds": 1.63,
+    "asset_yield": 6.48,
+    "checking_share": 21.2,
+    "outside_share": 0.0,
+    "net_income_m": -0.112,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.086,
+    "net_worth_ratio": 4.69,
+    "net_worth_m": 0.243,
+    "assets_m": 5.177,
+    "loans_m": 3.743,
+    "shares_m": 4.954,
+    "cash_m": 1.225,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 790
+   }
+  },
+  {
+   "quarter": "Q1 2025",
+   "period": "2025-03",
+   "prev_period": "2024-12",
+   "raw": {
+    "name": "EASTERN KENTUCKY",
+    "city": "Prestonsburg",
+    "state": "KY",
+    "cu_type": "1",
+    "tom_code": "23",
+    "limited_inc": "1",
+    "ismdi": "False",
+    "year_opened": "1969",
+    "ACCT_010": 5298110.0,
+    "ACCT_018": 5294825.0,
+    "ACCT_025B": 3691732.0,
+    "ACCT_041B": 115504.0,
+    "ACCT_719": 149097.0,
+    "ACCT_671": 339878.0,
+    "ACCT_300": 32269.0,
+    "ACCT_550": 71754.0,
+    "ACCT_551": 44481.0,
+    "ACCT_083": 801.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 1242096.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": -38545.0,
+    "ACCT_998": -73.0,
+    "ACCT_115": 84725.0,
+    "ACCT_350": 20946.0,
+    "ACCT_117": 49373.0,
+    "ACCT_661A": -258995.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 142585.0,
+    "ACCT_730B": 980124.0,
+    "ACCT_385": 824994.0,
+    "ACCT_370": 1056010.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 1017298.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 205405.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1472709.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 84725.0,
+    "ACCT_350": 20946.0,
+    "ACCT_117": 49373.0,
+    "ACCT_671": 339878.0,
+    "ACCT_661A": -258995.0,
+    "ACCT_300": 32269.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 71754.0,
+    "ACCT_551": 44481.0
+   },
+   "metrics": {
+    "texas_ratio": 104.48,
+    "delinquent_m": 0.116,
+    "allowance_m": 0.149,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 129.08,
+    "delinquency_rate": 3.13,
+    "nim": 4.87,
+    "cost_of_funds": 1.64,
+    "asset_yield": 6.47,
+    "checking_share": 23.46,
+    "outside_share": 0.0,
+    "net_income_m": -0.259,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.34,
+    "net_worth_ratio": -0.73,
+    "net_worth_m": -0.039,
+    "assets_m": 5.298,
+    "loans_m": 3.692,
+    "shares_m": 5.295,
+    "cash_m": 1.473,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 801
+   }
+  }
+ ],
+ "series": {
+  "texas_ratio": [
+   {
+    "quarter": "Q2 2020",
+    "value": 27.91
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 34.35
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 28.74
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 27.88
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 15.15
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 22.19
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 17.21
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 30.57
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 13.43
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 16.93
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 15.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 9.64
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 12.33
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 28.94
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 55.52
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 35.72
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 34.1
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 40.3
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 53.11
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 104.48
+   }
+  ],
+  "delinquent_m": [
+   {
+    "quarter": "Q2 2020",
+    "value": 0.158
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 0.188
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.143
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.137
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.066
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.103
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.083
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.158
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.07
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.09
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.082
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.051
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.059
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.156
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.29
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.184
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.158
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.184
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.206
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.116
+   }
+  ],
+  "allowance_m": [
+   {
+    "quarter": "Q2 2020",
+    "value": 0.073
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 0.07
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.041
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.078
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.081
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.083
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.057
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.075
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.053
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.051
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.049
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.062
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.034
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.075
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.062
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.053
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.1
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.101
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.146
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.149
+   }
+  ],
+  "intangibles_m": [
+   {
+    "quarter": "Q2 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   }
+  ],
+  "reserve_coverage": [
+   {
+    "quarter": "Q2 2020",
+    "value": 45.96
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 37.24
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 28.79
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 57.24
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 121.63
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 79.93
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 68.47
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 47.69
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 75.9
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 56.6
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 59.46
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 120.85
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 58.49
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 48.15
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 21.31
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 28.87
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 62.94
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 54.74
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 70.75
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 129.08
+   }
+  ],
+  "delinquency_rate": [
+   {
+    "quarter": "Q2 2020",
+    "value": 3.95
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 4.54
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 3.47
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 3.3
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 1.59
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 2.47
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 1.96
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 3.48
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 1.59
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 2.06
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 1.75
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 1.08
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 1.21
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 3.32
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 6.37
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 4.19
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 3.69
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 4.55
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 5.51
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 3.13
+   }
+  ],
+  "nim": [
+   {
+    "quarter": "Q2 2020",
+    "value": 3.51
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 3.3
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 3.15
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 3.37
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 3.47
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 3.92
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 5.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 5.05
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 5.45
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 5.3
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 4.72
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 4.88
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 4.86
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 4.91
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 4.18
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 4.48
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 4.51
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 5.04
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 4.94
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 4.87
+   }
+  ],
+  "cost_of_funds": [
+   {
+    "quarter": "Q2 2020",
+    "value": 1.55
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 1.55
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 1.3
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 1.19
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 1.04
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.87
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.75
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.52
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.37
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.71
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.87
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 1.27
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 1.54
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 1.49
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 1.71
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 1.79
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 1.75
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 1.62
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 1.63
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 1.64
+   }
+  ],
+  "asset_yield": [
+   {
+    "quarter": "Q2 2020",
+    "value": 4.94
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 4.74
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 4.37
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 4.49
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 4.45
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 4.75
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 5.71
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 5.54
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 5.79
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 5.96
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 5.53
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 6.06
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 6.28
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 6.29
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 5.77
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 6.11
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 6.07
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 6.52
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 6.48
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 6.47
+   }
+  ],
+  "checking_share": [
+   {
+    "quarter": "Q2 2020",
+    "value": 13.56
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 11.72
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 15.63
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 15.81
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 16.12
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 17.04
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 21.47
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 25.36
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 21.98
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 22.9
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 19.76
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 22.84
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 22.03
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 20.74
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 18.97
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 20.46
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 21.17
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 23.03
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 21.2
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 23.46
+   }
+  ],
+  "outside_share": [
+   {
+    "quarter": "Q2 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   }
+  ],
+  "net_income_m": [
+   {
+    "quarter": "Q2 2020",
+    "value": -0.036
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": -0.017
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": -0.02
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": -0.045
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": -0.056
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.026
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.042
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.016
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.024
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.018
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.015
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": -0.03
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": -0.024
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.019
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": -0.002
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": -0.096
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": -0.009
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": -0.112
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": -0.259
+   }
+  ],
+  "provision_m": [
+   {
+    "quarter": "Q2 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   }
+  ],
+  "noninterest_expense_m": [
+   {
+    "quarter": "Q2 2020",
+    "value": 0.104
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 0.099
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.094
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.099
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.09
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.074
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.095
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.091
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.082
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.1
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.109
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.081
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.099
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.08
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.093
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.088
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.096
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.113
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.086
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.34
+   }
+  ],
+  "net_worth_ratio": [
+   {
+    "quarter": "Q2 2020",
+    "value": 7.62
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 6.75
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 6.04
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 5.27
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 4.84
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 5.48
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 6.77
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 6.92
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 7.48
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 7.75
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 7.07
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 7.41
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 7.01
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 7.36
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 7.14
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 6.52
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 5.63
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 6.43
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 4.69
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": -0.73
+   }
+  ],
+  "net_worth_m": [
+   {
+    "quarter": "Q2 2020",
+    "value": 0.494
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 0.478
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.457
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.413
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.357
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.383
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.425
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.441
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.465
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.483
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.498
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.468
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.444
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.463
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.461
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.461
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.365
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.357
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.243
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": -0.039
+   }
+  ],
+  "assets_m": [
+   {
+    "quarter": "Q2 2020",
+    "value": 6.488
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 7.078
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 7.575
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 7.833
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 7.381
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 7.001
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 6.273
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 6.365
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 6.217
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 6.229
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 7.046
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 6.317
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 6.326
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 6.289
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 6.453
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 7.071
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 6.483
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 5.546
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 5.177
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 5.298
+   }
+  ],
+  "loans_m": [
+   {
+    "quarter": "Q2 2020",
+    "value": 4.012
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 4.143
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 4.134
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 4.145
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 4.169
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 4.195
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 4.232
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 4.539
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 4.383
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 4.395
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 4.685
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 4.743
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 4.872
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 4.69
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 4.558
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 4.375
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 4.289
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 4.049
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 3.743
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 3.692
+   }
+  ],
+  "shares_m": [
+   {
+    "quarter": "Q2 2020",
+    "value": 5.986
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 6.594
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 7.11
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 7.413
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 7.008
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 6.6
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 5.83
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 5.899
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 5.742
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 5.734
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 6.539
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 5.843
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 5.845
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 5.825
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 5.989
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 6.313
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 5.819
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 5.202
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 4.954
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 5.295
+   }
+  ],
+  "cash_m": [
+   {
+    "quarter": "Q2 2020",
+    "value": 1.814
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 2.283
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 2.758
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 3.147
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 2.671
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 2.257
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 1.481
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 1.27
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 1.38
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 1.545
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 2.062
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 1.282
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 1.193
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 1.327
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 1.599
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 2.403
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 1.963
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 1.244
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 1.225
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 1.473
+   }
+  ],
+  "nonmember_m": [
+   {
+    "quarter": "Q2 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   }
+  ],
+  "borrowings_m": [
+   {
+    "quarter": "Q2 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   }
+  ],
+  "members": [
+   {
+    "quarter": "Q2 2020",
+    "value": 752
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 754
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 754
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 778
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 774
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 792
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 818
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 804
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 815
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 806
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 823
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 805
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 801
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 797
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 1331
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 799
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 801
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 783
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 790
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 801
+   }
+  ]
+ },
+ "facts": {
+  "first_quarter": "Q2 2020",
+  "last_quarter": "Q1 2025",
+  "n_quarters": 20,
+  "texas_first": 27.91,
+  "texas_last": 104.48,
+  "delinquent_first_m": 0.158,
+  "delinquent_last_m": 0.116,
+  "allowance_first_m": 0.073,
+  "allowance_last_m": 0.149,
+  "coverage_first": 45.96,
+  "coverage_last": 129.08,
+  "delinquency_rate_first": 3.95,
+  "delinquency_rate_last": 3.13,
+  "nim_first": 3.51,
+  "nim_last": 4.87,
+  "cof_first": 1.55,
+  "cof_last": 1.64,
+  "yield_first": 4.94,
+  "yield_last": 6.47,
+  "checking_first": 13.56,
+  "checking_last": 23.46,
+  "outside_first": 0.0,
+  "outside_last": 0.0,
+  "nwr_first": 7.62,
+  "nwr_last": -0.73,
+  "net_worth_first_m": 0.494,
+  "net_worth_last_m": -0.039,
+  "assets_first_m": 6.488,
+  "assets_last_m": 5.298,
+  "loans_first_m": 4.012,
+  "loans_last_m": 3.692,
+  "shares_first_m": 5.986,
+  "shares_last_m": 5.295,
+  "cash_first_m": 1.814,
+  "cash_last_m": 1.473,
+  "nonmember_first_m": 0.0,
+  "nonmember_last_m": 0.0,
+  "borrowings_first_m": 0.0,
+  "borrowings_last_m": 0.0,
+  "members_first": 752,
+  "members_last": 801,
+  "texas_peak": 104.48,
+  "texas_peak_quarter": "Q1 2025",
+  "outside_peak": 0.0,
+  "outside_peak_quarter": "Q4 2024",
+  "nwr_peak": 7.75,
+  "nwr_peak_quarter": "Q3 2022",
+  "assets_peak_m": 7.833,
+  "assets_peak_quarter": "Q1 2021",
+  "cash_peak_m": 3.147,
+  "cash_peak_quarter": "Q1 2021",
+  "texas_cross_100": "Q1 2025",
+  "texas_last_defined_quarter": "Q1 2025",
+  "worst_quarter": "Q1 2025",
+  "worst_net_income_m": -0.259,
+  "cum_net_income_m": -0.546,
+  "before_worst_quarter": "Q4 2024",
+  "expense_worst_m": 0.34,
+  "expense_before_m": 0.086,
+  "cash_before_m": 1.225,
+  "cash_worst_m": 1.473,
+  "cash_drop_m": -0.248,
+  "loans_before_m": 3.743,
+  "loans_worst_m": 3.692,
+  "assets_before_m": 5.177,
+  "assets_worst_m": 5.298,
+  "nwr_before": 4.69,
+  "nwr_worst": -0.73,
+  "net_worth_before_m": 0.243,
+  "net_worth_worst_m": -0.039,
+  "delinquency_rate_before": 5.51,
+  "texas_before": 53.11,
+  "outside_before": 0.0,
+  "nonmember_before_m": 0.0,
+  "members_before": 790,
+  "loss_quarters": 12,
+  "profit_quarters_before_worst": 8,
+  "closed": "2025-06-05",
+  "est_loss_m": 1.472,
+  "ncua_assets_m": null,
+  "acquirer": "Commonwealth Federal Credit Union",
+  "kind": "merger",
+  "loss_to_assets": 0.28,
+  "tom_label": "single industry, communications and utilities",
+  "year_opened": "1969",
+  "quarters_well": 8,
+  "nwr_first_below7": "Q3 2020",
+  "nwr_first_below2": "Q1 2025",
+  "nwr_min": -0.73,
+  "top_loan_label": "vehicle",
+  "top_loan_share": 50.5,
+  "indirect_share_before": 0.0,
+  "participation_share_before": 0.0,
+  "loans_mix_total_m": 3.743,
+  "fund_assets_m": 24400,
+  "fund_q3_losses_m": 106.9,
+  "fund_ytd_losses_m": 119,
+  "fund_ytd_failures": 8,
+  "fund_q3_net_income_m": 120,
+  "year_failures": 9,
+  "year_losses_m": 19.894,
+  "merger_count": 8,
+  "merger_cost_m": 7.478,
+  "loss_share_of_fund": 0.01
+ },
+ "lenses": {
+  "fom": {
+   "tom_code": "23",
+   "tom_label": "single industry, communications and utilities",
+   "low_income": true,
+   "mdi": false,
+   "year_opened": "1969"
+  },
+  "loan_mix_before": {
+   "total_m": 3.743,
+   "rows": [
+    {
+     "label": "Vehicle",
+     "m": 1.89,
+     "share": 50.5
+    },
+    {
+     "label": "Other unsecured",
+     "m": 1.05,
+     "share": 28.1
+    },
+    {
+     "label": "Everything else",
+     "m": 0.596,
+     "share": 15.9
+    },
+    {
+     "label": "First mortgages",
+     "m": 0.206,
+     "share": 5.5
+    }
+   ],
+   "indirect_share": 0.0,
+   "participation_share": 0.0,
+   "quarter": "Q4 2024"
+  },
+  "loan_mix_first": {
+   "total_m": 4.012,
+   "rows": [
+    {
+     "label": "Vehicle",
+     "m": 2.216,
+     "share": 55.2
+    },
+    {
+     "label": "Other unsecured",
+     "m": 1.249,
+     "share": 31.1
+    },
+    {
+     "label": "Everything else",
+     "m": 0.547,
+     "share": 13.6
+    }
+   ],
+   "indirect_share": 0.0,
+   "participation_share": 0.0,
+   "quarter": "Q2 2020"
+  },
+  "net_worth": [
+   {
+    "quarter": "Q2 2020",
+    "value": 7.62
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 6.75
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 6.04
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 5.27
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 4.84
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 5.48
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 6.77
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 6.92
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 7.48
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 7.75
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 7.07
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 7.41
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 7.01
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 7.36
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 7.14
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 6.52
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 5.63
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 6.43
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 4.69
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": -0.73
+   }
+  ],
+  "fund": {
+   "as_of": "Q3 2026",
+   "total_assets_m": 24400,
+   "q3_losses_m": 106.9,
+   "q3_failures": 2,
+   "ytd_failures": 8,
+   "ytd_losses_m": 119,
+   "q3_net_income_m": 120,
+   "normal_operating_level": "1.33%",
+   "premium_floor": "1.20%",
+   "url": "https://ncua.gov/newsroom/press-release/2026/ncua-board-briefed-2027-2028-budget-share-insurance-fund-regulatory-updates-and-agency",
+   "url_equity": "https://ncua.gov/support-services/share-insurance-fund/equity-ratio-normal-operating-level/projecting-equity-ratio"
+  },
+  "mergers": [
+   {
+    "credit_union": "WeDevelopment Federal Credit Union",
+    "closed": "2026-09-01",
+    "acquirer": "CommunityAmerica Federal Credit Union",
+    "cost_m": null,
+    "source": "https://ncua.gov/newsroom/press-release/2026/wedevelopment-federal-credit-union-merges-communityamerica-federal-credit-union"
+   },
+   {
+    "credit_union": "Beverly Hills City Employees Federal Credit Union",
+    "closed": "2026-06-01",
+    "acquirer": "Nuvision Federal Credit Union",
+    "cost_m": null,
+    "source": "https://ncua.gov/newsroom/press-release/2026/beverly-hills-city-employees-federal-credit-union-merges-nuvision-federal-credit-union"
+   },
+   {
+    "credit_union": "Noteworthy Federal Credit Union",
+    "closed": "2026-04-21",
+    "acquirer": "Cardinal Credit Union",
+    "cost_m": 0.275,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf"
+   },
+   {
+    "credit_union": "North Bay Credit Union",
+    "closed": "2026-03-02",
+    "acquirer": "Alero Financial Credit Union",
+    "cost_m": 4.24,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Teamsters Local 92 Federal Credit Union",
+    "closed": "2025-12-29",
+    "acquirer": "Seven Seventeen Credit Union",
+    "cost_m": 0.787,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Team Financial Federal Credit Union",
+    "closed": "2025-12-23",
+    "acquirer": "Cy-Fair Federal Credit Union",
+    "cost_m": 0.699,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Eastern Kentucky Federal Credit Union",
+    "closed": "2025-06-05",
+    "acquirer": "Commonwealth Federal Credit Union",
+    "cost_m": 1.472,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-september-2025.pdf"
+   },
+   {
+    "credit_union": "Total Community Action Federal Credit Union",
+    "closed": "2025-03-18",
+    "acquirer": "New Orleans Firemen's Federal Credit Union",
+    "cost_m": 0.00537985,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2025.pdf"
+   }
+  ]
+ },
+ "checks": [
+  {
+   "id": "quarters",
+   "status": "info",
+   "detail": "20 quarters of 5300 call reports."
+  },
+  {
+   "id": "net_worth_ratio",
+   "status": "info",
+   "detail": "Computed net worth ratio matches the ratio filed every quarter."
+  }
+ ],
+ "sources": [
+  {
+   "label": "NCUA 5300 call report data, Q2 2020 to Q1 2025",
+   "url": "https://ncua.gov/analysis/credit-union-corporate-call-report-data/quarterly-data"
+  },
+  {
+   "label": "NCUA Office of Inspector General",
+   "url": "https://ncua.gov/files/oig/semiannual-report-congress-september-2025.pdf"
+  }
+ ]
+}

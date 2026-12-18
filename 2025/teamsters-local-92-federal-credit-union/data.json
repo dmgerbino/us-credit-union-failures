@@ -1,0 +1,4172 @@
+{
+ "generated": "2026-12-18T01:57:08+00:00",
+ "basis": "NCUA 5300 call report, whole dollars as filed; shown in $ millions",
+ "credit_union": {
+  "name": "Teamsters Local 92 Federal Credit Union",
+  "charter": 19430,
+  "city": "Canton",
+  "state": "OH",
+  "name_in_call_report": "TEAMSTERS LOCAL 92"
+ },
+ "failure": {
+  "credit_union": "Teamsters Local 92 Federal Credit Union",
+  "charter": 19430,
+  "city": "Canton",
+  "state": "OH",
+  "closed": "2025-12-29",
+  "kind": "merger",
+  "slug": "teamsters-local-92-federal-credit-union",
+  "last_call_report": "2025-12",
+  "est_loss_m": 0.787,
+  "assets_m": null,
+  "cause": "Persistent recordkeeping and internal control failures",
+  "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf",
+  "source2": "https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf",
+  "ncua_confirmed": true,
+  "acquirer": "Seven Seventeen Credit Union"
+ },
+ "prior_period": "2020-12",
+ "prior_raw": {
+  "name": "TEAMSTERS LOCAL 92",
+  "city": "CANTON",
+  "state": "OH",
+  "cu_type": "1",
+  "tom_code": "98",
+  "limited_inc": "1",
+  "year_opened": "1969",
+  "ACCT_010": 2849122.0,
+  "ACCT_018": 2629022.0,
+  "ACCT_025B": 1751414.0,
+  "ACCT_041B": 7564.0,
+  "ACCT_719": 3417.0,
+  "ACCT_671": 139395.0,
+  "ACCT_300": 0.0,
+  "ACCT_550": 190.0,
+  "ACCT_551": 0.0,
+  "ACCT_083": 520.0,
+  "ACCT_860C": 0.0,
+  "ACCT_880": 0.0,
+  "ACCT_902": 221039.0,
+  "ACCT_068": 0.0,
+  "ACCT_703": 0.0,
+  "ACCT_400A": 0.0,
+  "ACCT_997": 217372.0,
+  "ACCT_998": 762.0,
+  "ACCT_115": 131325.0,
+  "ACCT_350": 11955.0,
+  "ACCT_117": 28681.0,
+  "ACCT_661A": 8656.0,
+  "ACCT_798A": 0.0,
+  "ACCT_730A": 25991.0,
+  "ACCT_730B": 444148.0,
+  "ACCT_385": 237127.0,
+  "ACCT_370": 1278313.0,
+  "ACCT_396": 0.0,
+  "ACCT_397": 206510.0,
+  "ACCT_618A": 0.0,
+  "ACCT_619": 0.0,
+  "ACCT_009D2": 0.0,
+  "ACCT_397A": 21151.0,
+  "ACCT_698A": 0.0,
+  "ACCT_703A": 0.0,
+  "ACCT_386A": 0.0,
+  "ACCT_386B": 0.0,
+  "ACCT_400T1": 0.0,
+  "ACCT_AS0048": 0.0,
+  "ACCT_IS0017": 0.0
+ },
+ "quarters": [
+  {
+   "quarter": "Q1 2021",
+   "period": "2021-03",
+   "prev_period": "2020-12",
+   "raw": {
+    "name": "TEAMSTERS LOCAL 92",
+    "city": "CANTON",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "1",
+    "year_opened": "1969",
+    "ACCT_010": 2964075.0,
+    "ACCT_018": 2739631.0,
+    "ACCT_025B": 1680657.0,
+    "ACCT_041B": 9574.0,
+    "ACCT_719": 2927.0,
+    "ACCT_671": 34694.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 490.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 515.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 270769.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 219970.0,
+    "ACCT_998": 742.0,
+    "ACCT_115": 31880.0,
+    "ACCT_350": 1871.0,
+    "ACCT_117": 7282.0,
+    "ACCT_661A": 2597.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 26795.0,
+    "ACCT_730B": 622750.0,
+    "ACCT_385": 208666.0,
+    "ACCT_370": 1256272.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 194464.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 13635.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 31880.0,
+    "ACCT_350": 1871.0,
+    "ACCT_117": 7282.0,
+    "ACCT_671": 34694.0,
+    "ACCT_661A": 2597.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 490.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 4.3,
+    "delinquent_m": 0.01,
+    "allowance_m": 0.003,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 30.57,
+    "delinquency_rate": 0.57,
+    "nim": 4.13,
+    "cost_of_funds": 0.28,
+    "asset_yield": 4.39,
+    "checking_share": 9.88,
+    "outside_share": 0.0,
+    "net_income_m": 0.003,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.035,
+    "net_worth_ratio": 7.42,
+    "net_worth_m": 0.22,
+    "assets_m": 2.964,
+    "loans_m": 1.681,
+    "shares_m": 2.74,
+    "cash_m": 0.65,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 515
+   }
+  },
+  {
+   "quarter": "Q2 2021",
+   "period": "2021-06",
+   "prev_period": "2021-03",
+   "raw": {
+    "name": "TEAMSTERS LOCAL 92",
+    "city": "CANTON",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "1",
+    "year_opened": "1969",
+    "ACCT_010": 2987862.0,
+    "ACCT_018": 2763108.0,
+    "ACCT_025B": 1749964.0,
+    "ACCT_041B": 11152.0,
+    "ACCT_719": 2927.0,
+    "ACCT_671": 68715.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 490.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 520.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 255854.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 221216.0,
+    "ACCT_998": 740.3823,
+    "ACCT_115": 63286.0,
+    "ACCT_350": 3670.0,
+    "ACCT_117": 12943.0,
+    "ACCT_661A": 3844.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 43521.0,
+    "ACCT_730B": 673977.0,
+    "ACCT_385": 194184.0,
+    "ACCT_370": 1324318.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 203054.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 14790.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 31406.0,
+    "ACCT_350": 1799.0,
+    "ACCT_117": 5661.0,
+    "ACCT_671": 34021.0,
+    "ACCT_661A": 1247.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 4.98,
+    "delinquent_m": 0.011,
+    "allowance_m": 0.003,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 26.25,
+    "delinquency_rate": 0.64,
+    "nim": 3.98,
+    "cost_of_funds": 0.26,
+    "asset_yield": 4.22,
+    "checking_share": 9.26,
+    "outside_share": 0.0,
+    "net_income_m": 0.001,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.034,
+    "net_worth_ratio": 7.4,
+    "net_worth_m": 0.221,
+    "assets_m": 2.988,
+    "loans_m": 1.75,
+    "shares_m": 2.763,
+    "cash_m": 0.717,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 520
+   }
+  },
+  {
+   "quarter": "Q3 2021",
+   "period": "2021-09",
+   "prev_period": "2021-06",
+   "raw": {
+    "name": "TEAMSTERS LOCAL 92",
+    "city": "CANTON",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "1",
+    "year_opened": "1969",
+    "ACCT_010": 3111527.0,
+    "ACCT_018": 2872795.0,
+    "ACCT_025B": 1896484.0,
+    "ACCT_041B": 34020.0,
+    "ACCT_719": 2762.0,
+    "ACCT_671": 108534.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 655.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 510.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 299226.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 222858.0,
+    "ACCT_998": 716.2335,
+    "ACCT_115": 96409.0,
+    "ACCT_350": 5513.0,
+    "ACCT_117": 23123.0,
+    "ACCT_661A": 5485.0,
+    "ACCT_798A": 3857.0,
+    "ACCT_730A": 34043.0,
+    "ACCT_730B": 933093.0,
+    "ACCT_385": 221710.0,
+    "ACCT_370": 1418293.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 212858.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 15941.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 33123.0,
+    "ACCT_350": 1843.0,
+    "ACCT_117": 10180.0,
+    "ACCT_671": 39819.0,
+    "ACCT_661A": 1641.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 165.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 16.79,
+    "delinquent_m": 0.034,
+    "allowance_m": 0.003,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 8.12,
+    "delinquency_rate": 1.79,
+    "nim": 4.1,
+    "cost_of_funds": 0.26,
+    "asset_yield": 4.34,
+    "checking_share": 10.42,
+    "outside_share": 0.0,
+    "net_income_m": 0.002,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.04,
+    "net_worth_ratio": 7.16,
+    "net_worth_m": 0.223,
+    "assets_m": 3.112,
+    "loans_m": 1.896,
+    "shares_m": 2.873,
+    "cash_m": 0.967,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 510
+   }
+  },
+  {
+   "quarter": "Q4 2021",
+   "period": "2021-12",
+   "prev_period": "2021-09",
+   "raw": {
+    "name": "TEAMSTERS LOCAL 92",
+    "city": "CANTON",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "1",
+    "year_opened": "1969",
+    "ACCT_010": 3084421.0,
+    "ACCT_018": 2857696.0,
+    "ACCT_025B": 1860750.0,
+    "ACCT_041B": 11447.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 147125.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 1164.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 496.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 241065.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 224779.0,
+    "ACCT_998": 728.7559,
+    "ACCT_115": 131558.0,
+    "ACCT_350": 7347.0,
+    "ACCT_117": 30319.0,
+    "ACCT_661A": 7405.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 29147.0,
+    "ACCT_730B": 649416.0,
+    "ACCT_385": 217492.0,
+    "ACCT_370": 1358672.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 230662.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 14598.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 2253.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 35149.0,
+    "ACCT_350": 1834.0,
+    "ACCT_117": 7196.0,
+    "ACCT_671": 38591.0,
+    "ACCT_661A": 1920.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 509.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 5.04,
+    "delinquent_m": 0.011,
+    "allowance_m": 0.002,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 19.68,
+    "delinquency_rate": 0.62,
+    "nim": 4.3,
+    "cost_of_funds": 0.26,
+    "asset_yield": 4.54,
+    "checking_share": 8.44,
+    "outside_share": 0.0,
+    "net_income_m": 0.002,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.039,
+    "net_worth_ratio": 7.29,
+    "net_worth_m": 0.225,
+    "assets_m": 3.084,
+    "loans_m": 1.861,
+    "shares_m": 2.858,
+    "cash_m": 0.679,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 496
+   }
+  },
+  {
+   "quarter": "Q1 2022",
+   "period": "2022-03",
+   "prev_period": "2021-12",
+   "raw": {
+    "name": "TEAMSTERS LOCAL 92",
+    "city": "CANTON",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1969",
+    "ACCT_010": 3145232.0,
+    "ACCT_018": 2922072.0,
+    "ACCT_025B": 1881602.0,
+    "ACCT_041B": 11446.0,
+    "ACCT_719": 7770.0,
+    "ACCT_671": 38523.0,
+    "ACCT_300": 5517.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 635.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 207216.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 220285.0,
+    "ACCT_998": 700.0,
+    "ACCT_115": 33390.0,
+    "ACCT_350": 2250.0,
+    "ACCT_117": 8405.0,
+    "ACCT_661A": -4495.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 26561.0,
+    "ACCT_730B": 691333.0,
+    "ACCT_385": 230768.0,
+    "ACCT_370": 1391296.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 220223.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 14821.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1165894.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 33390.0,
+    "ACCT_350": 2250.0,
+    "ACCT_117": 8405.0,
+    "ACCT_671": 38523.0,
+    "ACCT_661A": -4495.0,
+    "ACCT_300": 5517.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 5.02,
+    "delinquent_m": 0.011,
+    "allowance_m": 0.008,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 67.88,
+    "delinquency_rate": 0.61,
+    "nim": 4.0,
+    "cost_of_funds": 0.31,
+    "asset_yield": 4.29,
+    "checking_share": 7.09,
+    "outside_share": 0.0,
+    "net_income_m": -0.004,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.039,
+    "net_worth_ratio": 7.0,
+    "net_worth_m": 0.22,
+    "assets_m": 3.145,
+    "loans_m": 1.882,
+    "shares_m": 2.922,
+    "cash_m": 1.166,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 635
+   }
+  },
+  {
+   "quarter": "Q2 2022",
+   "period": "2022-06",
+   "prev_period": "2022-03",
+   "raw": {
+    "name": "TEAMSTERS LOCAL 92",
+    "city": "CANTON",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1969",
+    "ACCT_010": 3101707.0,
+    "ACCT_018": 2877634.0,
+    "ACCT_025B": 1753005.0,
+    "ACCT_041B": 24992.0,
+    "ACCT_719": 6722.0,
+    "ACCT_671": 76002.0,
+    "ACCT_300": 5517.0,
+    "ACCT_550": 1048.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 480.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 183716.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 222628.0,
+    "ACCT_998": 718.0,
+    "ACCT_115": 67362.0,
+    "ACCT_350": 3994.0,
+    "ACCT_117": 16002.0,
+    "ACCT_661A": -2149.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 31240.0,
+    "ACCT_730B": 762925.0,
+    "ACCT_385": 212860.0,
+    "ACCT_370": 1293352.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 220723.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 9271.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1242165.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 33972.0,
+    "ACCT_350": 1744.0,
+    "ACCT_117": 7597.0,
+    "ACCT_671": 37479.0,
+    "ACCT_661A": 2346.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 1048.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 10.9,
+    "delinquent_m": 0.025,
+    "allowance_m": 0.007,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 26.9,
+    "delinquency_rate": 1.43,
+    "nim": 4.13,
+    "cost_of_funds": 0.24,
+    "asset_yield": 4.35,
+    "checking_share": 6.38,
+    "outside_share": 0.0,
+    "net_income_m": 0.002,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.037,
+    "net_worth_ratio": 7.18,
+    "net_worth_m": 0.223,
+    "assets_m": 3.102,
+    "loans_m": 1.753,
+    "shares_m": 2.878,
+    "cash_m": 1.242,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 480
+   }
+  },
+  {
+   "quarter": "Q3 2022",
+   "period": "2022-09",
+   "prev_period": "2022-06",
+   "raw": {
+    "name": "TEAMSTERS LOCAL 92",
+    "city": "CANTON",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1969",
+    "ACCT_010": 3136555.0,
+    "ACCT_018": 2910860.0,
+    "ACCT_025B": 1746248.0,
+    "ACCT_041B": 25553.0,
+    "ACCT_719": 6722.0,
+    "ACCT_671": 116982.0,
+    "ACCT_300": 5517.0,
+    "ACCT_550": 1048.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 479.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 220239.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 224779.0,
+    "ACCT_998": 717.0,
+    "ACCT_115": 105185.0,
+    "ACCT_350": 5773.0,
+    "ACCT_117": 22227.0,
+    "ACCT_661A": -860.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 14582.0,
+    "ACCT_730B": 377418.0,
+    "ACCT_385": 257980.0,
+    "ACCT_370": 1225283.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 225732.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 8460.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1285000.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 37823.0,
+    "ACCT_350": 1779.0,
+    "ACCT_117": 6225.0,
+    "ACCT_671": 40980.0,
+    "ACCT_661A": 1289.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 11.04,
+    "delinquent_m": 0.026,
+    "allowance_m": 0.007,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 26.31,
+    "delinquency_rate": 1.46,
+    "nim": 4.62,
+    "cost_of_funds": 0.25,
+    "asset_yield": 4.85,
+    "checking_share": 7.57,
+    "outside_share": 0.0,
+    "net_income_m": 0.001,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.041,
+    "net_worth_ratio": 7.17,
+    "net_worth_m": 0.225,
+    "assets_m": 3.137,
+    "loans_m": 1.746,
+    "shares_m": 2.911,
+    "cash_m": 1.285,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 479
+   }
+  },
+  {
+   "quarter": "Q4 2022",
+   "period": "2022-12",
+   "prev_period": "2022-09",
+   "raw": {
+    "name": "TEAMSTERS LOCAL 92",
+    "city": "CANTON",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1969",
+    "ACCT_010": 3121217.0,
+    "ACCT_018": 2889552.0,
+    "ACCT_025B": 1747108.0,
+    "ACCT_041B": 12788.0,
+    "ACCT_719": 6722.0,
+    "ACCT_671": 155245.0,
+    "ACCT_300": 5517.0,
+    "ACCT_550": 1048.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 529.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 232120.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 230613.0,
+    "ACCT_998": 739.0,
+    "ACCT_115": 146474.0,
+    "ACCT_350": 8507.0,
+    "ACCT_117": 28631.0,
+    "ACCT_661A": 5836.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 24905.0,
+    "ACCT_730B": 347689.0,
+    "ACCT_385": 308384.0,
+    "ACCT_370": 1159815.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 232051.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 7423.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1262594.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 41289.0,
+    "ACCT_350": 2734.0,
+    "ACCT_117": 6404.0,
+    "ACCT_671": 38263.0,
+    "ACCT_661A": 6696.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 5.39,
+    "delinquent_m": 0.013,
+    "allowance_m": 0.007,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 52.56,
+    "delinquency_rate": 0.73,
+    "nim": 4.93,
+    "cost_of_funds": 0.38,
+    "asset_yield": 5.28,
+    "checking_share": 8.03,
+    "outside_share": 0.0,
+    "net_income_m": 0.007,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.038,
+    "net_worth_ratio": 7.39,
+    "net_worth_m": 0.231,
+    "assets_m": 3.121,
+    "loans_m": 1.747,
+    "shares_m": 2.89,
+    "cash_m": 1.263,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 529
+   }
+  },
+  {
+   "quarter": "Q1 2023",
+   "period": "2023-03",
+   "prev_period": "2022-12",
+   "raw": {
+    "name": "TEAMSTERS LOCAL 92",
+    "city": "CANTON",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1969",
+    "ACCT_010": 3045707.0,
+    "ACCT_018": 2806928.0,
+    "ACCT_025B": 1732631.0,
+    "ACCT_041B": 12666.0,
+    "ACCT_719": 6722.0,
+    "ACCT_671": 42406.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 603.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 232788.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 234831.0,
+    "ACCT_998": 771.0,
+    "ACCT_115": 43079.0,
+    "ACCT_350": 3486.0,
+    "ACCT_117": 7031.0,
+    "ACCT_661A": 4218.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 23253.0,
+    "ACCT_730B": 480611.0,
+    "ACCT_385": 283725.0,
+    "ACCT_370": 1184456.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 220015.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 11369.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1193864.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 43079.0,
+    "ACCT_350": 3486.0,
+    "ACCT_117": 7031.0,
+    "ACCT_671": 42406.0,
+    "ACCT_661A": 4218.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 5.24,
+    "delinquent_m": 0.013,
+    "allowance_m": 0.007,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 53.07,
+    "delinquency_rate": 0.73,
+    "nim": 5.14,
+    "cost_of_funds": 0.49,
+    "asset_yield": 5.59,
+    "checking_share": 8.29,
+    "outside_share": 0.0,
+    "net_income_m": 0.004,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.042,
+    "net_worth_ratio": 7.71,
+    "net_worth_m": 0.235,
+    "assets_m": 3.046,
+    "loans_m": 1.733,
+    "shares_m": 2.807,
+    "cash_m": 1.194,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 603
+   }
+  },
+  {
+   "quarter": "Q2 2023",
+   "period": "2023-06",
+   "prev_period": "2023-03",
+   "raw": {
+    "name": "TEAMSTERS LOCAL 92",
+    "city": "CANTON",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1969",
+    "ACCT_010": 2923024.0,
+    "ACCT_018": 2688020.0,
+    "ACCT_025B": 1642035.0,
+    "ACCT_041B": 12428.0,
+    "ACCT_719": 3935.0,
+    "ACCT_671": 84711.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 2797.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 612.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 271328.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 234814.0,
+    "ACCT_998": 803.0,
+    "ACCT_115": 85610.0,
+    "ACCT_350": 7753.0,
+    "ACCT_117": 11054.0,
+    "ACCT_661A": 4200.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 15916.0,
+    "ACCT_730B": 451655.0,
+    "ACCT_385": 244971.0,
+    "ACCT_370": 1139223.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 200958.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 10167.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1157571.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 42531.0,
+    "ACCT_350": 4267.0,
+    "ACCT_117": 4023.0,
+    "ACCT_671": 42305.0,
+    "ACCT_661A": -18.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 2797.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 5.21,
+    "delinquent_m": 0.012,
+    "allowance_m": 0.004,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 31.66,
+    "delinquency_rate": 0.76,
+    "nim": 5.13,
+    "cost_of_funds": 0.62,
+    "asset_yield": 5.7,
+    "checking_share": 10.09,
+    "outside_share": 0.0,
+    "net_income_m": -0.0,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.042,
+    "net_worth_ratio": 8.03,
+    "net_worth_m": 0.235,
+    "assets_m": 2.923,
+    "loans_m": 1.642,
+    "shares_m": 2.688,
+    "cash_m": 1.158,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 612
+   }
+  },
+  {
+   "quarter": "Q3 2023",
+   "period": "2023-09",
+   "prev_period": "2023-06",
+   "raw": {
+    "name": "TEAMSTERS LOCAL 92",
+    "city": "CANTON",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1969",
+    "ACCT_010": 2762237.0,
+    "ACCT_018": 2522048.0,
+    "ACCT_025B": 1535637.0,
+    "ACCT_041B": 24791.0,
+    "ACCT_719": 4935.0,
+    "ACCT_671": 128636.0,
+    "ACCT_300": 1000.0,
+    "ACCT_550": 2797.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 529.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 201510.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 235557.0,
+    "ACCT_998": 853.0,
+    "ACCT_115": 129659.0,
+    "ACCT_350": 13109.0,
+    "ACCT_117": 18031.0,
+    "ACCT_661A": 4945.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 15966.0,
+    "ACCT_730B": 400983.0,
+    "ACCT_385": 219908.0,
+    "ACCT_370": 1043016.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 214024.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 13255.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1106949.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 44049.0,
+    "ACCT_350": 5356.0,
+    "ACCT_117": 6977.0,
+    "ACCT_671": 43925.0,
+    "ACCT_661A": 745.0,
+    "ACCT_300": 1000.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 10.31,
+    "delinquent_m": 0.025,
+    "allowance_m": 0.005,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 19.91,
+    "delinquency_rate": 1.61,
+    "nim": 5.44,
+    "cost_of_funds": 0.82,
+    "asset_yield": 6.2,
+    "checking_share": 7.99,
+    "outside_share": 0.0,
+    "net_income_m": 0.001,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.044,
+    "net_worth_ratio": 8.53,
+    "net_worth_m": 0.236,
+    "assets_m": 2.762,
+    "loans_m": 1.536,
+    "shares_m": 2.522,
+    "cash_m": 1.107,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 529
+   }
+  },
+  {
+   "quarter": "Q4 2023",
+   "period": "2023-12",
+   "prev_period": "2023-09",
+   "raw": {
+    "name": "TEAMSTERS LOCAL 92",
+    "city": "CANTON",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1969",
+    "ACCT_010": 2704847.0,
+    "ACCT_018": 2470013.0,
+    "ACCT_025B": 1552329.0,
+    "ACCT_041B": 33505.0,
+    "ACCT_719": 4935.0,
+    "ACCT_671": 171319.0,
+    "ACCT_300": 1000.0,
+    "ACCT_550": 2797.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 550.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 195205.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 234942.0,
+    "ACCT_998": 869.0,
+    "ACCT_115": 174216.0,
+    "ACCT_350": 21047.0,
+    "ACCT_117": 23478.0,
+    "ACCT_661A": 4328.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 31632.0,
+    "ACCT_730B": 288907.0,
+    "ACCT_385": 211748.0,
+    "ACCT_370": 1066997.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 218228.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 11340.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1005539.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 44557.0,
+    "ACCT_350": 7938.0,
+    "ACCT_117": 5447.0,
+    "ACCT_671": 42683.0,
+    "ACCT_661A": -617.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 13.97,
+    "delinquent_m": 0.034,
+    "allowance_m": 0.005,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 14.73,
+    "delinquency_rate": 2.16,
+    "nim": 5.36,
+    "cost_of_funds": 1.27,
+    "asset_yield": 6.52,
+    "checking_share": 7.9,
+    "outside_share": 0.0,
+    "net_income_m": -0.001,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.043,
+    "net_worth_ratio": 8.69,
+    "net_worth_m": 0.235,
+    "assets_m": 2.705,
+    "loans_m": 1.552,
+    "shares_m": 2.47,
+    "cash_m": 1.006,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 550
+   }
+  },
+  {
+   "quarter": "Q1 2024",
+   "period": "2024-03",
+   "prev_period": "2023-12",
+   "raw": {
+    "name": "TEAMSTERS LOCAL 92",
+    "city": "CANTON",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1969",
+    "ACCT_010": 2671589.0,
+    "ACCT_018": 2427095.0,
+    "ACCT_025B": 1761423.0,
+    "ACCT_041B": 10582.0,
+    "ACCT_719": 4934.0,
+    "ACCT_671": 37937.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 535.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 188396.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 236038.0,
+    "ACCT_998": 884.0,
+    "ACCT_115": 43281.0,
+    "ACCT_350": 9697.0,
+    "ACCT_117": 5451.0,
+    "ACCT_661A": 1098.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 28480.0,
+    "ACCT_730B": 241154.0,
+    "ACCT_385": 244220.0,
+    "ACCT_370": 1255172.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 209525.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 11228.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 754634.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 43281.0,
+    "ACCT_350": 9697.0,
+    "ACCT_117": 5451.0,
+    "ACCT_671": 37937.0,
+    "ACCT_661A": 1098.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 4.39,
+    "delinquent_m": 0.011,
+    "allowance_m": 0.005,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 46.63,
+    "delinquency_rate": 0.6,
+    "nim": 5.0,
+    "cost_of_funds": 1.58,
+    "asset_yield": 6.44,
+    "checking_share": 7.76,
+    "outside_share": 0.0,
+    "net_income_m": 0.001,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.038,
+    "net_worth_ratio": 8.84,
+    "net_worth_m": 0.236,
+    "assets_m": 2.672,
+    "loans_m": 1.761,
+    "shares_m": 2.427,
+    "cash_m": 0.755,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 535
+   }
+  },
+  {
+   "quarter": "Q2 2024",
+   "period": "2024-06",
+   "prev_period": "2024-03",
+   "raw": {
+    "name": "TEAMSTERS LOCAL 92",
+    "city": "CANTON",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1969",
+    "ACCT_010": 2730367.0,
+    "ACCT_018": 2490661.0,
+    "ACCT_025B": 1775921.0,
+    "ACCT_041B": 39308.0,
+    "ACCT_719": 4935.0,
+    "ACCT_671": 80618.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 517.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 188722.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 239848.0,
+    "ACCT_998": 878.0,
+    "ACCT_115": 89643.0,
+    "ACCT_350": 19263.0,
+    "ACCT_117": 15144.0,
+    "ACCT_661A": 4906.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 28074.0,
+    "ACCT_730B": 505599.0,
+    "ACCT_385": 269874.0,
+    "ACCT_370": 1245501.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 189061.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 12745.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 773673.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 46362.0,
+    "ACCT_350": 9566.0,
+    "ACCT_117": 9693.0,
+    "ACCT_671": 42681.0,
+    "ACCT_661A": 3808.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 16.06,
+    "delinquent_m": 0.039,
+    "allowance_m": 0.005,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 12.55,
+    "delinquency_rate": 2.21,
+    "nim": 5.45,
+    "cost_of_funds": 1.56,
+    "asset_yield": 6.87,
+    "checking_share": 7.58,
+    "outside_share": 0.0,
+    "net_income_m": 0.004,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.043,
+    "net_worth_ratio": 8.78,
+    "net_worth_m": 0.24,
+    "assets_m": 2.73,
+    "loans_m": 1.776,
+    "shares_m": 2.491,
+    "cash_m": 0.774,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 517
+   }
+  },
+  {
+   "quarter": "Q3 2024",
+   "period": "2024-09",
+   "prev_period": "2024-06",
+   "raw": {
+    "name": "TEAMSTERS LOCAL 92",
+    "city": "CANTON",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1969",
+    "ACCT_010": 2609772.0,
+    "ACCT_018": 2367668.0,
+    "ACCT_025B": 1842875.0,
+    "ACCT_041B": 55214.0,
+    "ACCT_719": 2157.0,
+    "ACCT_671": 129383.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 2778.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 526.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 159187.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 233514.0,
+    "ACCT_998": 895.0,
+    "ACCT_115": 136341.0,
+    "ACCT_350": 29260.0,
+    "ACCT_117": 20874.0,
+    "ACCT_661A": -1428.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 23327.0,
+    "ACCT_730B": 543503.0,
+    "ACCT_385": 311775.0,
+    "ACCT_370": 1270577.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 189774.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 12881.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 566830.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 46698.0,
+    "ACCT_350": 9997.0,
+    "ACCT_117": 5730.0,
+    "ACCT_671": 48765.0,
+    "ACCT_661A": -6334.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 2778.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 23.43,
+    "delinquent_m": 0.055,
+    "allowance_m": 0.002,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 3.91,
+    "delinquency_rate": 3.0,
+    "nim": 5.5,
+    "cost_of_funds": 1.65,
+    "asset_yield": 7.0,
+    "checking_share": 6.72,
+    "outside_share": 0.0,
+    "net_income_m": -0.006,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.049,
+    "net_worth_ratio": 8.95,
+    "net_worth_m": 0.234,
+    "assets_m": 2.61,
+    "loans_m": 1.843,
+    "shares_m": 2.368,
+    "cash_m": 0.567,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 526
+   }
+  },
+  {
+   "quarter": "Q4 2024",
+   "period": "2024-12",
+   "prev_period": "2024-09",
+   "raw": {
+    "ACCT_AS0009": 519362.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_397A": 13952.0,
+    "ACCT_698A": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_997": 222655.0,
+    "ACCT_998": 870.0,
+    "ACCT_115": 180887.0,
+    "ACCT_350": 39637.0,
+    "ACCT_117": 23954.0,
+    "ACCT_661A": -12286.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 37346.0,
+    "ACCT_730B": 482016.0,
+    "ACCT_385": 297526.0,
+    "ACCT_370": 1241613.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 212198.0,
+    "ACCT_618A": 0.0,
+    "ACCT_010": 2560446.0,
+    "ACCT_018": 2332864.0,
+    "ACCT_025B": 1830920.0,
+    "ACCT_041B": 48209.0,
+    "ACCT_719": 2157.0,
+    "ACCT_671": 177490.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 2778.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 552.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 136573.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "name": "TEAMSTERS LOCAL 92",
+    "city": "CANTON",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "1",
+    "ismdi": "False",
+    "year_opened": "1969"
+   },
+   "flows": {
+    "ACCT_115": 44546.0,
+    "ACCT_350": 10377.0,
+    "ACCT_117": 3080.0,
+    "ACCT_671": 48107.0,
+    "ACCT_661A": -10858.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 21.44,
+    "delinquent_m": 0.048,
+    "allowance_m": 0.002,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 4.47,
+    "delinquency_rate": 2.63,
+    "nim": 5.29,
+    "cost_of_funds": 1.77,
+    "asset_yield": 6.89,
+    "checking_share": 5.85,
+    "outside_share": 0.0,
+    "net_income_m": -0.011,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.048,
+    "net_worth_ratio": 8.7,
+    "net_worth_m": 0.223,
+    "assets_m": 2.56,
+    "loans_m": 1.831,
+    "shares_m": 2.333,
+    "cash_m": 0.519,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 552
+   }
+  },
+  {
+   "quarter": "Q1 2025",
+   "period": "2025-03",
+   "prev_period": "2024-12",
+   "raw": {
+    "name": "TEAMSTERS LOCAL 92",
+    "city": "CANTON",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "1",
+    "ismdi": "False",
+    "year_opened": "1969",
+    "ACCT_010": 2424112.0,
+    "ACCT_018": 2309592.0,
+    "ACCT_025B": 1824112.0,
+    "ACCT_041B": 55686.0,
+    "ACCT_719": 2515.0,
+    "ACCT_671": 155522.0,
+    "ACCT_300": 3785.0,
+    "ACCT_550": 3427.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 518.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 158170.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 101444.0,
+    "ACCT_998": 418.0,
+    "ACCT_115": 43099.0,
+    "ACCT_350": 10235.0,
+    "ACCT_117": 5230.0,
+    "ACCT_661A": -121213.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 22476.0,
+    "ACCT_730B": 445340.0,
+    "ACCT_385": 281148.0,
+    "ACCT_370": 1260806.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 214393.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 13547.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 467816.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 43099.0,
+    "ACCT_350": 10235.0,
+    "ACCT_117": 5230.0,
+    "ACCT_671": 155522.0,
+    "ACCT_661A": -121213.0,
+    "ACCT_300": 3785.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 3427.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 53.57,
+    "delinquent_m": 0.056,
+    "allowance_m": 0.003,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 4.52,
+    "delinquency_rate": 3.05,
+    "nim": 5.27,
+    "cost_of_funds": 1.76,
+    "asset_yield": 6.92,
+    "checking_share": 6.85,
+    "outside_share": 0.0,
+    "net_income_m": -0.121,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.156,
+    "net_worth_ratio": 4.18,
+    "net_worth_m": 0.101,
+    "assets_m": 2.424,
+    "loans_m": 1.824,
+    "shares_m": 2.31,
+    "cash_m": 0.468,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 518
+   }
+  },
+  {
+   "quarter": "Q2 2025",
+   "period": "2025-06",
+   "prev_period": "2025-03",
+   "raw": {
+    "name": "TEAMSTERS LOCAL 92",
+    "city": "CANTON",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "1",
+    "ismdi": "False",
+    "year_opened": "1969",
+    "ACCT_010": 2418958.0,
+    "ACCT_018": 2360553.0,
+    "ACCT_025B": 1767117.0,
+    "ACCT_041B": 59392.0,
+    "ACCT_719": 2515.0,
+    "ACCT_671": 240273.0,
+    "ACCT_300": 3785.0,
+    "ACCT_550": 3427.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 518.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 156289.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 54568.0,
+    "ACCT_998": 226.0,
+    "ACCT_115": 85747.0,
+    "ACCT_350": 20448.0,
+    "ACCT_117": 10671.0,
+    "ACCT_661A": -168088.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 43964.0,
+    "ACCT_730B": 502447.0,
+    "ACCT_385": 261534.0,
+    "ACCT_370": 1274122.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 183493.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 13258.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 546411.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 42648.0,
+    "ACCT_350": 10213.0,
+    "ACCT_117": 5441.0,
+    "ACCT_671": 84751.0,
+    "ACCT_661A": -46875.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 104.04,
+    "delinquent_m": 0.059,
+    "allowance_m": 0.003,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 4.23,
+    "delinquency_rate": 3.36,
+    "nim": 5.36,
+    "cost_of_funds": 1.75,
+    "asset_yield": 7.04,
+    "checking_share": 6.62,
+    "outside_share": 0.0,
+    "net_income_m": -0.047,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.085,
+    "net_worth_ratio": 2.26,
+    "net_worth_m": 0.055,
+    "assets_m": 2.419,
+    "loans_m": 1.767,
+    "shares_m": 2.361,
+    "cash_m": 0.546,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 518
+   }
+  },
+  {
+   "quarter": "Q3 2025",
+   "period": "2025-09",
+   "prev_period": "2025-06",
+   "raw": {
+    "name": "TEAMSTERS LOCAL 92",
+    "city": "Canton",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "1",
+    "ismdi": "False",
+    "year_opened": "1969",
+    "ACCT_010": 1913845.0,
+    "ACCT_018": 2183577.0,
+    "ACCT_025B": 1785186.0,
+    "ACCT_041B": 79062.0,
+    "ACCT_719": 318444.0,
+    "ACCT_671": 303051.0,
+    "ACCT_300": 319693.0,
+    "ACCT_550": 3427.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 518.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 156341.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": -281060.0,
+    "ACCT_998": -1469.0,
+    "ACCT_115": 129496.0,
+    "ACCT_350": 25655.0,
+    "ACCT_117": 15188.0,
+    "ACCT_661A": -503715.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 27093.0,
+    "ACCT_730B": 333969.0,
+    "ACCT_385": 303598.0,
+    "ACCT_370": 1228503.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 193233.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 12750.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 361062.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 43749.0,
+    "ACCT_350": 5207.0,
+    "ACCT_117": 4517.0,
+    "ACCT_671": 62778.0,
+    "ACCT_661A": -335627.0,
+    "ACCT_300": 315908.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 211.49,
+    "delinquent_m": 0.079,
+    "allowance_m": 0.318,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 402.78,
+    "delinquency_rate": 4.43,
+    "nim": 7.12,
+    "cost_of_funds": 0.92,
+    "asset_yield": 8.08,
+    "checking_share": 7.16,
+    "outside_share": 0.0,
+    "net_income_m": -0.336,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.063,
+    "net_worth_ratio": -14.69,
+    "net_worth_m": -0.281,
+    "assets_m": 1.914,
+    "loans_m": 1.785,
+    "shares_m": 2.184,
+    "cash_m": 0.361,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 518
+   }
+  },
+  {
+   "quarter": "Q4 2025",
+   "period": "2025-12",
+   "prev_period": "2025-09",
+   "raw": {
+    "name": "TEAMSTERS LOCAL 92",
+    "city": "Canton",
+    "state": "OH",
+    "cu_type": "1",
+    "tom_code": "98",
+    "limited_inc": "1",
+    "ismdi": "False",
+    "year_opened": "1969",
+    "ACCT_010": 1704526.0,
+    "ACCT_018": 2000400.0,
+    "ACCT_025B": 1451719.0,
+    "ACCT_041B": 32926.0,
+    "ACCT_719": 180490.0,
+    "ACCT_671": 363485.0,
+    "ACCT_300": 319693.0,
+    "ACCT_550": 142923.0,
+    "ACCT_551": 1542.0,
+    "ACCT_083": 518.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 187810.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": -296881.0,
+    "ACCT_998": -1742.0,
+    "ACCT_115": 171038.0,
+    "ACCT_350": 27350.0,
+    "ACCT_117": 19952.0,
+    "ACCT_661A": -519538.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 0.0,
+    "ACCT_730B": 370439.0,
+    "ACCT_385": 233656.0,
+    "ACCT_370": 1063235.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 125967.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 4885.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 370439.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 41542.0,
+    "ACCT_350": 1695.0,
+    "ACCT_117": 4764.0,
+    "ACCT_671": 60434.0,
+    "ACCT_661A": -15823.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 139496.0,
+    "ACCT_551": 1542.0
+   },
+   "metrics": {
+    "texas_ratio": null,
+    "delinquent_m": 0.033,
+    "allowance_m": 0.18,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 548.17,
+    "delinquency_rate": 2.27,
+    "nim": 8.81,
+    "cost_of_funds": 0.32,
+    "asset_yield": 9.18,
+    "checking_share": 9.39,
+    "outside_share": 0.0,
+    "net_income_m": -0.016,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.06,
+    "net_worth_ratio": -17.42,
+    "net_worth_m": -0.297,
+    "assets_m": 1.705,
+    "loans_m": 1.452,
+    "shares_m": 2.0,
+    "cash_m": 0.37,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 518
+   }
+  }
+ ],
+ "series": {
+  "texas_ratio": [
+   {
+    "quarter": "Q1 2021",
+    "value": 4.3
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 4.98
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 16.79
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 5.04
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 5.02
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 10.9
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 11.04
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 5.39
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 5.24
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 5.21
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 10.31
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 13.97
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 4.39
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 16.06
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 23.43
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 21.44
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 53.57
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 104.04
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 211.49
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": null
+   }
+  ],
+  "delinquent_m": [
+   {
+    "quarter": "Q1 2021",
+    "value": 0.01
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.011
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.034
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.011
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.011
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.025
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.026
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.013
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.013
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.012
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.025
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.034
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.011
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.039
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.055
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.048
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.056
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.059
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.079
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.033
+   }
+  ],
+  "allowance_m": [
+   {
+    "quarter": "Q1 2021",
+    "value": 0.003
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.003
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.003
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.002
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.008
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.007
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.007
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.007
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.007
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.004
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.005
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.005
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.005
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.005
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.002
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.002
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.003
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.003
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.318
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.18
+   }
+  ],
+  "intangibles_m": [
+   {
+    "quarter": "Q1 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.0
+   }
+  ],
+  "reserve_coverage": [
+   {
+    "quarter": "Q1 2021",
+    "value": 30.57
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 26.25
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 8.12
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 19.68
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 67.88
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 26.9
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 26.31
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 52.56
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 53.07
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 31.66
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 19.91
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 14.73
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 46.63
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 12.55
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 3.91
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 4.47
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 4.52
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 4.23
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 402.78
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 548.17
+   }
+  ],
+  "delinquency_rate": [
+   {
+    "quarter": "Q1 2021",
+    "value": 0.57
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.64
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 1.79
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.62
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.61
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 1.43
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 1.46
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.73
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.73
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.76
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 1.61
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 2.16
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.6
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 2.21
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 3.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 2.63
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 3.05
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 3.36
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 4.43
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 2.27
+   }
+  ],
+  "nim": [
+   {
+    "quarter": "Q1 2021",
+    "value": 4.13
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 3.98
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 4.1
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 4.3
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 4.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 4.13
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 4.62
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 4.93
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 5.14
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 5.13
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 5.44
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 5.36
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 5.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 5.45
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 5.5
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 5.29
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 5.27
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 5.36
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 7.12
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 8.81
+   }
+  ],
+  "cost_of_funds": [
+   {
+    "quarter": "Q1 2021",
+    "value": 0.28
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.26
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.26
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.26
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.31
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.24
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.25
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.38
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.49
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.62
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.82
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 1.27
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 1.58
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 1.56
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 1.65
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 1.77
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 1.76
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 1.75
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.92
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.32
+   }
+  ],
+  "asset_yield": [
+   {
+    "quarter": "Q1 2021",
+    "value": 4.39
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 4.22
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 4.34
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 4.54
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 4.29
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 4.35
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 4.85
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 5.28
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 5.59
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 5.7
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 6.2
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 6.52
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 6.44
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 6.87
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 7.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 6.89
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 6.92
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 7.04
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 8.08
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 9.18
+   }
+  ],
+  "checking_share": [
+   {
+    "quarter": "Q1 2021",
+    "value": 9.88
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 9.26
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 10.42
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 8.44
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 7.09
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 6.38
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 7.57
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 8.03
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 8.29
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 10.09
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 7.99
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 7.9
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 7.76
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 7.58
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 6.72
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 5.85
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 6.85
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 6.62
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 7.16
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 9.39
+   }
+  ],
+  "outside_share": [
+   {
+    "quarter": "Q1 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.0
+   }
+  ],
+  "net_income_m": [
+   {
+    "quarter": "Q1 2021",
+    "value": 0.003
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.001
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.002
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.002
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": -0.004
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.002
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.001
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.007
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.004
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": -0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.001
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": -0.001
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.001
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.004
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": -0.006
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": -0.011
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": -0.121
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": -0.047
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": -0.336
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": -0.016
+   }
+  ],
+  "provision_m": [
+   {
+    "quarter": "Q1 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.0
+   }
+  ],
+  "noninterest_expense_m": [
+   {
+    "quarter": "Q1 2021",
+    "value": 0.035
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.034
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.04
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.039
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.039
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.037
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.041
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.038
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.042
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.042
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.044
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.043
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.038
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.043
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.049
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.048
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.156
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.085
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.063
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.06
+   }
+  ],
+  "net_worth_ratio": [
+   {
+    "quarter": "Q1 2021",
+    "value": 7.42
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 7.4
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 7.16
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 7.29
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 7.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 7.18
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 7.17
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 7.39
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 7.71
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 8.03
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 8.53
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 8.69
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 8.84
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 8.78
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 8.95
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 8.7
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 4.18
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 2.26
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": -14.69
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": -17.42
+   }
+  ],
+  "net_worth_m": [
+   {
+    "quarter": "Q1 2021",
+    "value": 0.22
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.221
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.223
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.225
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.22
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.223
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.225
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.231
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.235
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.235
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.236
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.235
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.236
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.24
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.234
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.223
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.101
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.055
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": -0.281
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": -0.297
+   }
+  ],
+  "assets_m": [
+   {
+    "quarter": "Q1 2021",
+    "value": 2.964
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 2.988
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 3.112
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 3.084
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 3.145
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 3.102
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 3.137
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 3.121
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 3.046
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 2.923
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 2.762
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 2.705
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 2.672
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 2.73
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 2.61
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 2.56
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 2.424
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 2.419
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 1.914
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 1.705
+   }
+  ],
+  "loans_m": [
+   {
+    "quarter": "Q1 2021",
+    "value": 1.681
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 1.75
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 1.896
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 1.861
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 1.882
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 1.753
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 1.746
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 1.747
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 1.733
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 1.642
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 1.536
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 1.552
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 1.761
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 1.776
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 1.843
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 1.831
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 1.824
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 1.767
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 1.785
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 1.452
+   }
+  ],
+  "shares_m": [
+   {
+    "quarter": "Q1 2021",
+    "value": 2.74
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 2.763
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 2.873
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 2.858
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 2.922
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 2.878
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 2.911
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 2.89
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 2.807
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 2.688
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 2.522
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 2.47
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 2.427
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 2.491
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 2.368
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 2.333
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 2.31
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 2.361
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 2.184
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 2.0
+   }
+  ],
+  "cash_m": [
+   {
+    "quarter": "Q1 2021",
+    "value": 0.65
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.717
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.967
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.679
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 1.166
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 1.242
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 1.285
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 1.263
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 1.194
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 1.158
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 1.107
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 1.006
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.755
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.774
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.567
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.519
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.468
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.546
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.361
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.37
+   }
+  ],
+  "nonmember_m": [
+   {
+    "quarter": "Q1 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.0
+   }
+  ],
+  "borrowings_m": [
+   {
+    "quarter": "Q1 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.0
+   }
+  ],
+  "members": [
+   {
+    "quarter": "Q1 2021",
+    "value": 515
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 520
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 510
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 496
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 635
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 480
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 479
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 529
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 603
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 612
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 529
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 550
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 535
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 517
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 526
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 552
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 518
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 518
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 518
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 518
+   }
+  ]
+ },
+ "facts": {
+  "first_quarter": "Q1 2021",
+  "last_quarter": "Q4 2025",
+  "n_quarters": 20,
+  "texas_first": 4.3,
+  "texas_last": 211.49,
+  "delinquent_first_m": 0.01,
+  "delinquent_last_m": 0.033,
+  "allowance_first_m": 0.003,
+  "allowance_last_m": 0.18,
+  "coverage_first": 30.57,
+  "coverage_last": 548.17,
+  "delinquency_rate_first": 0.57,
+  "delinquency_rate_last": 2.27,
+  "nim_first": 4.13,
+  "nim_last": 8.81,
+  "cof_first": 0.28,
+  "cof_last": 0.32,
+  "yield_first": 4.39,
+  "yield_last": 9.18,
+  "checking_first": 9.88,
+  "checking_last": 9.39,
+  "outside_first": 0.0,
+  "outside_last": 0.0,
+  "nwr_first": 7.42,
+  "nwr_last": -17.42,
+  "net_worth_first_m": 0.22,
+  "net_worth_last_m": -0.297,
+  "assets_first_m": 2.964,
+  "assets_last_m": 1.705,
+  "loans_first_m": 1.681,
+  "loans_last_m": 1.452,
+  "shares_first_m": 2.74,
+  "shares_last_m": 2.0,
+  "cash_first_m": 0.65,
+  "cash_last_m": 0.37,
+  "nonmember_first_m": 0.0,
+  "nonmember_last_m": 0.0,
+  "borrowings_first_m": 0.0,
+  "borrowings_last_m": 0.0,
+  "members_first": 515,
+  "members_last": 518,
+  "texas_peak": 211.49,
+  "texas_peak_quarter": "Q3 2025",
+  "outside_peak": 0.0,
+  "outside_peak_quarter": "Q4 2025",
+  "nwr_peak": 8.95,
+  "nwr_peak_quarter": "Q3 2024",
+  "assets_peak_m": 3.145,
+  "assets_peak_quarter": "Q1 2022",
+  "cash_peak_m": 1.285,
+  "cash_peak_quarter": "Q3 2022",
+  "texas_cross_100": "Q2 2025",
+  "texas_last_defined_quarter": "Q3 2025",
+  "worst_quarter": "Q3 2025",
+  "worst_net_income_m": -0.336,
+  "cum_net_income_m": -0.514,
+  "before_worst_quarter": "Q2 2025",
+  "expense_worst_m": 0.063,
+  "expense_before_m": 0.085,
+  "cash_before_m": 0.546,
+  "cash_worst_m": 0.361,
+  "cash_drop_m": 0.185,
+  "loans_before_m": 1.767,
+  "loans_worst_m": 1.785,
+  "assets_before_m": 2.419,
+  "assets_worst_m": 1.914,
+  "nwr_before": 2.26,
+  "nwr_worst": -14.69,
+  "net_worth_before_m": 0.055,
+  "net_worth_worst_m": -0.281,
+  "delinquency_rate_before": 3.36,
+  "texas_before": 104.04,
+  "outside_before": 0.0,
+  "nonmember_before_m": 0.0,
+  "members_before": 518,
+  "loss_quarters": 8,
+  "profit_quarters_before_worst": 12,
+  "closed": "2025-12-29",
+  "est_loss_m": 0.787,
+  "ncua_assets_m": null,
+  "acquirer": "Seven Seventeen Credit Union",
+  "kind": "merger",
+  "loss_to_assets": 0.46,
+  "tom_label": "multiple common bond, other",
+  "year_opened": "1969",
+  "quarters_well": 16,
+  "nwr_first_below7": "Q1 2025",
+  "nwr_first_below2": "Q3 2025",
+  "nwr_min": -17.42,
+  "top_loan_label": "vehicle",
+  "top_loan_share": 86.9,
+  "indirect_share_before": 0.0,
+  "participation_share_before": 0.0,
+  "loans_mix_total_m": 1.767,
+  "fund_assets_m": 24400,
+  "fund_q3_losses_m": 106.9,
+  "fund_ytd_losses_m": 119,
+  "fund_ytd_failures": 8,
+  "fund_q3_net_income_m": 120,
+  "year_failures": 9,
+  "year_losses_m": 19.894,
+  "merger_count": 8,
+  "merger_cost_m": 7.478,
+  "loss_share_of_fund": 0.0
+ },
+ "lenses": {
+  "fom": {
+   "tom_code": "98",
+   "tom_label": "multiple common bond, other",
+   "low_income": true,
+   "mdi": false,
+   "year_opened": "1969"
+  },
+  "loan_mix_before": {
+   "total_m": 1.767,
+   "rows": [
+    {
+     "label": "Vehicle",
+     "m": 1.536,
+     "share": 86.9
+    },
+    {
+     "label": "Other unsecured",
+     "m": 0.197,
+     "share": 11.1
+    },
+    {
+     "label": "Everything else",
+     "m": 0.035,
+     "share": 2.0
+    }
+   ],
+   "indirect_share": 0.0,
+   "participation_share": 0.0,
+   "quarter": "Q2 2025"
+  },
+  "loan_mix_first": {
+   "total_m": 1.681,
+   "rows": [
+    {
+     "label": "Vehicle",
+     "m": 1.465,
+     "share": 87.2
+    },
+    {
+     "label": "Other unsecured",
+     "m": 0.208,
+     "share": 12.4
+    }
+   ],
+   "indirect_share": 0.0,
+   "participation_share": 0.0,
+   "quarter": "Q1 2021"
+  },
+  "net_worth": [
+   {
+    "quarter": "Q1 2021",
+    "value": 7.42
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 7.4
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 7.16
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 7.29
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 7.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 7.18
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 7.17
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 7.39
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 7.71
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 8.03
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 8.53
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 8.69
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 8.84
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 8.78
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 8.95
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 8.7
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 4.18
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 2.26
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": -14.69
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": -17.42
+   }
+  ],
+  "fund": {
+   "as_of": "Q3 2026",
+   "total_assets_m": 24400,
+   "q3_losses_m": 106.9,
+   "q3_failures": 2,
+   "ytd_failures": 8,
+   "ytd_losses_m": 119,
+   "q3_net_income_m": 120,
+   "normal_operating_level": "1.33%",
+   "premium_floor": "1.20%",
+   "url": "https://ncua.gov/newsroom/press-release/2026/ncua-board-briefed-2027-2028-budget-share-insurance-fund-regulatory-updates-and-agency",
+   "url_equity": "https://ncua.gov/support-services/share-insurance-fund/equity-ratio-normal-operating-level/projecting-equity-ratio"
+  },
+  "mergers": [
+   {
+    "credit_union": "WeDevelopment Federal Credit Union",
+    "closed": "2026-09-01",
+    "acquirer": "CommunityAmerica Federal Credit Union",
+    "cost_m": null,
+    "source": "https://ncua.gov/newsroom/press-release/2026/wedevelopment-federal-credit-union-merges-communityamerica-federal-credit-union"
+   },
+   {
+    "credit_union": "Beverly Hills City Employees Federal Credit Union",
+    "closed": "2026-06-01",
+    "acquirer": "Nuvision Federal Credit Union",
+    "cost_m": null,
+    "source": "https://ncua.gov/newsroom/press-release/2026/beverly-hills-city-employees-federal-credit-union-merges-nuvision-federal-credit-union"
+   },
+   {
+    "credit_union": "Noteworthy Federal Credit Union",
+    "closed": "2026-04-21",
+    "acquirer": "Cardinal Credit Union",
+    "cost_m": 0.275,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf"
+   },
+   {
+    "credit_union": "North Bay Credit Union",
+    "closed": "2026-03-02",
+    "acquirer": "Alero Financial Credit Union",
+    "cost_m": 4.24,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Teamsters Local 92 Federal Credit Union",
+    "closed": "2025-12-29",
+    "acquirer": "Seven Seventeen Credit Union",
+    "cost_m": 0.787,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Team Financial Federal Credit Union",
+    "closed": "2025-12-23",
+    "acquirer": "Cy-Fair Federal Credit Union",
+    "cost_m": 0.699,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Eastern Kentucky Federal Credit Union",
+    "closed": "2025-06-05",
+    "acquirer": "Commonwealth Federal Credit Union",
+    "cost_m": 1.472,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-september-2025.pdf"
+   },
+   {
+    "credit_union": "Total Community Action Federal Credit Union",
+    "closed": "2025-03-18",
+    "acquirer": "New Orleans Firemen's Federal Credit Union",
+    "cost_m": 0.00537985,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2025.pdf"
+   }
+  ]
+ },
+ "checks": [
+  {
+   "id": "quarters",
+   "status": "info",
+   "detail": "20 quarters of 5300 call reports."
+  },
+  {
+   "id": "net_worth_ratio",
+   "status": "info",
+   "detail": "Computed net worth ratio matches the ratio filed every quarter."
+  },
+  {
+   "id": "texas_gap",
+   "status": "warn",
+   "detail": "The CU Texas ratio is not shown for Q4 2025, when net worth plus loan loss reserves, less intangibles, was zero or negative; the ratio has no meaning there."
+  }
+ ],
+ "sources": [
+  {
+   "label": "NCUA 5300 call report data, Q1 2021 to Q4 2025",
+   "url": "https://ncua.gov/analysis/credit-union-corporate-call-report-data/quarterly-data"
+  },
+  {
+   "label": "NCUA Office of Inspector General",
+   "url": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+  },
+  {
+   "label": "NCUA Office of Inspector General semiannual report",
+   "url": "https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf"
+  }
+ ]
+}

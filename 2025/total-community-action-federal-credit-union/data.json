@@ -1,0 +1,4138 @@
+{
+ "generated": "2026-12-18T01:57:15+00:00",
+ "basis": "NCUA 5300 call report, whole dollars as filed; shown in $ millions",
+ "credit_union": {
+  "name": "Total Community Action Federal Credit Union",
+  "charter": 22581,
+  "city": "New Orleans",
+  "state": "LA",
+  "name_in_call_report": "TOTAL COMMUNITY ACTION"
+ },
+ "failure": {
+  "credit_union": "Total Community Action Federal Credit Union",
+  "charter": 22581,
+  "city": "New Orleans",
+  "state": "LA",
+  "closed": "2025-03-18",
+  "kind": "merger",
+  "slug": "total-community-action-federal-credit-union",
+  "last_call_report": "2024-09",
+  "est_loss_m": 0.00537985,
+  "assets_m": null,
+  "cause": "Weak leadership, high delinquencies and loan losses, and inaccurate books",
+  "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2025.pdf",
+  "source2": null,
+  "ncua_confirmed": true,
+  "acquirer": "New Orleans Firemen's Federal Credit Union"
+ },
+ "prior_period": "2019-09",
+ "prior_raw": {
+  "name": "TOTAL COMMUNITY ACTION",
+  "city": "NEW ORLEANS",
+  "state": "LA",
+  "cu_type": "1",
+  "tom_code": "03",
+  "limited_inc": "1",
+  "year_opened": "1976",
+  "ACCT_010": 1051170.0,
+  "ACCT_018": 935908.0,
+  "ACCT_025B": 591590.0,
+  "ACCT_041B": 12042.0,
+  "ACCT_719": 5694.0,
+  "ACCT_671": 43442.0,
+  "ACCT_300": 0.0,
+  "ACCT_550": 11446.0,
+  "ACCT_551": 157.0,
+  "ACCT_083": 620.0,
+  "ACCT_860C": 0.0,
+  "ACCT_880": 0.0,
+  "ACCT_902": 0.0,
+  "ACCT_068": 0.0,
+  "ACCT_703": 0.0,
+  "ACCT_400A": 0.0,
+  "ACCT_997": 115112.0,
+  "ACCT_998": 1095.0,
+  "ACCT_115": 46018.0,
+  "ACCT_350": 5914.0,
+  "ACCT_117": 1699.0,
+  "ACCT_661A": -1639.0,
+  "ACCT_798A": 0.0,
+  "ACCT_730A": 100.0,
+  "ACCT_730B": 113834.0,
+  "ACCT_385": 135915.0,
+  "ACCT_370": 8663.0,
+  "ACCT_396": 0.0,
+  "ACCT_397": 447012.0,
+  "ACCT_618A": 0.0,
+  "ACCT_619": 0.0,
+  "ACCT_009D2": 0.0,
+  "ACCT_397A": 0.0,
+  "ACCT_698A": 0.0,
+  "ACCT_703A": 0.0,
+  "ACCT_386A": 0.0,
+  "ACCT_386B": 0.0,
+  "ACCT_400T1": 0.0,
+  "ACCT_AS0048": 0.0,
+  "ACCT_IS0017": 0.0
+ },
+ "quarters": [
+  {
+   "quarter": "Q4 2019",
+   "period": "2019-12",
+   "prev_period": "2019-09",
+   "raw": {
+    "name": "TOTAL COMMUNITY ACTION",
+    "city": "NEW ORLEANS",
+    "state": "LA",
+    "cu_type": "1",
+    "tom_code": "03",
+    "limited_inc": "1",
+    "year_opened": "1976",
+    "ACCT_010": 935891.0,
+    "ACCT_018": 823052.0,
+    "ACCT_025B": 620346.0,
+    "ACCT_041B": 19379.0,
+    "ACCT_719": 9325.0,
+    "ACCT_671": 58673.0,
+    "ACCT_300": 3596.0,
+    "ACCT_550": 11471.0,
+    "ACCT_551": 217.0,
+    "ACCT_083": 586.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 0.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 112689.0,
+    "ACCT_998": 1204.0,
+    "ACCT_115": 62505.0,
+    "ACCT_350": 7144.0,
+    "ACCT_117": 2845.0,
+    "ACCT_661A": -4063.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 100.0,
+    "ACCT_730B": 306872.0,
+    "ACCT_385": 165706.0,
+    "ACCT_370": 6037.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 448603.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 16487.0,
+    "ACCT_350": 1230.0,
+    "ACCT_117": 1146.0,
+    "ACCT_671": 15231.0,
+    "ACCT_661A": -2424.0,
+    "ACCT_300": 3596.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 25.0,
+    "ACCT_551": 60.0
+   },
+   "metrics": {
+    "texas_ratio": 15.88,
+    "delinquent_m": 0.019,
+    "allowance_m": 0.009,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 48.12,
+    "delinquency_rate": 3.12,
+    "nim": 6.14,
+    "cost_of_funds": 0.56,
+    "asset_yield": 6.64,
+    "checking_share": 0.0,
+    "outside_share": 0.0,
+    "net_income_m": -0.002,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.015,
+    "net_worth_ratio": 12.04,
+    "net_worth_m": 0.113,
+    "assets_m": 0.936,
+    "loans_m": 0.62,
+    "shares_m": 0.823,
+    "cash_m": 0.307,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 586
+   }
+  },
+  {
+   "quarter": "Q1 2020",
+   "period": "2020-03",
+   "prev_period": "2019-12",
+   "raw": {
+    "name": "TOTAL COMMUNITY ACTION",
+    "city": "NEW ORLEANS",
+    "state": "LA",
+    "cu_type": "1",
+    "tom_code": "03",
+    "limited_inc": "1",
+    "year_opened": "1976",
+    "ACCT_010": 981103.0,
+    "ACCT_018": 866872.0,
+    "ACCT_025B": 579867.0,
+    "ACCT_041B": 0.0,
+    "ACCT_719": 9300.0,
+    "ACCT_671": 13642.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 578.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 0.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 114081.0,
+    "ACCT_998": 1162.0,
+    "ACCT_115": 15181.0,
+    "ACCT_350": 1112.0,
+    "ACCT_117": 965.0,
+    "ACCT_661A": 1392.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 0.0,
+    "ACCT_730B": 394876.0,
+    "ACCT_385": 134373.0,
+    "ACCT_370": 3999.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 441495.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 15181.0,
+    "ACCT_350": 1112.0,
+    "ACCT_117": 965.0,
+    "ACCT_671": 13642.0,
+    "ACCT_661A": 1392.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 0.0,
+    "delinquent_m": 0.0,
+    "allowance_m": 0.009,
+    "intangibles_m": 0.0,
+    "reserve_coverage": null,
+    "delinquency_rate": 0.0,
+    "nim": 5.87,
+    "cost_of_funds": 0.53,
+    "asset_yield": 6.34,
+    "checking_share": 0.0,
+    "outside_share": 0.0,
+    "net_income_m": 0.001,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.014,
+    "net_worth_ratio": 11.63,
+    "net_worth_m": 0.114,
+    "assets_m": 0.981,
+    "loans_m": 0.58,
+    "shares_m": 0.867,
+    "cash_m": 0.395,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 578
+   }
+  },
+  {
+   "quarter": "Q2 2020",
+   "period": "2020-06",
+   "prev_period": "2020-03",
+   "raw": {
+    "name": "TOTAL COMMUNITY ACTION",
+    "city": "NEW ORLEANS",
+    "state": "LA",
+    "cu_type": "1",
+    "tom_code": "03",
+    "limited_inc": "1",
+    "year_opened": "1976",
+    "ACCT_010": 1090290.0,
+    "ACCT_018": 979028.0,
+    "ACCT_025B": 511748.0,
+    "ACCT_041B": 0.0,
+    "ACCT_719": 9300.0,
+    "ACCT_671": 29218.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 600.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 0.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 111112.0,
+    "ACCT_998": 1019.0,
+    "ACCT_115": 27916.0,
+    "ACCT_350": 1770.0,
+    "ACCT_117": 1334.0,
+    "ACCT_661A": -1738.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 0.0,
+    "ACCT_730B": 567169.0,
+    "ACCT_385": 148989.0,
+    "ACCT_370": 1673.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 0.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 12735.0,
+    "ACCT_350": 658.0,
+    "ACCT_117": 369.0,
+    "ACCT_671": 15576.0,
+    "ACCT_661A": -3130.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 0.0,
+    "delinquent_m": 0.0,
+    "allowance_m": 0.009,
+    "intangibles_m": 0.0,
+    "reserve_coverage": null,
+    "delinquency_rate": 0.0,
+    "nim": 4.66,
+    "cost_of_funds": 0.29,
+    "asset_yield": 4.92,
+    "checking_share": 0.0,
+    "outside_share": 0.0,
+    "net_income_m": -0.003,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.016,
+    "net_worth_ratio": 10.19,
+    "net_worth_m": 0.111,
+    "assets_m": 1.09,
+    "loans_m": 0.512,
+    "shares_m": 0.979,
+    "cash_m": 0.567,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 600
+   }
+  },
+  {
+   "quarter": "Q3 2020",
+   "period": "2020-09",
+   "prev_period": "2020-06",
+   "raw": {
+    "name": "TOTAL COMMUNITY ACTION",
+    "city": "NEW ORLEANS",
+    "state": "LA",
+    "cu_type": "1",
+    "tom_code": "03",
+    "limited_inc": "1",
+    "year_opened": "1976",
+    "ACCT_010": 1039025.0,
+    "ACCT_018": 926769.0,
+    "ACCT_025B": 462203.0,
+    "ACCT_041B": 13269.0,
+    "ACCT_719": 9360.0,
+    "ACCT_671": 43346.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 148.0,
+    "ACCT_083": 596.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 0.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 112106.0,
+    "ACCT_998": 1078.0,
+    "ACCT_115": 39583.0,
+    "ACCT_350": 2144.0,
+    "ACCT_117": 5324.0,
+    "ACCT_661A": -583.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 100.0,
+    "ACCT_730B": 567501.0,
+    "ACCT_385": 140671.0,
+    "ACCT_370": 434.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 0.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 11667.0,
+    "ACCT_350": 374.0,
+    "ACCT_117": 3990.0,
+    "ACCT_671": 14128.0,
+    "ACCT_661A": 1155.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 148.0
+   },
+   "metrics": {
+    "texas_ratio": 10.92,
+    "delinquent_m": 0.013,
+    "allowance_m": 0.009,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 70.54,
+    "delinquency_rate": 2.87,
+    "nim": 4.24,
+    "cost_of_funds": 0.16,
+    "asset_yield": 4.38,
+    "checking_share": 0.0,
+    "outside_share": 0.0,
+    "net_income_m": 0.001,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.014,
+    "net_worth_ratio": 10.79,
+    "net_worth_m": 0.112,
+    "assets_m": 1.039,
+    "loans_m": 0.462,
+    "shares_m": 0.927,
+    "cash_m": 0.568,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 596
+   }
+  },
+  {
+   "quarter": "Q4 2020",
+   "period": "2020-12",
+   "prev_period": "2020-09",
+   "raw": {
+    "name": "TOTAL COMMUNITY ACTION",
+    "city": "NEW ORLEANS",
+    "state": "LA",
+    "cu_type": "1",
+    "tom_code": "03",
+    "limited_inc": "1",
+    "year_opened": "1976",
+    "ACCT_010": 926669.0,
+    "ACCT_018": 817763.0,
+    "ACCT_025B": 439254.0,
+    "ACCT_041B": 33206.0,
+    "ACCT_719": 5062.0,
+    "ACCT_671": 58002.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 4378.0,
+    "ACCT_551": 228.0,
+    "ACCT_083": 570.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 0.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 108756.0,
+    "ACCT_998": 1173.0,
+    "ACCT_115": 51063.0,
+    "ACCT_350": 2591.0,
+    "ACCT_117": 5597.0,
+    "ACCT_661A": -3933.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 100.0,
+    "ACCT_730B": 475887.0,
+    "ACCT_385": 109966.0,
+    "ACCT_370": 0.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 0.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 11480.0,
+    "ACCT_350": 447.0,
+    "ACCT_117": 273.0,
+    "ACCT_671": 14656.0,
+    "ACCT_661A": -3350.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 4378.0,
+    "ACCT_551": 80.0
+   },
+   "metrics": {
+    "texas_ratio": 29.17,
+    "delinquent_m": 0.033,
+    "allowance_m": 0.005,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 15.24,
+    "delinquency_rate": 7.56,
+    "nim": 4.49,
+    "cost_of_funds": 0.2,
+    "asset_yield": 4.67,
+    "checking_share": 0.0,
+    "outside_share": 0.0,
+    "net_income_m": -0.003,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.015,
+    "net_worth_ratio": 11.74,
+    "net_worth_m": 0.109,
+    "assets_m": 0.927,
+    "loans_m": 0.439,
+    "shares_m": 0.818,
+    "cash_m": 0.476,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 570
+   }
+  },
+  {
+   "quarter": "Q1 2021",
+   "period": "2021-03",
+   "prev_period": "2020-12",
+   "raw": {
+    "name": "TOTAL COMMUNITY ACTION",
+    "city": "NEW ORLEANS",
+    "state": "LA",
+    "cu_type": "1",
+    "tom_code": "03",
+    "limited_inc": "1",
+    "year_opened": "1976",
+    "ACCT_010": 995281.0,
+    "ACCT_018": 891947.0,
+    "ACCT_025B": 421705.0,
+    "ACCT_041B": 25208.0,
+    "ACCT_719": 5156.0,
+    "ACCT_671": 15537.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 93.0,
+    "ACCT_083": 475.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 0.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 103184.0,
+    "ACCT_998": 1036.0,
+    "ACCT_115": 10660.0,
+    "ACCT_350": 751.0,
+    "ACCT_117": 57.0,
+    "ACCT_661A": -5571.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 100.0,
+    "ACCT_730B": 564291.0,
+    "ACCT_385": 101481.0,
+    "ACCT_370": 0.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 320224.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 10660.0,
+    "ACCT_350": 751.0,
+    "ACCT_117": 57.0,
+    "ACCT_671": 15537.0,
+    "ACCT_661A": -5571.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 93.0
+   },
+   "metrics": {
+    "texas_ratio": 23.27,
+    "delinquent_m": 0.025,
+    "allowance_m": 0.005,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 20.45,
+    "delinquency_rate": 5.98,
+    "nim": 4.12,
+    "cost_of_funds": 0.35,
+    "asset_yield": 4.44,
+    "checking_share": 0.0,
+    "outside_share": 0.0,
+    "net_income_m": -0.006,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.016,
+    "net_worth_ratio": 10.37,
+    "net_worth_m": 0.103,
+    "assets_m": 0.995,
+    "loans_m": 0.422,
+    "shares_m": 0.892,
+    "cash_m": 0.564,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 475
+   }
+  },
+  {
+   "quarter": "Q2 2021",
+   "period": "2021-06",
+   "prev_period": "2021-03",
+   "raw": {
+    "name": "TOTAL COMMUNITY ACTION",
+    "city": "NEW ORLEANS",
+    "state": "LA",
+    "cu_type": "1",
+    "tom_code": "03",
+    "limited_inc": "1",
+    "year_opened": "1976",
+    "ACCT_010": 1044565.0,
+    "ACCT_018": 946566.0,
+    "ACCT_025B": 404464.0,
+    "ACCT_041B": 26045.0,
+    "ACCT_719": 4756.0,
+    "ACCT_671": 33773.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 400.0,
+    "ACCT_551": 93.0,
+    "ACCT_083": 488.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 0.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 97849.0,
+    "ACCT_998": 936.744,
+    "ACCT_115": 21783.0,
+    "ACCT_350": 1338.0,
+    "ACCT_117": 2421.0,
+    "ACCT_661A": -10907.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 100.0,
+    "ACCT_730B": 625363.0,
+    "ACCT_385": 85105.0,
+    "ACCT_370": 0.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 0.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 11123.0,
+    "ACCT_350": 587.0,
+    "ACCT_117": 2364.0,
+    "ACCT_671": 18236.0,
+    "ACCT_661A": -5336.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 400.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 25.38,
+    "delinquent_m": 0.026,
+    "allowance_m": 0.005,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 18.26,
+    "delinquency_rate": 6.44,
+    "nim": 4.13,
+    "cost_of_funds": 0.26,
+    "asset_yield": 4.36,
+    "checking_share": 0.0,
+    "outside_share": 0.0,
+    "net_income_m": -0.005,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.018,
+    "net_worth_ratio": 9.37,
+    "net_worth_m": 0.098,
+    "assets_m": 1.045,
+    "loans_m": 0.404,
+    "shares_m": 0.947,
+    "cash_m": 0.625,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 488
+   }
+  },
+  {
+   "quarter": "Q3 2021",
+   "period": "2021-09",
+   "prev_period": "2021-06",
+   "raw": {
+    "name": "TOTAL COMMUNITY ACTION",
+    "city": "New Orleans",
+    "state": "LA",
+    "cu_type": "1",
+    "tom_code": "03",
+    "limited_inc": "1",
+    "year_opened": "1976",
+    "ACCT_010": 1061182.0,
+    "ACCT_018": 962489.0,
+    "ACCT_025B": 409423.0,
+    "ACCT_041B": 16473.0,
+    "ACCT_719": 4879.0,
+    "ACCT_671": 46627.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 217.0,
+    "ACCT_083": 490.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 0.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 98543.0,
+    "ACCT_998": 928.6154,
+    "ACCT_115": 32216.0,
+    "ACCT_350": 1729.0,
+    "ACCT_117": 5927.0,
+    "ACCT_661A": -10213.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 100.0,
+    "ACCT_730B": 638864.0,
+    "ACCT_385": 77922.0,
+    "ACCT_370": 0.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 295747.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 10433.0,
+    "ACCT_350": 391.0,
+    "ACCT_117": 3506.0,
+    "ACCT_671": 12854.0,
+    "ACCT_661A": 694.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": -400.0,
+    "ACCT_551": 124.0
+   },
+   "metrics": {
+    "texas_ratio": 15.93,
+    "delinquent_m": 0.016,
+    "allowance_m": 0.005,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 29.62,
+    "delinquency_rate": 4.02,
+    "nim": 3.82,
+    "cost_of_funds": 0.16,
+    "asset_yield": 3.96,
+    "checking_share": 0.0,
+    "outside_share": 0.0,
+    "net_income_m": 0.001,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.013,
+    "net_worth_ratio": 9.29,
+    "net_worth_m": 0.099,
+    "assets_m": 1.061,
+    "loans_m": 0.409,
+    "shares_m": 0.962,
+    "cash_m": 0.639,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 490
+   }
+  },
+  {
+   "quarter": "Q4 2021",
+   "period": "2021-12",
+   "prev_period": "2021-09",
+   "raw": {
+    "name": "TOTAL COMMUNITY ACTION",
+    "city": "New Orleans",
+    "state": "LA",
+    "cu_type": "1",
+    "tom_code": "03",
+    "limited_inc": "1",
+    "year_opened": "1976",
+    "ACCT_010": 920200.0,
+    "ACCT_018": 829533.0,
+    "ACCT_025B": 458995.0,
+    "ACCT_041B": 24840.0,
+    "ACCT_719": 10906.0,
+    "ACCT_671": 65588.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 1.0,
+    "ACCT_551": 2121.0,
+    "ACCT_083": 624.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 0.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 90517.0,
+    "ACCT_998": 983.6666,
+    "ACCT_115": 43250.0,
+    "ACCT_350": 2231.0,
+    "ACCT_117": 6331.0,
+    "ACCT_661A": -18238.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 100.0,
+    "ACCT_730B": 456057.0,
+    "ACCT_385": 95554.0,
+    "ACCT_370": 0.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 332058.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 11034.0,
+    "ACCT_350": 502.0,
+    "ACCT_117": 404.0,
+    "ACCT_671": 18961.0,
+    "ACCT_661A": -8025.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 1.0,
+    "ACCT_551": 1904.0
+   },
+   "metrics": {
+    "texas_ratio": 24.49,
+    "delinquent_m": 0.025,
+    "allowance_m": 0.011,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 43.9,
+    "delinquency_rate": 5.41,
+    "nim": 4.25,
+    "cost_of_funds": 0.22,
+    "asset_yield": 4.46,
+    "checking_share": 0.0,
+    "outside_share": 0.0,
+    "net_income_m": -0.008,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.019,
+    "net_worth_ratio": 9.84,
+    "net_worth_m": 0.091,
+    "assets_m": 0.92,
+    "loans_m": 0.459,
+    "shares_m": 0.83,
+    "cash_m": 0.456,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 624
+   }
+  },
+  {
+   "quarter": "Q1 2022",
+   "period": "2022-03",
+   "prev_period": "2021-12",
+   "raw": {
+    "name": "TOTAL COMMUNITY ACTION",
+    "city": "New Orleans",
+    "state": "LA",
+    "cu_type": "1",
+    "tom_code": "03",
+    "limited_inc": "1",
+    "ismdi": "1",
+    "year_opened": "1976",
+    "ACCT_010": 1023814.0,
+    "ACCT_018": 939068.0,
+    "ACCT_025B": 435179.0,
+    "ACCT_041B": 33547.0,
+    "ACCT_719": 11023.0,
+    "ACCT_671": 14618.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 117.0,
+    "ACCT_083": 559.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 0.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 84596.0,
+    "ACCT_998": 826.0,
+    "ACCT_115": 11133.0,
+    "ACCT_350": 2554.0,
+    "ACCT_117": 118.0,
+    "ACCT_661A": -5921.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 100.0,
+    "ACCT_730B": 590336.0,
+    "ACCT_385": 87143.0,
+    "ACCT_370": 0.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 321794.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 590436.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 11133.0,
+    "ACCT_350": 2554.0,
+    "ACCT_117": 118.0,
+    "ACCT_671": 14618.0,
+    "ACCT_661A": -5921.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 117.0
+   },
+   "metrics": {
+    "texas_ratio": 35.08,
+    "delinquent_m": 0.034,
+    "allowance_m": 0.011,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 32.86,
+    "delinquency_rate": 7.71,
+    "nim": 3.53,
+    "cost_of_funds": 1.16,
+    "asset_yield": 4.58,
+    "checking_share": 0.0,
+    "outside_share": 0.0,
+    "net_income_m": -0.006,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.015,
+    "net_worth_ratio": 8.26,
+    "net_worth_m": 0.085,
+    "assets_m": 1.024,
+    "loans_m": 0.435,
+    "shares_m": 0.939,
+    "cash_m": 0.59,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 559
+   }
+  },
+  {
+   "quarter": "Q2 2022",
+   "period": "2022-06",
+   "prev_period": "2022-03",
+   "raw": {
+    "name": "TOTAL COMMUNITY ACTION",
+    "city": "New Orleans",
+    "state": "LA",
+    "cu_type": "1",
+    "tom_code": "03",
+    "limited_inc": "1",
+    "ismdi": "1",
+    "year_opened": "1976",
+    "ACCT_010": 1013113.0,
+    "ACCT_018": 931485.0,
+    "ACCT_025B": 453804.0,
+    "ACCT_041B": 43540.0,
+    "ACCT_719": 13237.0,
+    "ACCT_671": 27513.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 2215.0,
+    "ACCT_083": 532.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 0.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 81628.0,
+    "ACCT_998": 806.0,
+    "ACCT_115": 21327.0,
+    "ACCT_350": 3065.0,
+    "ACCT_117": 362.0,
+    "ACCT_661A": -8889.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 264539.0,
+    "ACCT_730B": 287777.0,
+    "ACCT_385": 96274.0,
+    "ACCT_370": 0.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 335024.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 552316.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 10194.0,
+    "ACCT_350": 511.0,
+    "ACCT_117": 244.0,
+    "ACCT_671": 12895.0,
+    "ACCT_661A": -2968.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 2098.0
+   },
+   "metrics": {
+    "texas_ratio": 45.9,
+    "delinquent_m": 0.044,
+    "allowance_m": 0.013,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 30.4,
+    "delinquency_rate": 9.59,
+    "nim": 3.8,
+    "cost_of_funds": 0.22,
+    "asset_yield": 4.0,
+    "checking_share": 0.0,
+    "outside_share": 0.0,
+    "net_income_m": -0.003,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.013,
+    "net_worth_ratio": 8.06,
+    "net_worth_m": 0.082,
+    "assets_m": 1.013,
+    "loans_m": 0.454,
+    "shares_m": 0.931,
+    "cash_m": 0.552,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 532
+   }
+  },
+  {
+   "quarter": "Q3 2022",
+   "period": "2022-09",
+   "prev_period": "2022-06",
+   "raw": {
+    "name": "TOTAL COMMUNITY ACTION",
+    "city": "New Orleans",
+    "state": "LA",
+    "cu_type": "1",
+    "tom_code": "03",
+    "limited_inc": "1",
+    "ismdi": "1",
+    "year_opened": "1976",
+    "ACCT_010": 920226.0,
+    "ACCT_018": 860474.0,
+    "ACCT_025B": 406931.0,
+    "ACCT_041B": 57354.0,
+    "ACCT_719": 16342.0,
+    "ACCT_671": 38451.0,
+    "ACCT_300": 21000.0,
+    "ACCT_550": 19463.0,
+    "ACCT_551": 1560.0,
+    "ACCT_083": 653.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 0.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 59752.0,
+    "ACCT_998": 649.0,
+    "ACCT_115": 31214.0,
+    "ACCT_350": 3065.0,
+    "ACCT_117": 537.0,
+    "ACCT_661A": -30765.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 100.0,
+    "ACCT_730B": 509307.0,
+    "ACCT_385": 101607.0,
+    "ACCT_370": 0.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 288012.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 509407.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 9887.0,
+    "ACCT_350": 0.0,
+    "ACCT_117": 175.0,
+    "ACCT_671": 10938.0,
+    "ACCT_661A": -21876.0,
+    "ACCT_300": 21000.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 19463.0,
+    "ACCT_551": -655.0
+   },
+   "metrics": {
+    "texas_ratio": 75.37,
+    "delinquent_m": 0.057,
+    "allowance_m": 0.016,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 28.49,
+    "delinquency_rate": 14.09,
+    "nim": 4.09,
+    "cost_of_funds": 0.0,
+    "asset_yield": 4.09,
+    "checking_share": 0.0,
+    "outside_share": 0.0,
+    "net_income_m": -0.022,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.011,
+    "net_worth_ratio": 6.49,
+    "net_worth_m": 0.06,
+    "assets_m": 0.92,
+    "loans_m": 0.407,
+    "shares_m": 0.86,
+    "cash_m": 0.509,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 653
+   }
+  },
+  {
+   "quarter": "Q4 2022",
+   "period": "2022-12",
+   "prev_period": "2022-09",
+   "raw": {
+    "name": "TOTAL COMMUNITY ACTION",
+    "city": "New Orleans",
+    "state": "LA",
+    "cu_type": "1",
+    "tom_code": "03",
+    "limited_inc": "1",
+    "ismdi": "1",
+    "year_opened": "1976",
+    "ACCT_010": 787497.0,
+    "ACCT_018": 729272.0,
+    "ACCT_025B": 433235.0,
+    "ACCT_041B": 61287.0,
+    "ACCT_719": 17611.0,
+    "ACCT_671": 50062.0,
+    "ACCT_300": 21000.0,
+    "ACCT_550": 19463.0,
+    "ACCT_551": 5169.0,
+    "ACCT_083": 656.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 0.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 58225.0,
+    "ACCT_998": 739.0,
+    "ACCT_115": 41336.0,
+    "ACCT_350": 3958.0,
+    "ACCT_117": 1392.0,
+    "ACCT_661A": -32292.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 100.0,
+    "ACCT_730B": 351543.0,
+    "ACCT_385": 119516.0,
+    "ACCT_370": 0.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 297916.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 351643.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 10122.0,
+    "ACCT_350": 893.0,
+    "ACCT_117": 855.0,
+    "ACCT_671": 11611.0,
+    "ACCT_661A": -1527.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 3609.0
+   },
+   "metrics": {
+    "texas_ratio": 80.82,
+    "delinquent_m": 0.061,
+    "allowance_m": 0.018,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 28.74,
+    "delinquency_rate": 14.15,
+    "nim": 4.32,
+    "cost_of_funds": 0.45,
+    "asset_yield": 4.74,
+    "checking_share": 0.0,
+    "outside_share": 0.0,
+    "net_income_m": -0.002,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.012,
+    "net_worth_ratio": 7.39,
+    "net_worth_m": 0.058,
+    "assets_m": 0.787,
+    "loans_m": 0.433,
+    "shares_m": 0.729,
+    "cash_m": 0.352,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 656
+   }
+  },
+  {
+   "quarter": "Q1 2023",
+   "period": "2023-03",
+   "prev_period": "2022-12",
+   "raw": {
+    "name": "TOTAL COMMUNITY ACTION",
+    "city": "New Orleans",
+    "state": "LA",
+    "cu_type": "1",
+    "tom_code": "03",
+    "limited_inc": "1",
+    "ismdi": "1",
+    "year_opened": "1976",
+    "ACCT_010": 856159.0,
+    "ACCT_018": 797324.0,
+    "ACCT_025B": 475969.0,
+    "ACCT_041B": 47257.0,
+    "ACCT_719": 17980.0,
+    "ACCT_671": 11720.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 559.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 0.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 58835.0,
+    "ACCT_998": 687.0,
+    "ACCT_115": 12169.0,
+    "ACCT_350": 359.0,
+    "ACCT_117": 520.0,
+    "ACCT_661A": 610.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 100.0,
+    "ACCT_730B": 377839.0,
+    "ACCT_385": 44449.0,
+    "ACCT_370": 0.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 431520.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 377939.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 12169.0,
+    "ACCT_350": 359.0,
+    "ACCT_117": 520.0,
+    "ACCT_671": 11720.0,
+    "ACCT_661A": 610.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 61.52,
+    "delinquent_m": 0.047,
+    "allowance_m": 0.018,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 38.05,
+    "delinquency_rate": 9.93,
+    "nim": 5.75,
+    "cost_of_funds": 0.19,
+    "asset_yield": 5.92,
+    "checking_share": 0.0,
+    "outside_share": 0.0,
+    "net_income_m": 0.001,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.012,
+    "net_worth_ratio": 6.87,
+    "net_worth_m": 0.059,
+    "assets_m": 0.856,
+    "loans_m": 0.476,
+    "shares_m": 0.797,
+    "cash_m": 0.378,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 559
+   }
+  },
+  {
+   "quarter": "Q2 2023",
+   "period": "2023-06",
+   "prev_period": "2023-03",
+   "raw": {
+    "name": "TOTAL COMMUNITY ACTION",
+    "city": "New Orleans",
+    "state": "LA",
+    "cu_type": "1",
+    "tom_code": "03",
+    "limited_inc": "1",
+    "ismdi": "1",
+    "year_opened": "1976",
+    "ACCT_010": 827514.0,
+    "ACCT_018": 772214.0,
+    "ACCT_025B": 457420.0,
+    "ACCT_041B": 53843.0,
+    "ACCT_719": 24692.0,
+    "ACCT_671": 27048.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 2441.0,
+    "ACCT_551": 9522.0,
+    "ACCT_083": 618.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 0.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 55300.0,
+    "ACCT_998": 668.0,
+    "ACCT_115": 24040.0,
+    "ACCT_350": 706.0,
+    "ACCT_117": 789.0,
+    "ACCT_661A": -2925.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 100.0,
+    "ACCT_730B": 221418.0,
+    "ACCT_385": 124369.0,
+    "ACCT_370": 0.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 321077.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 371518.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 11871.0,
+    "ACCT_350": 347.0,
+    "ACCT_117": 269.0,
+    "ACCT_671": 15328.0,
+    "ACCT_661A": -3535.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 2441.0,
+    "ACCT_551": 9522.0
+   },
+   "metrics": {
+    "texas_ratio": 67.31,
+    "delinquent_m": 0.054,
+    "allowance_m": 0.025,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 45.86,
+    "delinquency_rate": 11.77,
+    "nim": 5.48,
+    "cost_of_funds": 0.18,
+    "asset_yield": 5.64,
+    "checking_share": 0.0,
+    "outside_share": 0.0,
+    "net_income_m": -0.004,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.015,
+    "net_worth_ratio": 6.68,
+    "net_worth_m": 0.055,
+    "assets_m": 0.828,
+    "loans_m": 0.457,
+    "shares_m": 0.772,
+    "cash_m": 0.372,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 618
+   }
+  },
+  {
+   "quarter": "Q3 2023",
+   "period": "2023-09",
+   "prev_period": "2023-06",
+   "raw": {
+    "name": "TOTAL COMMUNITY ACTION",
+    "city": "New Orleans",
+    "state": "LA",
+    "cu_type": "1",
+    "tom_code": "03",
+    "limited_inc": "1",
+    "ismdi": "1",
+    "year_opened": "1976",
+    "ACCT_010": 846900.0,
+    "ACCT_018": 793490.0,
+    "ACCT_025B": 454676.0,
+    "ACCT_041B": 51723.0,
+    "ACCT_719": 28000.0,
+    "ACCT_671": 39156.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 3554.0,
+    "ACCT_083": 410.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 0.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 53410.0,
+    "ACCT_998": 631.0,
+    "ACCT_115": 34164.0,
+    "ACCT_350": 1049.0,
+    "ACCT_117": 1108.0,
+    "ACCT_661A": -4933.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 100.0,
+    "ACCT_730B": 296738.0,
+    "ACCT_385": 119656.0,
+    "ACCT_370": 0.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 326836.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 396838.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 10124.0,
+    "ACCT_350": 343.0,
+    "ACCT_117": 319.0,
+    "ACCT_671": 12108.0,
+    "ACCT_661A": -2008.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": -2441.0,
+    "ACCT_551": -5968.0
+   },
+   "metrics": {
+    "texas_ratio": 63.53,
+    "delinquent_m": 0.052,
+    "allowance_m": 0.028,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 54.13,
+    "delinquency_rate": 11.38,
+    "nim": 4.67,
+    "cost_of_funds": 0.18,
+    "asset_yield": 4.84,
+    "checking_share": 0.0,
+    "outside_share": 0.0,
+    "net_income_m": -0.002,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.012,
+    "net_worth_ratio": 6.31,
+    "net_worth_m": 0.053,
+    "assets_m": 0.847,
+    "loans_m": 0.455,
+    "shares_m": 0.793,
+    "cash_m": 0.397,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 410
+   }
+  },
+  {
+   "quarter": "Q4 2023",
+   "period": "2023-12",
+   "prev_period": "2023-09",
+   "raw": {
+    "name": "TOTAL COMMUNITY ACTION",
+    "city": "New Orleans",
+    "state": "LA",
+    "cu_type": "1",
+    "tom_code": "03",
+    "limited_inc": "1",
+    "ismdi": "1",
+    "year_opened": "1976",
+    "ACCT_010": 746193.0,
+    "ACCT_018": 688373.0,
+    "ACCT_025B": 437900.0,
+    "ACCT_041B": 33769.0,
+    "ACCT_719": 5720.0,
+    "ACCT_671": 48748.0,
+    "ACCT_300": 1551.0,
+    "ACCT_550": 15004.0,
+    "ACCT_551": 15919.0,
+    "ACCT_083": 656.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 0.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 57820.0,
+    "ACCT_998": 775.0,
+    "ACCT_115": 49700.0,
+    "ACCT_350": 1498.0,
+    "ACCT_117": 1575.0,
+    "ACCT_661A": -522.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 100.0,
+    "ACCT_730B": 290526.0,
+    "ACCT_385": 111302.0,
+    "ACCT_370": 0.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 326597.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 290626.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 15536.0,
+    "ACCT_350": 449.0,
+    "ACCT_117": 467.0,
+    "ACCT_671": 9592.0,
+    "ACCT_661A": 4411.0,
+    "ACCT_300": 1551.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 15004.0,
+    "ACCT_551": 12365.0
+   },
+   "metrics": {
+    "texas_ratio": 53.15,
+    "delinquent_m": 0.034,
+    "allowance_m": 0.006,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 16.94,
+    "delinquency_rate": 7.71,
+    "nim": 7.58,
+    "cost_of_funds": 0.24,
+    "asset_yield": 7.8,
+    "checking_share": 0.0,
+    "outside_share": 0.0,
+    "net_income_m": 0.004,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.01,
+    "net_worth_ratio": 7.75,
+    "net_worth_m": 0.058,
+    "assets_m": 0.746,
+    "loans_m": 0.438,
+    "shares_m": 0.688,
+    "cash_m": 0.291,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 656
+   }
+  },
+  {
+   "quarter": "Q1 2024",
+   "period": "2024-03",
+   "prev_period": "2023-12",
+   "raw": {
+    "name": "TOTAL COMMUNITY ACTION",
+    "city": "New Orleans",
+    "state": "LA",
+    "cu_type": "1",
+    "tom_code": "03",
+    "limited_inc": "1",
+    "ismdi": "1",
+    "year_opened": "1976",
+    "ACCT_010": 732222.0,
+    "ACCT_018": 676428.0,
+    "ACCT_025B": 430215.0,
+    "ACCT_041B": 32548.0,
+    "ACCT_719": 7256.0,
+    "ACCT_671": 11802.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 1536.0,
+    "ACCT_083": 504.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 0.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 55794.0,
+    "ACCT_998": 762.0,
+    "ACCT_115": 9519.0,
+    "ACCT_350": 310.0,
+    "ACCT_117": 566.0,
+    "ACCT_661A": -2027.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 100.0,
+    "ACCT_730B": 282830.0,
+    "ACCT_385": 106291.0,
+    "ACCT_370": 0.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 323924.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 296904.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 9519.0,
+    "ACCT_350": 310.0,
+    "ACCT_117": 566.0,
+    "ACCT_671": 11802.0,
+    "ACCT_661A": -2027.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 1536.0
+   },
+   "metrics": {
+    "texas_ratio": 51.62,
+    "delinquent_m": 0.033,
+    "allowance_m": 0.007,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 22.29,
+    "delinquency_rate": 7.57,
+    "nim": 4.98,
+    "cost_of_funds": 0.18,
+    "asset_yield": 5.15,
+    "checking_share": 0.0,
+    "outside_share": 0.0,
+    "net_income_m": -0.002,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.012,
+    "net_worth_ratio": 7.62,
+    "net_worth_m": 0.056,
+    "assets_m": 0.732,
+    "loans_m": 0.43,
+    "shares_m": 0.676,
+    "cash_m": 0.297,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 504
+   }
+  },
+  {
+   "quarter": "Q2 2024",
+   "period": "2024-06",
+   "prev_period": "2024-03",
+   "raw": {
+    "name": "TOTAL COMMUNITY ACTION",
+    "city": "New Orleans",
+    "state": "LA",
+    "cu_type": "1",
+    "tom_code": "03",
+    "limited_inc": "1",
+    "ismdi": "1",
+    "year_opened": "1976",
+    "ACCT_010": 740495.0,
+    "ACCT_018": 734424.0,
+    "ACCT_025B": 386968.0,
+    "ACCT_041B": 5.0,
+    "ACCT_719": 8187.0,
+    "ACCT_671": 74911.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 19143.0,
+    "ACCT_551": 524.0,
+    "ACCT_083": 600.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 0.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 6071.0,
+    "ACCT_998": 82.0,
+    "ACCT_115": 22675.0,
+    "ACCT_350": 310.0,
+    "ACCT_117": 796.0,
+    "ACCT_661A": -51750.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 100.0,
+    "ACCT_730B": 349662.0,
+    "ACCT_385": 99892.0,
+    "ACCT_370": 0.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 287076.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 349762.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 13156.0,
+    "ACCT_350": 0.0,
+    "ACCT_117": 230.0,
+    "ACCT_671": 63109.0,
+    "ACCT_661A": -49723.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 19143.0,
+    "ACCT_551": -1012.0
+   },
+   "metrics": {
+    "texas_ratio": 0.04,
+    "delinquent_m": 0.0,
+    "allowance_m": 0.008,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 163740.0,
+    "delinquency_rate": 0.0,
+    "nim": 7.15,
+    "cost_of_funds": 0.0,
+    "asset_yield": 7.15,
+    "checking_share": 0.0,
+    "outside_share": 0.0,
+    "net_income_m": -0.05,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.063,
+    "net_worth_ratio": 0.82,
+    "net_worth_m": 0.006,
+    "assets_m": 0.74,
+    "loans_m": 0.387,
+    "shares_m": 0.734,
+    "cash_m": 0.35,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 600
+   }
+  },
+  {
+   "quarter": "Q3 2024",
+   "period": "2024-09",
+   "prev_period": "2024-06",
+   "raw": {
+    "name": "TOTAL COMMUNITY ACTION",
+    "city": "New Orleans",
+    "state": "LA",
+    "cu_type": "1",
+    "tom_code": "03",
+    "limited_inc": "1",
+    "ismdi": "1",
+    "year_opened": "1976",
+    "ACCT_010": 726354.0,
+    "ACCT_018": 723107.0,
+    "ACCT_025B": 342317.0,
+    "ACCT_041B": 19351.0,
+    "ACCT_719": 10124.0,
+    "ACCT_671": 69610.0,
+    "ACCT_300": 17852.0,
+    "ACCT_550": 19143.0,
+    "ACCT_551": 5695.0,
+    "ACCT_083": 600.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 0.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 3247.0,
+    "ACCT_998": 45.0,
+    "ACCT_115": 32248.0,
+    "ACCT_350": 310.0,
+    "ACCT_117": 950.0,
+    "ACCT_661A": -54574.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 100.0,
+    "ACCT_730B": 332110.0,
+    "ACCT_385": 94612.0,
+    "ACCT_370": 0.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 247705.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 382210.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 9573.0,
+    "ACCT_350": 0.0,
+    "ACCT_117": 154.0,
+    "ACCT_671": -5301.0,
+    "ACCT_661A": -2824.0,
+    "ACCT_300": 17852.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 5171.0
+   },
+   "metrics": {
+    "texas_ratio": 144.72,
+    "delinquent_m": 0.019,
+    "allowance_m": 0.01,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 52.32,
+    "delinquency_rate": 5.65,
+    "nim": 5.22,
+    "cost_of_funds": 0.0,
+    "asset_yield": 5.22,
+    "checking_share": 0.0,
+    "outside_share": 0.0,
+    "net_income_m": -0.003,
+    "provision_m": 0.0,
+    "noninterest_expense_m": -0.005,
+    "net_worth_ratio": 0.45,
+    "net_worth_m": 0.003,
+    "assets_m": 0.726,
+    "loans_m": 0.342,
+    "shares_m": 0.723,
+    "cash_m": 0.382,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 600
+   }
+  }
+ ],
+ "series": {
+  "texas_ratio": [
+   {
+    "quarter": "Q4 2019",
+    "value": 15.88
+   },
+   {
+    "quarter": "Q1 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 10.92
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 29.17
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 23.27
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 25.38
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 15.93
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 24.49
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 35.08
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 45.9
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 75.37
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 80.82
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 61.52
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 67.31
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 63.53
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 53.15
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 51.62
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.04
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 144.72
+   }
+  ],
+  "delinquent_m": [
+   {
+    "quarter": "Q4 2019",
+    "value": 0.019
+   },
+   {
+    "quarter": "Q1 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 0.013
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.033
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.025
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.026
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.016
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.025
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.034
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.044
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.057
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.061
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.047
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.054
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.052
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.034
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.033
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.019
+   }
+  ],
+  "allowance_m": [
+   {
+    "quarter": "Q4 2019",
+    "value": 0.009
+   },
+   {
+    "quarter": "Q1 2020",
+    "value": 0.009
+   },
+   {
+    "quarter": "Q2 2020",
+    "value": 0.009
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 0.009
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.005
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.005
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.005
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.005
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.011
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.011
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.013
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.016
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.018
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.018
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.025
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.028
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.006
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.007
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.008
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.01
+   }
+  ],
+  "intangibles_m": [
+   {
+    "quarter": "Q4 2019",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   }
+  ],
+  "reserve_coverage": [
+   {
+    "quarter": "Q4 2019",
+    "value": 48.12
+   },
+   {
+    "quarter": "Q1 2020",
+    "value": null
+   },
+   {
+    "quarter": "Q2 2020",
+    "value": null
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 70.54
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 15.24
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 20.45
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 18.26
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 29.62
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 43.9
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 32.86
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 30.4
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 28.49
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 28.74
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 38.05
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 45.86
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 54.13
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 16.94
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 22.29
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 163740.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 52.32
+   }
+  ],
+  "delinquency_rate": [
+   {
+    "quarter": "Q4 2019",
+    "value": 3.12
+   },
+   {
+    "quarter": "Q1 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 2.87
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 7.56
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 5.98
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 6.44
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 4.02
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 5.41
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 7.71
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 9.59
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 14.09
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 14.15
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 9.93
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 11.77
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 11.38
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 7.71
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 7.57
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 5.65
+   }
+  ],
+  "nim": [
+   {
+    "quarter": "Q4 2019",
+    "value": 6.14
+   },
+   {
+    "quarter": "Q1 2020",
+    "value": 5.87
+   },
+   {
+    "quarter": "Q2 2020",
+    "value": 4.66
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 4.24
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 4.49
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 4.12
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 4.13
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 3.82
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 4.25
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 3.53
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 3.8
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 4.09
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 4.32
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 5.75
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 5.48
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 4.67
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 7.58
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 4.98
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 7.15
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 5.22
+   }
+  ],
+  "cost_of_funds": [
+   {
+    "quarter": "Q4 2019",
+    "value": 0.56
+   },
+   {
+    "quarter": "Q1 2020",
+    "value": 0.53
+   },
+   {
+    "quarter": "Q2 2020",
+    "value": 0.29
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 0.16
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.2
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.35
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.26
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.16
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.22
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 1.16
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.22
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.45
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.19
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.18
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.18
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.24
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.18
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   }
+  ],
+  "asset_yield": [
+   {
+    "quarter": "Q4 2019",
+    "value": 6.64
+   },
+   {
+    "quarter": "Q1 2020",
+    "value": 6.34
+   },
+   {
+    "quarter": "Q2 2020",
+    "value": 4.92
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 4.38
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 4.67
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 4.44
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 4.36
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 3.96
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 4.46
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 4.58
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 4.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 4.09
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 4.74
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 5.92
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 5.64
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 4.84
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 7.8
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 5.15
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 7.15
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 5.22
+   }
+  ],
+  "checking_share": [
+   {
+    "quarter": "Q4 2019",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   }
+  ],
+  "outside_share": [
+   {
+    "quarter": "Q4 2019",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   }
+  ],
+  "net_income_m": [
+   {
+    "quarter": "Q4 2019",
+    "value": -0.002
+   },
+   {
+    "quarter": "Q1 2020",
+    "value": 0.001
+   },
+   {
+    "quarter": "Q2 2020",
+    "value": -0.003
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 0.001
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": -0.003
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": -0.006
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": -0.005
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.001
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": -0.008
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": -0.006
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": -0.003
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": -0.022
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": -0.002
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.001
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": -0.004
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": -0.002
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.004
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": -0.002
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": -0.05
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": -0.003
+   }
+  ],
+  "provision_m": [
+   {
+    "quarter": "Q4 2019",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   }
+  ],
+  "noninterest_expense_m": [
+   {
+    "quarter": "Q4 2019",
+    "value": 0.015
+   },
+   {
+    "quarter": "Q1 2020",
+    "value": 0.014
+   },
+   {
+    "quarter": "Q2 2020",
+    "value": 0.016
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 0.014
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.015
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.016
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.018
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.013
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.019
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.015
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.013
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.011
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.012
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.012
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.015
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.012
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.01
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.012
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.063
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": -0.005
+   }
+  ],
+  "net_worth_ratio": [
+   {
+    "quarter": "Q4 2019",
+    "value": 12.04
+   },
+   {
+    "quarter": "Q1 2020",
+    "value": 11.63
+   },
+   {
+    "quarter": "Q2 2020",
+    "value": 10.19
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 10.79
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 11.74
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 10.37
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 9.37
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 9.29
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 9.84
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 8.26
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 8.06
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 6.49
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 7.39
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 6.87
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 6.68
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 6.31
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 7.75
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 7.62
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.82
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.45
+   }
+  ],
+  "net_worth_m": [
+   {
+    "quarter": "Q4 2019",
+    "value": 0.113
+   },
+   {
+    "quarter": "Q1 2020",
+    "value": 0.114
+   },
+   {
+    "quarter": "Q2 2020",
+    "value": 0.111
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 0.112
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.109
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.103
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.098
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.099
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.091
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.085
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.082
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.06
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.058
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.059
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.055
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.053
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.058
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.056
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.006
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.003
+   }
+  ],
+  "assets_m": [
+   {
+    "quarter": "Q4 2019",
+    "value": 0.936
+   },
+   {
+    "quarter": "Q1 2020",
+    "value": 0.981
+   },
+   {
+    "quarter": "Q2 2020",
+    "value": 1.09
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 1.039
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.927
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.995
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 1.045
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 1.061
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.92
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 1.024
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 1.013
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.92
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.787
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.856
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.828
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.847
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.746
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.732
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.74
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.726
+   }
+  ],
+  "loans_m": [
+   {
+    "quarter": "Q4 2019",
+    "value": 0.62
+   },
+   {
+    "quarter": "Q1 2020",
+    "value": 0.58
+   },
+   {
+    "quarter": "Q2 2020",
+    "value": 0.512
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 0.462
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.439
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.422
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.404
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.409
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.459
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.435
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.454
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.407
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.433
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.476
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.457
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.455
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.438
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.43
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.387
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.342
+   }
+  ],
+  "shares_m": [
+   {
+    "quarter": "Q4 2019",
+    "value": 0.823
+   },
+   {
+    "quarter": "Q1 2020",
+    "value": 0.867
+   },
+   {
+    "quarter": "Q2 2020",
+    "value": 0.979
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 0.927
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.818
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.892
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.947
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.962
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.83
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.939
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.931
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.86
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.729
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.797
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.772
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.793
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.688
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.676
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.734
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.723
+   }
+  ],
+  "cash_m": [
+   {
+    "quarter": "Q4 2019",
+    "value": 0.307
+   },
+   {
+    "quarter": "Q1 2020",
+    "value": 0.395
+   },
+   {
+    "quarter": "Q2 2020",
+    "value": 0.567
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 0.568
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.476
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.564
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.625
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.639
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.456
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.59
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.552
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.509
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.352
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.378
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.372
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.397
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.291
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.297
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.35
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.382
+   }
+  ],
+  "nonmember_m": [
+   {
+    "quarter": "Q4 2019",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   }
+  ],
+  "borrowings_m": [
+   {
+    "quarter": "Q4 2019",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   }
+  ],
+  "members": [
+   {
+    "quarter": "Q4 2019",
+    "value": 586
+   },
+   {
+    "quarter": "Q1 2020",
+    "value": 578
+   },
+   {
+    "quarter": "Q2 2020",
+    "value": 600
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 596
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 570
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 475
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 488
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 490
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 624
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 559
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 532
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 653
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 656
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 559
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 618
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 410
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 656
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 504
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 600
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 600
+   }
+  ]
+ },
+ "facts": {
+  "first_quarter": "Q4 2019",
+  "last_quarter": "Q3 2024",
+  "n_quarters": 20,
+  "texas_first": 15.88,
+  "texas_last": 144.72,
+  "delinquent_first_m": 0.019,
+  "delinquent_last_m": 0.019,
+  "allowance_first_m": 0.009,
+  "allowance_last_m": 0.01,
+  "coverage_first": 48.12,
+  "coverage_last": 52.32,
+  "delinquency_rate_first": 3.12,
+  "delinquency_rate_last": 5.65,
+  "nim_first": 6.14,
+  "nim_last": 5.22,
+  "cof_first": 0.56,
+  "cof_last": 0.0,
+  "yield_first": 6.64,
+  "yield_last": 5.22,
+  "checking_first": 0.0,
+  "checking_last": 0.0,
+  "outside_first": 0.0,
+  "outside_last": 0.0,
+  "nwr_first": 12.04,
+  "nwr_last": 0.45,
+  "net_worth_first_m": 0.113,
+  "net_worth_last_m": 0.003,
+  "assets_first_m": 0.936,
+  "assets_last_m": 0.726,
+  "loans_first_m": 0.62,
+  "loans_last_m": 0.342,
+  "shares_first_m": 0.823,
+  "shares_last_m": 0.723,
+  "cash_first_m": 0.307,
+  "cash_last_m": 0.382,
+  "nonmember_first_m": 0.0,
+  "nonmember_last_m": 0.0,
+  "borrowings_first_m": 0.0,
+  "borrowings_last_m": 0.0,
+  "members_first": 586,
+  "members_last": 600,
+  "texas_peak": 144.72,
+  "texas_peak_quarter": "Q3 2024",
+  "outside_peak": 0.0,
+  "outside_peak_quarter": "Q4 2023",
+  "nwr_peak": 12.04,
+  "nwr_peak_quarter": "Q4 2019",
+  "assets_peak_m": 1.09,
+  "assets_peak_quarter": "Q2 2020",
+  "cash_peak_m": 0.639,
+  "cash_peak_quarter": "Q3 2021",
+  "texas_cross_100": "Q3 2024",
+  "texas_last_defined_quarter": "Q3 2024",
+  "worst_quarter": "Q2 2024",
+  "worst_net_income_m": -0.05,
+  "cum_net_income_m": -0.113,
+  "before_worst_quarter": "Q1 2024",
+  "expense_worst_m": 0.063,
+  "expense_before_m": 0.012,
+  "cash_before_m": 0.297,
+  "cash_worst_m": 0.35,
+  "cash_drop_m": -0.053,
+  "loans_before_m": 0.43,
+  "loans_worst_m": 0.387,
+  "assets_before_m": 0.732,
+  "assets_worst_m": 0.74,
+  "nwr_before": 7.62,
+  "nwr_worst": 0.82,
+  "net_worth_before_m": 0.056,
+  "net_worth_worst_m": 0.006,
+  "delinquency_rate_before": 7.57,
+  "texas_before": 51.62,
+  "outside_before": 0.0,
+  "nonmember_before_m": 0.0,
+  "members_before": 504,
+  "loss_quarters": 15,
+  "profit_quarters_before_worst": 5,
+  "closed": "2025-03-18",
+  "est_loss_m": 0.00537985,
+  "ncua_assets_m": null,
+  "acquirer": "New Orleans Firemen's Federal Credit Union",
+  "kind": "merger",
+  "loss_to_assets": 0.01,
+  "tom_label": "associational, other",
+  "year_opened": "1976",
+  "quarters_well": 14,
+  "nwr_first_below7": "Q3 2022",
+  "nwr_first_below2": "Q2 2024",
+  "nwr_min": 0.45,
+  "top_loan_label": "other unsecured",
+  "top_loan_share": 75.3,
+  "indirect_share_before": 0.0,
+  "participation_share_before": 0.0,
+  "loans_mix_total_m": 0.43,
+  "fund_assets_m": 24400,
+  "fund_q3_losses_m": 106.9,
+  "fund_ytd_losses_m": 119,
+  "fund_ytd_failures": 8,
+  "fund_q3_net_income_m": 120,
+  "year_failures": 9,
+  "year_losses_m": 19.894,
+  "merger_count": 8,
+  "merger_cost_m": 7.478,
+  "loss_share_of_fund": 0.0
+ },
+ "lenses": {
+  "fom": {
+   "tom_code": "03",
+   "tom_label": "associational, other",
+   "low_income": true,
+   "mdi": false,
+   "year_opened": "1976"
+  },
+  "loan_mix_before": {
+   "total_m": 0.43,
+   "rows": [
+    {
+     "label": "Other unsecured",
+     "m": 0.324,
+     "share": 75.3
+    },
+    {
+     "label": "Vehicle",
+     "m": 0.106,
+     "share": 24.7
+    }
+   ],
+   "indirect_share": 0.0,
+   "participation_share": 0.0,
+   "quarter": "Q1 2024"
+  },
+  "loan_mix_first": {
+   "total_m": 0.62,
+   "rows": [
+    {
+     "label": "Other unsecured",
+     "m": 0.449,
+     "share": 72.3
+    },
+    {
+     "label": "Vehicle",
+     "m": 0.172,
+     "share": 27.7
+    }
+   ],
+   "indirect_share": 0.0,
+   "participation_share": 0.0,
+   "quarter": "Q4 2019"
+  },
+  "net_worth": [
+   {
+    "quarter": "Q4 2019",
+    "value": 12.04
+   },
+   {
+    "quarter": "Q1 2020",
+    "value": 11.63
+   },
+   {
+    "quarter": "Q2 2020",
+    "value": 10.19
+   },
+   {
+    "quarter": "Q3 2020",
+    "value": 10.79
+   },
+   {
+    "quarter": "Q4 2020",
+    "value": 11.74
+   },
+   {
+    "quarter": "Q1 2021",
+    "value": 10.37
+   },
+   {
+    "quarter": "Q2 2021",
+    "value": 9.37
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 9.29
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 9.84
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 8.26
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 8.06
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 6.49
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 7.39
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 6.87
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 6.68
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 6.31
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 7.75
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 7.62
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.82
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.45
+   }
+  ],
+  "fund": {
+   "as_of": "Q3 2026",
+   "total_assets_m": 24400,
+   "q3_losses_m": 106.9,
+   "q3_failures": 2,
+   "ytd_failures": 8,
+   "ytd_losses_m": 119,
+   "q3_net_income_m": 120,
+   "normal_operating_level": "1.33%",
+   "premium_floor": "1.20%",
+   "url": "https://ncua.gov/newsroom/press-release/2026/ncua-board-briefed-2027-2028-budget-share-insurance-fund-regulatory-updates-and-agency",
+   "url_equity": "https://ncua.gov/support-services/share-insurance-fund/equity-ratio-normal-operating-level/projecting-equity-ratio"
+  },
+  "mergers": [
+   {
+    "credit_union": "WeDevelopment Federal Credit Union",
+    "closed": "2026-09-01",
+    "acquirer": "CommunityAmerica Federal Credit Union",
+    "cost_m": null,
+    "source": "https://ncua.gov/newsroom/press-release/2026/wedevelopment-federal-credit-union-merges-communityamerica-federal-credit-union"
+   },
+   {
+    "credit_union": "Beverly Hills City Employees Federal Credit Union",
+    "closed": "2026-06-01",
+    "acquirer": "Nuvision Federal Credit Union",
+    "cost_m": null,
+    "source": "https://ncua.gov/newsroom/press-release/2026/beverly-hills-city-employees-federal-credit-union-merges-nuvision-federal-credit-union"
+   },
+   {
+    "credit_union": "Noteworthy Federal Credit Union",
+    "closed": "2026-04-21",
+    "acquirer": "Cardinal Credit Union",
+    "cost_m": 0.275,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf"
+   },
+   {
+    "credit_union": "North Bay Credit Union",
+    "closed": "2026-03-02",
+    "acquirer": "Alero Financial Credit Union",
+    "cost_m": 4.24,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Teamsters Local 92 Federal Credit Union",
+    "closed": "2025-12-29",
+    "acquirer": "Seven Seventeen Credit Union",
+    "cost_m": 0.787,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Team Financial Federal Credit Union",
+    "closed": "2025-12-23",
+    "acquirer": "Cy-Fair Federal Credit Union",
+    "cost_m": 0.699,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Eastern Kentucky Federal Credit Union",
+    "closed": "2025-06-05",
+    "acquirer": "Commonwealth Federal Credit Union",
+    "cost_m": 1.472,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-september-2025.pdf"
+   },
+   {
+    "credit_union": "Total Community Action Federal Credit Union",
+    "closed": "2025-03-18",
+    "acquirer": "New Orleans Firemen's Federal Credit Union",
+    "cost_m": 0.00537985,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2025.pdf"
+   }
+  ]
+ },
+ "checks": [
+  {
+   "id": "quarters",
+   "status": "info",
+   "detail": "20 quarters of 5300 call reports."
+  },
+  {
+   "id": "net_worth_ratio",
+   "status": "info",
+   "detail": "Computed net worth ratio matches the ratio filed every quarter."
+  }
+ ],
+ "sources": [
+  {
+   "label": "NCUA 5300 call report data, Q4 2019 to Q3 2024",
+   "url": "https://ncua.gov/analysis/credit-union-corporate-call-report-data/quarterly-data"
+  },
+  {
+   "label": "NCUA Office of Inspector General",
+   "url": "https://ncua.gov/files/oig/semiannual-report-congress-march-2025.pdf"
+  }
+ ]
+}

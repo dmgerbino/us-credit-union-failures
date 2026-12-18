@@ -1,0 +1,4216 @@
+{
+ "generated": "2026-12-18T01:57:21+00:00",
+ "basis": "NCUA 5300 call report, whole dollars as filed; shown in $ millions",
+ "credit_union": {
+  "name": "Copper & Glass Federal Credit Union",
+  "charter": 2796,
+  "city": "Glassport",
+  "state": "PA",
+  "name_in_call_report": "COPPER & GLASS"
+ },
+ "failure": {
+  "credit_union": "Copper & Glass Federal Credit Union",
+  "charter": 2796,
+  "city": "Glassport",
+  "state": "PA",
+  "closed": "2026-04-01",
+  "kind": "closure",
+  "slug": "copper-and-glass-federal-credit-union",
+  "last_call_report": "2026-03",
+  "est_loss_m": 2.89,
+  "assets_m": 5.3,
+  "cause": "Weak controls let insider fraud make it insolvent",
+  "source": "https://ncua.gov/newsroom/press-release/2026/copper-glass-closes-omega-federal-credit-union-assumes-loans-assets-shares",
+  "source2": "https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf",
+  "ncua_confirmed": true,
+  "acquirer": "OMEGA Federal Credit Union"
+ },
+ "prior_period": "2021-03",
+ "prior_raw": {
+  "name": "COPPER & GLASS",
+  "city": "GLASSPORT",
+  "state": "PA",
+  "cu_type": "1",
+  "tom_code": "49",
+  "limited_inc": "1",
+  "year_opened": "1938",
+  "ACCT_010": 8551440.0,
+  "ACCT_018": 7595328.0,
+  "ACCT_025B": 4568770.0,
+  "ACCT_041B": 277489.0,
+  "ACCT_719": 69422.0,
+  "ACCT_671": 94375.0,
+  "ACCT_300": 25269.0,
+  "ACCT_550": 9076.0,
+  "ACCT_551": 5178.0,
+  "ACCT_083": 1483.0,
+  "ACCT_860C": 0.0,
+  "ACCT_880": 0.0,
+  "ACCT_902": 1763503.0,
+  "ACCT_068": 0.0,
+  "ACCT_703": 0.0,
+  "ACCT_400A": 0.0,
+  "ACCT_997": 950102.0,
+  "ACCT_998": 1111.0,
+  "ACCT_115": 75785.0,
+  "ACCT_350": 4583.0,
+  "ACCT_117": 17764.0,
+  "ACCT_661A": -30678.0,
+  "ACCT_798A": 0.0,
+  "ACCT_730A": 224624.0,
+  "ACCT_730B": 1628142.0,
+  "ACCT_385": 1748586.0,
+  "ACCT_370": 998852.0,
+  "ACCT_396": 700220.0,
+  "ACCT_397": 1046193.0,
+  "ACCT_618A": 0.0,
+  "ACCT_619": 0.0,
+  "ACCT_009D2": 0.0,
+  "ACCT_397A": 1682.0,
+  "ACCT_698A": 0.0,
+  "ACCT_703A": 73237.0,
+  "ACCT_386A": 0.0,
+  "ACCT_386B": 0.0,
+  "ACCT_400T1": 0.0,
+  "ACCT_AS0048": 0.0,
+  "ACCT_IS0017": 0.0
+ },
+ "quarters": [
+  {
+   "quarter": "Q2 2021",
+   "period": "2021-06",
+   "prev_period": "2021-03",
+   "raw": {
+    "name": "COPPER & GLASS",
+    "city": "GLASSPORT",
+    "state": "PA",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "year_opened": "1938",
+    "ACCT_010": 8455892.0,
+    "ACCT_018": 7513745.0,
+    "ACCT_025B": 4479659.0,
+    "ACCT_041B": 315170.0,
+    "ACCT_719": 68378.0,
+    "ACCT_671": 188985.0,
+    "ACCT_300": 38800.0,
+    "ACCT_550": 25755.0,
+    "ACCT_551": 7333.0,
+    "ACCT_083": 1451.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 1649164.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 92325.0,
+    "ACCT_997": 932374.0,
+    "ACCT_998": 1102.6323,
+    "ACCT_115": 147511.0,
+    "ACCT_350": 7046.0,
+    "ACCT_117": 38914.0,
+    "ACCT_661A": -48406.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 213031.0,
+    "ACCT_730B": 1337272.0,
+    "ACCT_385": 1706868.0,
+    "ACCT_370": 906190.0,
+    "ACCT_396": 679223.0,
+    "ACCT_397": 878690.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 13330.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 69851.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 92325.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 71726.0,
+    "ACCT_350": 2463.0,
+    "ACCT_117": 21150.0,
+    "ACCT_671": 94610.0,
+    "ACCT_661A": -17728.0,
+    "ACCT_300": 13531.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 16679.0,
+    "ACCT_551": 2155.0
+   },
+   "metrics": {
+    "texas_ratio": 31.49,
+    "delinquent_m": 0.315,
+    "allowance_m": 0.068,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 21.7,
+    "delinquency_rate": 7.04,
+    "nim": 3.26,
+    "cost_of_funds": 0.13,
+    "asset_yield": 3.37,
+    "checking_share": 21.95,
+    "outside_share": 0.0,
+    "net_income_m": -0.018,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.095,
+    "net_worth_ratio": 11.03,
+    "net_worth_m": 0.932,
+    "assets_m": 8.456,
+    "loans_m": 4.48,
+    "shares_m": 7.514,
+    "cash_m": 1.55,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1451
+   }
+  },
+  {
+   "quarter": "Q3 2021",
+   "period": "2021-09",
+   "prev_period": "2021-06",
+   "raw": {
+    "name": "COPPER & GLASS",
+    "city": "GLASSPORT",
+    "state": "PA",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "year_opened": "1938",
+    "ACCT_010": 8075119.0,
+    "ACCT_018": 7140395.0,
+    "ACCT_025B": 4459161.0,
+    "ACCT_041B": 89934.0,
+    "ACCT_719": 66594.0,
+    "ACCT_671": 284808.0,
+    "ACCT_300": 36031.0,
+    "ACCT_550": 25925.0,
+    "ACCT_551": 8486.0,
+    "ACCT_083": 1428.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 1646927.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 91430.0,
+    "ACCT_997": 929410.0,
+    "ACCT_998": 1150.9552,
+    "ACCT_115": 217316.0,
+    "ACCT_350": 9137.0,
+    "ACCT_117": 61290.0,
+    "ACCT_661A": -51370.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 221741.0,
+    "ACCT_730B": 933933.0,
+    "ACCT_385": 1703501.0,
+    "ACCT_370": 940175.0,
+    "ACCT_396": 700206.0,
+    "ACCT_397": 938648.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 19576.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 65625.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 91430.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 69805.0,
+    "ACCT_350": 2091.0,
+    "ACCT_117": 22376.0,
+    "ACCT_671": 95823.0,
+    "ACCT_661A": -2964.0,
+    "ACCT_300": -2769.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 170.0,
+    "ACCT_551": 1153.0
+   },
+   "metrics": {
+    "texas_ratio": 9.03,
+    "delinquent_m": 0.09,
+    "allowance_m": 0.067,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 74.05,
+    "delinquency_rate": 2.02,
+    "nim": 3.28,
+    "cost_of_funds": 0.11,
+    "asset_yield": 3.38,
+    "checking_share": 23.06,
+    "outside_share": 0.0,
+    "net_income_m": -0.003,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.096,
+    "net_worth_ratio": 11.51,
+    "net_worth_m": 0.929,
+    "assets_m": 8.075,
+    "loans_m": 4.459,
+    "shares_m": 7.14,
+    "cash_m": 1.156,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1428
+   }
+  },
+  {
+   "quarter": "Q4 2021",
+   "period": "2021-12",
+   "prev_period": "2021-09",
+   "raw": {
+    "name": "COPPER & GLASS",
+    "city": "GLASSPORT",
+    "state": "PA",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "year_opened": "1938",
+    "ACCT_010": 8270836.0,
+    "ACCT_018": 7415975.0,
+    "ACCT_025B": 4275407.0,
+    "ACCT_041B": 253537.0,
+    "ACCT_719": 103939.0,
+    "ACCT_671": 386100.0,
+    "ACCT_300": 97523.0,
+    "ACCT_550": 49927.0,
+    "ACCT_551": 10313.0,
+    "ACCT_083": 1429.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 4126231.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 858142.0,
+    "ACCT_998": 1037.5517,
+    "ACCT_115": 287411.0,
+    "ACCT_350": 10666.0,
+    "ACCT_117": 84240.0,
+    "ACCT_661A": -122638.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 289121.0,
+    "ACCT_730B": 1274984.0,
+    "ACCT_385": 1605497.0,
+    "ACCT_370": 971778.0,
+    "ACCT_396": 711998.0,
+    "ACCT_397": 902815.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 21606.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 61713.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0
+   },
+   "flows": {
+    "ACCT_115": 70095.0,
+    "ACCT_350": 1529.0,
+    "ACCT_117": 22950.0,
+    "ACCT_671": 101292.0,
+    "ACCT_661A": -71268.0,
+    "ACCT_300": 61492.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 24002.0,
+    "ACCT_551": 1827.0
+   },
+   "metrics": {
+    "texas_ratio": 26.35,
+    "delinquent_m": 0.254,
+    "allowance_m": 0.104,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 41.0,
+    "delinquency_rate": 5.93,
+    "nim": 3.36,
+    "cost_of_funds": 0.08,
+    "asset_yield": 3.43,
+    "checking_share": 55.64,
+    "outside_share": 0.0,
+    "net_income_m": -0.071,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.101,
+    "net_worth_ratio": 10.38,
+    "net_worth_m": 0.858,
+    "assets_m": 8.271,
+    "loans_m": 4.275,
+    "shares_m": 7.416,
+    "cash_m": 1.564,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1429
+   }
+  },
+  {
+   "quarter": "Q1 2022",
+   "period": "2022-03",
+   "prev_period": "2021-12",
+   "raw": {
+    "name": "COPPER & GLASS",
+    "city": "GLASSPORT",
+    "state": "PA",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1938",
+    "ACCT_010": 8351837.0,
+    "ACCT_018": 7510479.0,
+    "ACCT_025B": 4246600.0,
+    "ACCT_041B": 174721.0,
+    "ACCT_719": 115176.0,
+    "ACCT_671": 99054.0,
+    "ACCT_300": 10153.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 1084.0,
+    "ACCT_083": 1424.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 1648672.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 837394.0,
+    "ACCT_998": 1003.0,
+    "ACCT_115": 69407.0,
+    "ACCT_350": 1237.0,
+    "ACCT_117": 20290.0,
+    "ACCT_661A": -20747.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 246635.0,
+    "ACCT_730B": 1287009.0,
+    "ACCT_385": 1590275.0,
+    "ACCT_370": 1025247.0,
+    "ACCT_396": 706179.0,
+    "ACCT_397": 847204.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 19909.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 57786.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 3983644.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 69407.0,
+    "ACCT_350": 1237.0,
+    "ACCT_117": 20290.0,
+    "ACCT_671": 99054.0,
+    "ACCT_661A": -20747.0,
+    "ACCT_300": 10153.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 1084.0
+   },
+   "metrics": {
+    "texas_ratio": 18.34,
+    "delinquent_m": 0.175,
+    "allowance_m": 0.115,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 65.92,
+    "delinquency_rate": 4.11,
+    "nim": 3.28,
+    "cost_of_funds": 0.07,
+    "asset_yield": 3.34,
+    "checking_share": 21.95,
+    "outside_share": 0.0,
+    "net_income_m": -0.021,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.099,
+    "net_worth_ratio": 10.03,
+    "net_worth_m": 0.837,
+    "assets_m": 8.352,
+    "loans_m": 4.247,
+    "shares_m": 7.51,
+    "cash_m": 3.984,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1424
+   }
+  },
+  {
+   "quarter": "Q2 2022",
+   "period": "2022-06",
+   "prev_period": "2022-03",
+   "raw": {
+    "name": "COPPER & GLASS",
+    "city": "GLASSPORT",
+    "state": "PA",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1938",
+    "ACCT_010": 8497227.0,
+    "ACCT_018": 7655203.0,
+    "ACCT_025B": 4251773.0,
+    "ACCT_041B": 180248.0,
+    "ACCT_719": 109892.0,
+    "ACCT_671": 196508.0,
+    "ACCT_300": 4217.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 1126.0,
+    "ACCT_083": 1419.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 1503502.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 837395.0,
+    "ACCT_998": 985.0,
+    "ACCT_115": 141792.0,
+    "ACCT_350": 2469.0,
+    "ACCT_117": 42976.0,
+    "ACCT_661A": -18426.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 282547.0,
+    "ACCT_730B": 1329651.0,
+    "ACCT_385": 1619078.0,
+    "ACCT_370": 998485.0,
+    "ACCT_396": 740944.0,
+    "ACCT_397": 678436.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 19726.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 53241.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 4162198.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 72385.0,
+    "ACCT_350": 1232.0,
+    "ACCT_117": 22686.0,
+    "ACCT_671": 97454.0,
+    "ACCT_661A": 2321.0,
+    "ACCT_300": -5936.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 42.0
+   },
+   "metrics": {
+    "texas_ratio": 19.03,
+    "delinquent_m": 0.18,
+    "allowance_m": 0.11,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 60.97,
+    "delinquency_rate": 4.24,
+    "nim": 3.38,
+    "cost_of_funds": 0.06,
+    "asset_yield": 3.44,
+    "checking_share": 19.64,
+    "outside_share": 0.0,
+    "net_income_m": 0.002,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.097,
+    "net_worth_ratio": 9.85,
+    "net_worth_m": 0.837,
+    "assets_m": 8.497,
+    "loans_m": 4.252,
+    "shares_m": 7.655,
+    "cash_m": 4.162,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1419
+   }
+  },
+  {
+   "quarter": "Q3 2022",
+   "period": "2022-09",
+   "prev_period": "2022-06",
+   "raw": {
+    "name": "COPPER & GLASS",
+    "city": "GLASSPORT",
+    "state": "PA",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1938",
+    "ACCT_010": 8476123.0,
+    "ACCT_018": 7624733.0,
+    "ACCT_025B": 4204410.0,
+    "ACCT_041B": 66325.0,
+    "ACCT_719": 105663.0,
+    "ACCT_671": 285422.0,
+    "ACCT_300": 19201.0,
+    "ACCT_550": 19704.0,
+    "ACCT_551": 2227.0,
+    "ACCT_083": 1409.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 1647346.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 842662.0,
+    "ACCT_998": 994.0,
+    "ACCT_115": 232432.0,
+    "ACCT_350": 6593.0,
+    "ACCT_117": 63305.0,
+    "ACCT_661A": -15479.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 249151.0,
+    "ACCT_730B": 808011.0,
+    "ACCT_385": 1457654.0,
+    "ACCT_370": 1087085.0,
+    "ACCT_396": 782514.0,
+    "ACCT_397": 815964.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 12380.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 48813.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 4207162.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 90640.0,
+    "ACCT_350": 4124.0,
+    "ACCT_117": 20329.0,
+    "ACCT_671": 88914.0,
+    "ACCT_661A": 2947.0,
+    "ACCT_300": 14984.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 19704.0,
+    "ACCT_551": 1101.0
+   },
+   "metrics": {
+    "texas_ratio": 6.99,
+    "delinquent_m": 0.066,
+    "allowance_m": 0.106,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 159.31,
+    "delinquency_rate": 1.58,
+    "nim": 4.08,
+    "cost_of_funds": 0.22,
+    "asset_yield": 4.27,
+    "checking_share": 21.61,
+    "outside_share": 0.0,
+    "net_income_m": 0.003,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.089,
+    "net_worth_ratio": 9.94,
+    "net_worth_m": 0.843,
+    "assets_m": 8.476,
+    "loans_m": 4.204,
+    "shares_m": 7.625,
+    "cash_m": 4.207,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1409
+   }
+  },
+  {
+   "quarter": "Q4 2022",
+   "period": "2022-12",
+   "prev_period": "2022-09",
+   "raw": {
+    "name": "COPPER & GLASS",
+    "city": "GLASSPORT",
+    "state": "PA",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1938",
+    "ACCT_010": 7978806.0,
+    "ACCT_018": 7046365.0,
+    "ACCT_025B": 4258922.0,
+    "ACCT_041B": 175450.0,
+    "ACCT_719": 109124.0,
+    "ACCT_671": 381160.0,
+    "ACCT_300": 69954.0,
+    "ACCT_550": 67511.0,
+    "ACCT_551": 3161.0,
+    "ACCT_083": 1383.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 1721831.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 795248.0,
+    "ACCT_998": 997.0,
+    "ACCT_115": 312377.0,
+    "ACCT_350": 8041.0,
+    "ACCT_117": 83883.0,
+    "ACCT_661A": -62895.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 327991.0,
+    "ACCT_730B": 367996.0,
+    "ACCT_385": 1525185.0,
+    "ACCT_370": 1101299.0,
+    "ACCT_396": 858661.0,
+    "ACCT_397": 598527.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 22112.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 44842.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 3645987.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 79945.0,
+    "ACCT_350": 1448.0,
+    "ACCT_117": 20578.0,
+    "ACCT_671": 95738.0,
+    "ACCT_661A": -47416.0,
+    "ACCT_300": 50753.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 47807.0,
+    "ACCT_551": 934.0
+   },
+   "metrics": {
+    "texas_ratio": 19.4,
+    "delinquent_m": 0.175,
+    "allowance_m": 0.109,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 62.2,
+    "delinquency_rate": 4.12,
+    "nim": 3.82,
+    "cost_of_funds": 0.08,
+    "asset_yield": 3.89,
+    "checking_share": 24.44,
+    "outside_share": 0.0,
+    "net_income_m": -0.047,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.096,
+    "net_worth_ratio": 9.97,
+    "net_worth_m": 0.795,
+    "assets_m": 7.979,
+    "loans_m": 4.259,
+    "shares_m": 7.046,
+    "cash_m": 3.646,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1383
+   }
+  },
+  {
+   "quarter": "Q1 2023",
+   "period": "2023-03",
+   "prev_period": "2022-12",
+   "raw": {
+    "name": "COPPER & GLASS",
+    "city": "GLASSPORT",
+    "state": "PA",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1938",
+    "ACCT_010": 7920086.0,
+    "ACCT_018": 7081461.0,
+    "ACCT_025B": 4111408.0,
+    "ACCT_041B": 169872.0,
+    "ACCT_719": 101898.0,
+    "ACCT_671": 96829.0,
+    "ACCT_300": -17524.0,
+    "ACCT_550": 4581.0,
+    "ACCT_551": 878.0,
+    "ACCT_083": 1378.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 1867442.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 830529.0,
+    "ACCT_998": 1049.0,
+    "ACCT_115": 95673.0,
+    "ACCT_350": 1485.0,
+    "ACCT_117": 20398.0,
+    "ACCT_661A": 35281.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 238029.0,
+    "ACCT_730B": 725771.0,
+    "ACCT_385": 1393697.0,
+    "ACCT_370": 1117202.0,
+    "ACCT_396": 879851.0,
+    "ACCT_397": 560701.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 18118.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 40626.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 3713800.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 95673.0,
+    "ACCT_350": 1485.0,
+    "ACCT_117": 20398.0,
+    "ACCT_671": 96829.0,
+    "ACCT_661A": 35281.0,
+    "ACCT_300": -17524.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 4581.0,
+    "ACCT_551": 878.0
+   },
+   "metrics": {
+    "texas_ratio": 18.22,
+    "delinquent_m": 0.17,
+    "allowance_m": 0.102,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 59.99,
+    "delinquency_rate": 4.13,
+    "nim": 4.74,
+    "cost_of_funds": 0.08,
+    "asset_yield": 4.81,
+    "checking_share": 26.37,
+    "outside_share": 0.0,
+    "net_income_m": 0.035,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.097,
+    "net_worth_ratio": 10.49,
+    "net_worth_m": 0.831,
+    "assets_m": 7.92,
+    "loans_m": 4.111,
+    "shares_m": 7.081,
+    "cash_m": 3.714,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1378
+   }
+  },
+  {
+   "quarter": "Q2 2023",
+   "period": "2023-06",
+   "prev_period": "2023-03",
+   "raw": {
+    "name": "COPPER & GLASS",
+    "city": "GLASSPORT",
+    "state": "PA",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1938",
+    "ACCT_010": 7765703.0,
+    "ACCT_018": 6915020.0,
+    "ACCT_025B": 4102277.0,
+    "ACCT_041B": 586256.0,
+    "ACCT_719": 106928.0,
+    "ACCT_671": 179334.0,
+    "ACCT_300": -8095.0,
+    "ACCT_550": 8774.0,
+    "ACCT_551": 1317.0,
+    "ACCT_083": 1382.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 1802153.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 845302.0,
+    "ACCT_998": 1089.0,
+    "ACCT_115": 183973.0,
+    "ACCT_350": 2968.0,
+    "ACCT_117": 40288.0,
+    "ACCT_661A": 50054.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 234661.0,
+    "ACCT_730B": 603996.0,
+    "ACCT_385": 1463833.0,
+    "ACCT_370": 1040316.0,
+    "ACCT_396": 890582.0,
+    "ACCT_397": 549308.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 18089.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 35749.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 3588657.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 88300.0,
+    "ACCT_350": 1483.0,
+    "ACCT_117": 19890.0,
+    "ACCT_671": 82505.0,
+    "ACCT_661A": 14773.0,
+    "ACCT_300": 9429.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 4193.0,
+    "ACCT_551": 439.0
+   },
+   "metrics": {
+    "texas_ratio": 61.57,
+    "delinquent_m": 0.586,
+    "allowance_m": 0.107,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 18.24,
+    "delinquency_rate": 14.29,
+    "nim": 4.43,
+    "cost_of_funds": 0.08,
+    "asset_yield": 4.5,
+    "checking_share": 26.06,
+    "outside_share": 0.0,
+    "net_income_m": 0.015,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.083,
+    "net_worth_ratio": 10.89,
+    "net_worth_m": 0.845,
+    "assets_m": 7.766,
+    "loans_m": 4.102,
+    "shares_m": 6.915,
+    "cash_m": 3.589,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1382
+   }
+  },
+  {
+   "quarter": "Q3 2023",
+   "period": "2023-09",
+   "prev_period": "2023-06",
+   "raw": {
+    "name": "COPPER & GLASS",
+    "city": "GLASSPORT",
+    "state": "PA",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1938",
+    "ACCT_010": 7778418.0,
+    "ACCT_018": 6935323.0,
+    "ACCT_025B": 4074660.0,
+    "ACCT_041B": 159029.0,
+    "ACCT_719": 123495.0,
+    "ACCT_671": 271868.0,
+    "ACCT_300": 26219.0,
+    "ACCT_550": 28067.0,
+    "ACCT_551": 2346.0,
+    "ACCT_083": 1374.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 1961446.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 832082.0,
+    "ACCT_998": 1070.0,
+    "ACCT_115": 277075.0,
+    "ACCT_350": 4358.0,
+    "ACCT_117": 62203.0,
+    "ACCT_661A": 36833.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 234530.0,
+    "ACCT_730B": 711515.0,
+    "ACCT_385": 1447376.0,
+    "ACCT_370": 1024327.0,
+    "ACCT_396": 916195.0,
+    "ACCT_397": 515856.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 15013.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 33329.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 3646045.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 93102.0,
+    "ACCT_350": 1390.0,
+    "ACCT_117": 21915.0,
+    "ACCT_671": 92534.0,
+    "ACCT_661A": -13221.0,
+    "ACCT_300": 34314.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 19293.0,
+    "ACCT_551": 1029.0
+   },
+   "metrics": {
+    "texas_ratio": 16.64,
+    "delinquent_m": 0.159,
+    "allowance_m": 0.123,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 77.66,
+    "delinquency_rate": 3.9,
+    "nim": 4.72,
+    "cost_of_funds": 0.08,
+    "asset_yield": 4.79,
+    "checking_share": 28.28,
+    "outside_share": 0.0,
+    "net_income_m": -0.013,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.093,
+    "net_worth_ratio": 10.7,
+    "net_worth_m": 0.832,
+    "assets_m": 7.778,
+    "loans_m": 4.075,
+    "shares_m": 6.935,
+    "cash_m": 3.646,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1374
+   }
+  },
+  {
+   "quarter": "Q4 2023",
+   "period": "2023-12",
+   "prev_period": "2023-09",
+   "raw": {
+    "name": "COPPER & GLASS",
+    "city": "GLASSPORT",
+    "state": "PA",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1938",
+    "ACCT_010": 7082140.0,
+    "ACCT_018": 6258509.0,
+    "ACCT_025B": 3990212.0,
+    "ACCT_041B": 178808.0,
+    "ACCT_719": 119901.0,
+    "ACCT_671": 378803.0,
+    "ACCT_300": 39166.0,
+    "ACCT_550": 46281.0,
+    "ACCT_551": 3892.0,
+    "ACCT_083": 1357.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 1586337.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 816592.0,
+    "ACCT_998": 1153.0,
+    "ACCT_115": 364757.0,
+    "ACCT_350": 6275.0,
+    "ACCT_117": 80831.0,
+    "ACCT_661A": 21344.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 199338.0,
+    "ACCT_730B": 681794.0,
+    "ACCT_385": 1427511.0,
+    "ACCT_370": 944752.0,
+    "ACCT_396": 965526.0,
+    "ACCT_397": 445943.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 17680.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 31499.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 3031132.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 87682.0,
+    "ACCT_350": 1917.0,
+    "ACCT_117": 18628.0,
+    "ACCT_671": 106935.0,
+    "ACCT_661A": -15489.0,
+    "ACCT_300": 12947.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 18214.0,
+    "ACCT_551": 1546.0
+   },
+   "metrics": {
+    "texas_ratio": 19.09,
+    "delinquent_m": 0.179,
+    "allowance_m": 0.12,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 67.06,
+    "delinquency_rate": 4.48,
+    "nim": 4.62,
+    "cost_of_funds": 0.12,
+    "asset_yield": 4.72,
+    "checking_share": 25.35,
+    "outside_share": 0.0,
+    "net_income_m": -0.015,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.107,
+    "net_worth_ratio": 11.53,
+    "net_worth_m": 0.817,
+    "assets_m": 7.082,
+    "loans_m": 3.99,
+    "shares_m": 6.259,
+    "cash_m": 3.031,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1357
+   }
+  },
+  {
+   "quarter": "Q1 2024",
+   "period": "2024-03",
+   "prev_period": "2023-12",
+   "raw": {
+    "name": "COPPER & GLASS",
+    "city": "GLASSPORT",
+    "state": "PA",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1938",
+    "ACCT_010": 7409137.0,
+    "ACCT_018": 6575860.0,
+    "ACCT_025B": 3850041.0,
+    "ACCT_041B": 166344.0,
+    "ACCT_719": 87865.0,
+    "ACCT_671": 104324.0,
+    "ACCT_300": -3302.0,
+    "ACCT_550": 29404.0,
+    "ACCT_551": 633.0,
+    "ACCT_083": 1322.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 1635904.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 825700.0,
+    "ACCT_998": 1114.0,
+    "ACCT_115": 92602.0,
+    "ACCT_350": 2298.0,
+    "ACCT_117": 19825.0,
+    "ACCT_661A": 9107.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 223023.0,
+    "ACCT_730B": 1180597.0,
+    "ACCT_385": 1355612.0,
+    "ACCT_370": 931752.0,
+    "ACCT_396": 972350.0,
+    "ACCT_397": 395457.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 13896.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 29861.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 3453620.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 92602.0,
+    "ACCT_350": 2298.0,
+    "ACCT_117": 19825.0,
+    "ACCT_671": 104324.0,
+    "ACCT_661A": 9107.0,
+    "ACCT_300": -3302.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 29404.0,
+    "ACCT_551": 633.0
+   },
+   "metrics": {
+    "texas_ratio": 18.21,
+    "delinquent_m": 0.166,
+    "allowance_m": 0.088,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 52.82,
+    "delinquency_rate": 4.32,
+    "nim": 4.99,
+    "cost_of_funds": 0.14,
+    "asset_yield": 5.11,
+    "checking_share": 24.88,
+    "outside_share": 0.0,
+    "net_income_m": 0.009,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.104,
+    "net_worth_ratio": 11.14,
+    "net_worth_m": 0.826,
+    "assets_m": 7.409,
+    "loans_m": 3.85,
+    "shares_m": 6.576,
+    "cash_m": 3.454,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1322
+   }
+  },
+  {
+   "quarter": "Q2 2024",
+   "period": "2024-06",
+   "prev_period": "2024-03",
+   "raw": {
+    "name": "COPPER & GLASS",
+    "city": "GLASSPORT",
+    "state": "PA",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1938",
+    "ACCT_010": 7386188.0,
+    "ACCT_018": 6568565.0,
+    "ACCT_025B": 3935395.0,
+    "ACCT_041B": 101680.0,
+    "ACCT_719": 86835.0,
+    "ACCT_671": 196019.0,
+    "ACCT_300": 39900.0,
+    "ACCT_550": 74189.0,
+    "ACCT_551": 1223.0,
+    "ACCT_083": 1304.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 1620140.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 810806.0,
+    "ACCT_998": 1098.0,
+    "ACCT_115": 194282.0,
+    "ACCT_350": 5969.0,
+    "ACCT_117": 41820.0,
+    "ACCT_661A": -5786.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 235840.0,
+    "ACCT_730B": 1072345.0,
+    "ACCT_385": 1484767.0,
+    "ACCT_370": 852072.0,
+    "ACCT_396": 995858.0,
+    "ACCT_397": 428264.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 21905.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 13997.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 3358185.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 101680.0,
+    "ACCT_350": 3671.0,
+    "ACCT_117": 21995.0,
+    "ACCT_671": 91695.0,
+    "ACCT_661A": -14893.0,
+    "ACCT_300": 43202.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 44785.0,
+    "ACCT_551": 590.0
+   },
+   "metrics": {
+    "texas_ratio": 11.33,
+    "delinquent_m": 0.102,
+    "allowance_m": 0.087,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 85.4,
+    "delinquency_rate": 2.58,
+    "nim": 5.3,
+    "cost_of_funds": 0.22,
+    "asset_yield": 5.5,
+    "checking_share": 24.67,
+    "outside_share": 0.0,
+    "net_income_m": -0.015,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.092,
+    "net_worth_ratio": 10.98,
+    "net_worth_m": 0.811,
+    "assets_m": 7.386,
+    "loans_m": 3.935,
+    "shares_m": 6.569,
+    "cash_m": 3.358,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1304
+   }
+  },
+  {
+   "quarter": "Q3 2024",
+   "period": "2024-09",
+   "prev_period": "2024-06",
+   "raw": {
+    "name": "COPPER & GLASS",
+    "city": "GLASSPORT",
+    "state": "PA",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "0",
+    "year_opened": "1938",
+    "ACCT_010": 7347705.0,
+    "ACCT_018": 6578079.0,
+    "ACCT_025B": 3833052.0,
+    "ACCT_041B": 90494.0,
+    "ACCT_719": 73001.0,
+    "ACCT_671": 320195.0,
+    "ACCT_300": 80917.0,
+    "ACCT_550": 134026.0,
+    "ACCT_551": 10195.0,
+    "ACCT_083": 1292.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 1580399.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 766782.0,
+    "ACCT_998": 1044.0,
+    "ACCT_115": 297945.0,
+    "ACCT_350": 9921.0,
+    "ACCT_117": 63278.0,
+    "ACCT_661A": -49810.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 226868.0,
+    "ACCT_730B": 848587.0,
+    "ACCT_385": 1423677.0,
+    "ACCT_370": 849605.0,
+    "ACCT_396": 1002723.0,
+    "ACCT_397": 483893.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 19905.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 13385.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 3424455.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 103663.0,
+    "ACCT_350": 3952.0,
+    "ACCT_117": 21458.0,
+    "ACCT_671": 124176.0,
+    "ACCT_661A": -44024.0,
+    "ACCT_300": 41017.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 59837.0,
+    "ACCT_551": 8972.0
+   },
+   "metrics": {
+    "texas_ratio": 10.78,
+    "delinquent_m": 0.09,
+    "allowance_m": 0.073,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 80.67,
+    "delinquency_rate": 2.36,
+    "nim": 5.41,
+    "cost_of_funds": 0.24,
+    "asset_yield": 5.63,
+    "checking_share": 24.03,
+    "outside_share": 0.0,
+    "net_income_m": -0.044,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.124,
+    "net_worth_ratio": 10.44,
+    "net_worth_m": 0.767,
+    "assets_m": 7.348,
+    "loans_m": 3.833,
+    "shares_m": 6.578,
+    "cash_m": 3.424,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1292
+   }
+  },
+  {
+   "quarter": "Q4 2024",
+   "period": "2024-12",
+   "prev_period": "2024-09",
+   "raw": {
+    "ACCT_AS0009": 3173228.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 12844.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_397A": 18630.0,
+    "ACCT_698A": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_997": 756792.0,
+    "ACCT_998": 1079.0,
+    "ACCT_115": 393717.0,
+    "ACCT_350": 13720.0,
+    "ACCT_117": 81875.0,
+    "ACCT_661A": -59800.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 190591.0,
+    "ACCT_730B": 633637.0,
+    "ACCT_385": 1394883.0,
+    "ACCT_370": 803243.0,
+    "ACCT_396": 1015595.0,
+    "ACCT_397": 389939.0,
+    "ACCT_618A": 0.0,
+    "ACCT_010": 7016328.0,
+    "ACCT_018": 6254935.0,
+    "ACCT_025B": 3762360.0,
+    "ACCT_041B": 20658.0,
+    "ACCT_719": 74090.0,
+    "ACCT_671": 413720.0,
+    "ACCT_300": 107952.0,
+    "ACCT_550": 159610.0,
+    "ACCT_551": 5846.0,
+    "ACCT_083": 1285.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 1603671.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "name": "COPPER & GLASS",
+    "city": "GLASSPORT",
+    "state": "PA",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "False",
+    "year_opened": "1938"
+   },
+   "flows": {
+    "ACCT_115": 95772.0,
+    "ACCT_350": 3799.0,
+    "ACCT_117": 18597.0,
+    "ACCT_671": 93525.0,
+    "ACCT_661A": -9990.0,
+    "ACCT_300": 27035.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 25584.0,
+    "ACCT_551": -4349.0
+   },
+   "metrics": {
+    "texas_ratio": 2.49,
+    "delinquent_m": 0.021,
+    "allowance_m": 0.074,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 358.65,
+    "delinquency_rate": 0.55,
+    "nim": 5.12,
+    "cost_of_funds": 0.24,
+    "asset_yield": 5.33,
+    "checking_share": 25.64,
+    "outside_share": 0.0,
+    "net_income_m": -0.01,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.094,
+    "net_worth_ratio": 10.79,
+    "net_worth_m": 0.757,
+    "assets_m": 7.016,
+    "loans_m": 3.762,
+    "shares_m": 6.255,
+    "cash_m": 3.173,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1285
+   }
+  },
+  {
+   "quarter": "Q1 2025",
+   "period": "2025-03",
+   "prev_period": "2024-12",
+   "raw": {
+    "name": "COPPER & GLASS",
+    "city": "GLASSPORT",
+    "state": "PA",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "False",
+    "year_opened": "1938",
+    "ACCT_010": 7441497.0,
+    "ACCT_018": 6690791.0,
+    "ACCT_025B": 4096704.0,
+    "ACCT_041B": 93149.0,
+    "ACCT_719": 102538.0,
+    "ACCT_671": 93152.0,
+    "ACCT_300": 32958.0,
+    "ACCT_550": 4759.0,
+    "ACCT_551": 250.0,
+    "ACCT_083": 1284.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 1728847.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 744865.0,
+    "ACCT_998": 1001.0,
+    "ACCT_115": 97132.0,
+    "ACCT_350": 4222.0,
+    "ACCT_117": 21274.0,
+    "ACCT_661A": -11926.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 191366.0,
+    "ACCT_730B": 738973.0,
+    "ACCT_385": 1546519.0,
+    "ACCT_370": 955144.0,
+    "ACCT_396": 1084161.0,
+    "ACCT_397": 366293.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 13936.0,
+    "ACCT_698A": 36028.0,
+    "ACCT_703A": 12232.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 3279339.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 97132.0,
+    "ACCT_350": 4222.0,
+    "ACCT_117": 21274.0,
+    "ACCT_671": 93152.0,
+    "ACCT_661A": -11926.0,
+    "ACCT_300": 32958.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 4759.0,
+    "ACCT_551": 250.0
+   },
+   "metrics": {
+    "texas_ratio": 10.99,
+    "delinquent_m": 0.093,
+    "allowance_m": 0.103,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 110.08,
+    "delinquency_rate": 2.27,
+    "nim": 5.14,
+    "cost_of_funds": 0.26,
+    "asset_yield": 5.37,
+    "checking_share": 25.84,
+    "outside_share": 0.0,
+    "net_income_m": -0.012,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.093,
+    "net_worth_ratio": 10.01,
+    "net_worth_m": 0.745,
+    "assets_m": 7.441,
+    "loans_m": 4.097,
+    "shares_m": 6.691,
+    "cash_m": 3.279,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1284
+   }
+  },
+  {
+   "quarter": "Q2 2025",
+   "period": "2025-06",
+   "prev_period": "2025-03",
+   "raw": {
+    "name": "COPPER & GLASS",
+    "city": "GLASSPORT",
+    "state": "PA",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "False",
+    "year_opened": "1938",
+    "ACCT_010": 7174132.0,
+    "ACCT_018": 6397869.0,
+    "ACCT_025B": 4756302.0,
+    "ACCT_041B": 46194.0,
+    "ACCT_719": 101628.0,
+    "ACCT_671": 188406.0,
+    "ACCT_300": 34994.0,
+    "ACCT_550": 8773.0,
+    "ACCT_551": 1318.0,
+    "ACCT_083": 1276.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 1662165.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 769210.0,
+    "ACCT_998": 1072.0,
+    "ACCT_115": 189528.0,
+    "ACCT_350": 7677.0,
+    "ACCT_117": 53967.0,
+    "ACCT_661A": 12418.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 138687.0,
+    "ACCT_730B": 170832.0,
+    "ACCT_385": 1892990.0,
+    "ACCT_370": 907662.0,
+    "ACCT_396": 1465891.0,
+    "ACCT_397": 344405.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 18544.0,
+    "ACCT_698A": 35130.0,
+    "ACCT_703A": 11332.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 2358519.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 92396.0,
+    "ACCT_350": 3455.0,
+    "ACCT_117": 32693.0,
+    "ACCT_671": 95254.0,
+    "ACCT_661A": 24344.0,
+    "ACCT_300": 2036.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 4014.0,
+    "ACCT_551": 1068.0
+   },
+   "metrics": {
+    "texas_ratio": 5.3,
+    "delinquent_m": 0.046,
+    "allowance_m": 0.102,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 220.0,
+    "delinquency_rate": 0.97,
+    "nim": 4.87,
+    "cost_of_funds": 0.21,
+    "asset_yield": 5.06,
+    "checking_share": 25.98,
+    "outside_share": 0.0,
+    "net_income_m": 0.024,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.095,
+    "net_worth_ratio": 10.72,
+    "net_worth_m": 0.769,
+    "assets_m": 7.174,
+    "loans_m": 4.756,
+    "shares_m": 6.398,
+    "cash_m": 2.359,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1276
+   }
+  },
+  {
+   "quarter": "Q3 2025",
+   "period": "2025-09",
+   "prev_period": "2025-06",
+   "raw": {
+    "name": "COPPER & GLASS",
+    "city": "GLASSPORT",
+    "state": "PA",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "False",
+    "year_opened": "1938",
+    "ACCT_010": 7147745.0,
+    "ACCT_018": 6399790.0,
+    "ACCT_025B": 5062406.0,
+    "ACCT_041B": 178501.0,
+    "ACCT_719": 114474.0,
+    "ACCT_671": 286198.0,
+    "ACCT_300": 61373.0,
+    "ACCT_550": 14058.0,
+    "ACCT_551": 2213.0,
+    "ACCT_083": 1255.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 1678544.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 744865.0,
+    "ACCT_998": 1042.0,
+    "ACCT_115": 282469.0,
+    "ACCT_350": 11000.0,
+    "ACCT_117": 97405.0,
+    "ACCT_661A": 21303.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 140974.0,
+    "ACCT_730B": 425646.0,
+    "ACCT_385": 1965365.0,
+    "ACCT_370": 942819.0,
+    "ACCT_396": 1699045.0,
+    "ACCT_397": 294323.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 41700.0,
+    "ACCT_698A": 34225.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 10728.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 2015620.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 92941.0,
+    "ACCT_350": 3323.0,
+    "ACCT_117": 43438.0,
+    "ACCT_671": 97792.0,
+    "ACCT_661A": 8885.0,
+    "ACCT_300": 26379.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 5285.0,
+    "ACCT_551": 895.0
+   },
+   "metrics": {
+    "texas_ratio": 20.77,
+    "delinquent_m": 0.179,
+    "allowance_m": 0.114,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 64.13,
+    "delinquency_rate": 3.53,
+    "nim": 5.01,
+    "cost_of_funds": 0.21,
+    "asset_yield": 5.19,
+    "checking_share": 26.23,
+    "outside_share": 0.0,
+    "net_income_m": 0.009,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.098,
+    "net_worth_ratio": 10.42,
+    "net_worth_m": 0.745,
+    "assets_m": 7.148,
+    "loans_m": 5.062,
+    "shares_m": 6.4,
+    "cash_m": 2.016,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1255
+   }
+  },
+  {
+   "quarter": "Q4 2025",
+   "period": "2025-12",
+   "prev_period": "2025-09",
+   "raw": {
+    "name": "COPPER & GLASS",
+    "city": "GLASSPORT",
+    "state": "PA",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "False",
+    "year_opened": "1938",
+    "ACCT_010": 5269010.0,
+    "ACCT_018": 7471442.0,
+    "ACCT_025B": 3690771.0,
+    "ACCT_041B": 252849.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 396745.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 54194.0,
+    "ACCT_551": 2238.0,
+    "ACCT_083": 1225.0,
+    "ACCT_860C": 638245.0,
+    "ACCT_880": 844000.0,
+    "ACCT_902": 1945877.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": -2833086.0,
+    "ACCT_998": -5377.0,
+    "ACCT_115": 361768.0,
+    "ACCT_350": 28480.0,
+    "ACCT_117": -3298425.0,
+    "ACCT_661A": -3589878.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 248028.0,
+    "ACCT_730B": 573373.0,
+    "ACCT_385": 1833741.0,
+    "ACCT_370": 875526.0,
+    "ACCT_396": 544761.0,
+    "ACCT_397": 307515.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 15928.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 10317.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 250103.0,
+    "ACCT_IS0017": 227996.0,
+    "ACCT_AS0009": 1621401.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 79299.0,
+    "ACCT_350": 17480.0,
+    "ACCT_117": -3395830.0,
+    "ACCT_671": 110547.0,
+    "ACCT_661A": -3611181.0,
+    "ACCT_300": -61373.0,
+    "ACCT_IS0017": 227996.0,
+    "ACCT_550": 40136.0,
+    "ACCT_551": 25.0
+   },
+   "metrics": {
+    "texas_ratio": null,
+    "delinquent_m": 0.253,
+    "allowance_m": 0.25,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 98.91,
+    "delinquency_rate": 6.85,
+    "nim": 3.98,
+    "cost_of_funds": 0.96,
+    "asset_yield": 5.11,
+    "checking_share": 26.04,
+    "outside_share": 18.28,
+    "net_income_m": -3.611,
+    "provision_m": 0.228,
+    "noninterest_expense_m": 0.111,
+    "net_worth_ratio": -53.77,
+    "net_worth_m": -2.833,
+    "assets_m": 5.269,
+    "loans_m": 3.691,
+    "shares_m": 7.471,
+    "cash_m": 1.621,
+    "nonmember_m": 0.844,
+    "borrowings_m": 0.638,
+    "members": 1225
+   }
+  },
+  {
+   "quarter": "Q1 2026",
+   "period": "2026-03",
+   "prev_period": "2025-12",
+   "raw": {
+    "name": "COPPER & GLASS",
+    "city": "GLASSPORT",
+    "state": "PA",
+    "cu_type": "1",
+    "tom_code": "49",
+    "limited_inc": "1",
+    "ismdi": "False",
+    "year_opened": "1938",
+    "ACCT_010": 4660792.0,
+    "ACCT_018": 7220553.0,
+    "ACCT_025B": 3476329.0,
+    "ACCT_041B": 240901.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 121183.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 80069.0,
+    "ACCT_551": 150.0,
+    "ACCT_083": 1225.0,
+    "ACCT_860C": 338245.0,
+    "ACCT_880": 844000.0,
+    "ACCT_902": 1569074.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": -2901405.0,
+    "ACCT_998": -6225.0,
+    "ACCT_115": 78152.0,
+    "ACCT_350": 17908.0,
+    "ACCT_117": 12935.0,
+    "ACCT_661A": -68319.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 190379.0,
+    "ACCT_730B": 213592.0,
+    "ACCT_385": 1736027.0,
+    "ACCT_370": 822447.0,
+    "ACCT_396": 507190.0,
+    "ACCT_397": 280961.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 10350.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 9440.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 221468.0,
+    "ACCT_IS0017": 20315.0,
+    "ACCT_AS0009": 1203971.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 78152.0,
+    "ACCT_350": 17908.0,
+    "ACCT_117": 12935.0,
+    "ACCT_671": 121183.0,
+    "ACCT_661A": -68319.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 20315.0,
+    "ACCT_550": 80069.0,
+    "ACCT_551": 150.0
+   },
+   "metrics": {
+    "texas_ratio": null,
+    "delinquent_m": 0.241,
+    "allowance_m": 0.221,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 91.93,
+    "delinquency_rate": 6.93,
+    "nim": 4.85,
+    "cost_of_funds": 0.91,
+    "asset_yield": 6.3,
+    "checking_share": 21.73,
+    "outside_share": 15.64,
+    "net_income_m": -0.068,
+    "provision_m": 0.02,
+    "noninterest_expense_m": 0.121,
+    "net_worth_ratio": -62.25,
+    "net_worth_m": -2.901,
+    "assets_m": 4.661,
+    "loans_m": 3.476,
+    "shares_m": 7.221,
+    "cash_m": 1.204,
+    "nonmember_m": 0.844,
+    "borrowings_m": 0.338,
+    "members": 1225
+   }
+  }
+ ],
+ "series": {
+  "texas_ratio": [
+   {
+    "quarter": "Q2 2021",
+    "value": 31.49
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 9.03
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 26.35
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 18.34
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 19.03
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 6.99
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 19.4
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 18.22
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 61.57
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 16.64
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 19.09
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 18.21
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 11.33
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 10.78
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 2.49
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 10.99
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 5.3
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 20.77
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": null
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": null
+   }
+  ],
+  "delinquent_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 0.315
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.09
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.254
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.175
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.18
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.066
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.175
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.17
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.586
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.159
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.179
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.166
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.102
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.09
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.021
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.093
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.046
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.179
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.253
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.241
+   }
+  ],
+  "allowance_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 0.068
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.067
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.104
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.115
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.11
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.106
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.109
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.102
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.107
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.123
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.12
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.088
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.087
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.073
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.074
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.103
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.102
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.114
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.25
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.221
+   }
+  ],
+  "intangibles_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.0
+   }
+  ],
+  "reserve_coverage": [
+   {
+    "quarter": "Q2 2021",
+    "value": 21.7
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 74.05
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 41.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 65.92
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 60.97
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 159.31
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 62.2
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 59.99
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 18.24
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 77.66
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 67.06
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 52.82
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 85.4
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 80.67
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 358.65
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 110.08
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 220.0
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 64.13
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 98.91
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 91.93
+   }
+  ],
+  "delinquency_rate": [
+   {
+    "quarter": "Q2 2021",
+    "value": 7.04
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 2.02
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 5.93
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 4.11
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 4.24
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 1.58
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 4.12
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 4.13
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 14.29
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 3.9
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 4.48
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 4.32
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 2.58
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 2.36
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.55
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 2.27
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.97
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 3.53
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 6.85
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 6.93
+   }
+  ],
+  "nim": [
+   {
+    "quarter": "Q2 2021",
+    "value": 3.26
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 3.28
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 3.36
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 3.28
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 3.38
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 4.08
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 3.82
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 4.74
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 4.43
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 4.72
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 4.62
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 4.99
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 5.3
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 5.41
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 5.12
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 5.14
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 4.87
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 5.01
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 3.98
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 4.85
+   }
+  ],
+  "cost_of_funds": [
+   {
+    "quarter": "Q2 2021",
+    "value": 0.13
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.11
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.08
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.07
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.06
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.22
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.08
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.08
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.08
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.08
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.12
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.14
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.22
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.24
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.24
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.26
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.21
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.21
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.96
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.91
+   }
+  ],
+  "asset_yield": [
+   {
+    "quarter": "Q2 2021",
+    "value": 3.37
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 3.38
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 3.43
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 3.34
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 3.44
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 4.27
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 3.89
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 4.81
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 4.5
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 4.79
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 4.72
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 5.11
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 5.5
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 5.63
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 5.33
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 5.37
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 5.06
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 5.19
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 5.11
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 6.3
+   }
+  ],
+  "checking_share": [
+   {
+    "quarter": "Q2 2021",
+    "value": 21.95
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 23.06
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 55.64
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 21.95
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 19.64
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 21.61
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 24.44
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 26.37
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 26.06
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 28.28
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 25.35
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 24.88
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 24.67
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 24.03
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 25.64
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 25.84
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 25.98
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 26.23
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 26.04
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 21.73
+   }
+  ],
+  "outside_share": [
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 18.28
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 15.64
+   }
+  ],
+  "net_income_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": -0.018
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": -0.003
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": -0.071
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": -0.021
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.002
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.003
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": -0.047
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.035
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.015
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": -0.013
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": -0.015
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.009
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": -0.015
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": -0.044
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": -0.01
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": -0.012
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.024
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.009
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": -3.611
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": -0.068
+   }
+  ],
+  "provision_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.228
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.02
+   }
+  ],
+  "noninterest_expense_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 0.095
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.096
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.101
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.099
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.097
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.089
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.096
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.097
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.083
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.093
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.107
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.104
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.092
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.124
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.094
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.093
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.095
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.098
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.111
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.121
+   }
+  ],
+  "net_worth_ratio": [
+   {
+    "quarter": "Q2 2021",
+    "value": 11.03
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 11.51
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 10.38
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 10.03
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 9.85
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 9.94
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 9.97
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 10.49
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 10.89
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 10.7
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 11.53
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 11.14
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 10.98
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 10.44
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 10.79
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 10.01
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 10.72
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 10.42
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": -53.77
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": -62.25
+   }
+  ],
+  "net_worth_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 0.932
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.929
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.858
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.837
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.837
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.843
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.795
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.831
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.845
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.832
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.817
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.826
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.811
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.767
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.757
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.745
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.769
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.745
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": -2.833
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": -2.901
+   }
+  ],
+  "assets_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 8.456
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 8.075
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 8.271
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 8.352
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 8.497
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 8.476
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 7.979
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 7.92
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 7.766
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 7.778
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 7.082
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 7.409
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 7.386
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 7.348
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 7.016
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 7.441
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 7.174
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 7.148
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 5.269
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 4.661
+   }
+  ],
+  "loans_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 4.48
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 4.459
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 4.275
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 4.247
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 4.252
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 4.204
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 4.259
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 4.111
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 4.102
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 4.075
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 3.99
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 3.85
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 3.935
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 3.833
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 3.762
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 4.097
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 4.756
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 5.062
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 3.691
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 3.476
+   }
+  ],
+  "shares_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 7.514
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 7.14
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 7.416
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 7.51
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 7.655
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 7.625
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 7.046
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 7.081
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 6.915
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 6.935
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 6.259
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 6.576
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 6.569
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 6.578
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 6.255
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 6.691
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 6.398
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 6.4
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 7.471
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 7.221
+   }
+  ],
+  "cash_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 1.55
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 1.156
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 1.564
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 3.984
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 4.162
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 4.207
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 3.646
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 3.714
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 3.589
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 3.646
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 3.031
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 3.454
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 3.358
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 3.424
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 3.173
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 3.279
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 2.359
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 2.016
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 1.621
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 1.204
+   }
+  ],
+  "nonmember_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.844
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.844
+   }
+  ],
+  "borrowings_m": [
+   {
+    "quarter": "Q2 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.638
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.338
+   }
+  ],
+  "members": [
+   {
+    "quarter": "Q2 2021",
+    "value": 1451
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 1428
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 1429
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 1424
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 1419
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 1409
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 1383
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 1378
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 1382
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 1374
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 1357
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 1322
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 1304
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 1292
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 1285
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 1284
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 1276
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 1255
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 1225
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 1225
+   }
+  ]
+ },
+ "facts": {
+  "first_quarter": "Q2 2021",
+  "last_quarter": "Q1 2026",
+  "n_quarters": 20,
+  "texas_first": 31.49,
+  "texas_last": 20.77,
+  "delinquent_first_m": 0.315,
+  "delinquent_last_m": 0.241,
+  "allowance_first_m": 0.068,
+  "allowance_last_m": 0.221,
+  "coverage_first": 21.7,
+  "coverage_last": 91.93,
+  "delinquency_rate_first": 7.04,
+  "delinquency_rate_last": 6.93,
+  "nim_first": 3.26,
+  "nim_last": 4.85,
+  "cof_first": 0.13,
+  "cof_last": 0.91,
+  "yield_first": 3.37,
+  "yield_last": 6.3,
+  "checking_first": 21.95,
+  "checking_last": 21.73,
+  "outside_first": 0.0,
+  "outside_last": 15.64,
+  "nwr_first": 11.03,
+  "nwr_last": -62.25,
+  "net_worth_first_m": 0.932,
+  "net_worth_last_m": -2.901,
+  "assets_first_m": 8.456,
+  "assets_last_m": 4.661,
+  "loans_first_m": 4.48,
+  "loans_last_m": 3.476,
+  "shares_first_m": 7.514,
+  "shares_last_m": 7.221,
+  "cash_first_m": 1.55,
+  "cash_last_m": 1.204,
+  "nonmember_first_m": 0.0,
+  "nonmember_last_m": 0.844,
+  "borrowings_first_m": 0.0,
+  "borrowings_last_m": 0.338,
+  "members_first": 1451,
+  "members_last": 1225,
+  "texas_peak": 61.57,
+  "texas_peak_quarter": "Q2 2023",
+  "outside_peak": 18.28,
+  "outside_peak_quarter": "Q4 2025",
+  "nwr_peak": 11.53,
+  "nwr_peak_quarter": "Q4 2023",
+  "assets_peak_m": 8.497,
+  "assets_peak_quarter": "Q2 2022",
+  "cash_peak_m": 4.207,
+  "cash_peak_quarter": "Q3 2022",
+  "texas_cross_100": null,
+  "texas_last_defined_quarter": "Q3 2025",
+  "worst_quarter": "Q4 2025",
+  "worst_net_income_m": -3.611,
+  "cum_net_income_m": -3.851,
+  "before_worst_quarter": "Q3 2025",
+  "expense_worst_m": 0.111,
+  "expense_before_m": 0.098,
+  "cash_before_m": 2.016,
+  "cash_worst_m": 1.621,
+  "cash_drop_m": 0.395,
+  "loans_before_m": 5.062,
+  "loans_worst_m": 3.691,
+  "assets_before_m": 7.148,
+  "assets_worst_m": 5.269,
+  "nwr_before": 10.42,
+  "nwr_worst": -53.77,
+  "net_worth_before_m": 0.745,
+  "net_worth_worst_m": -2.833,
+  "delinquency_rate_before": 3.53,
+  "texas_before": 20.77,
+  "outside_before": 0.0,
+  "nonmember_before_m": 0.0,
+  "members_before": 1255,
+  "loss_quarters": 13,
+  "profit_quarters_before_worst": 7,
+  "closed": "2026-04-01",
+  "est_loss_m": 2.89,
+  "ncua_assets_m": 5.3,
+  "acquirer": "OMEGA Federal Credit Union",
+  "kind": "closure",
+  "loss_to_assets": 0.62,
+  "tom_label": "multiple common bond, mostly manufacturing",
+  "year_opened": "1938",
+  "quarters_well": 18,
+  "nwr_first_below7": "Q4 2025",
+  "nwr_first_below2": "Q4 2025",
+  "nwr_min": -62.25,
+  "top_loan_label": "vehicle",
+  "top_loan_share": 57.4,
+  "indirect_share_before": 0.0,
+  "participation_share_before": 0.0,
+  "loans_mix_total_m": 5.062,
+  "fund_assets_m": 24400,
+  "fund_q3_losses_m": 106.9,
+  "fund_ytd_losses_m": 119,
+  "fund_ytd_failures": 8,
+  "fund_q3_net_income_m": 120,
+  "year_failures": 8,
+  "year_losses_m": 107.522,
+  "merger_count": 8,
+  "merger_cost_m": 7.478,
+  "loss_share_of_fund": 0.01
+ },
+ "lenses": {
+  "fom": {
+   "tom_code": "49",
+   "tom_label": "multiple common bond, mostly manufacturing",
+   "low_income": true,
+   "mdi": false,
+   "year_opened": "1938"
+  },
+  "loan_mix_before": {
+   "total_m": 5.062,
+   "rows": [
+    {
+     "label": "Vehicle",
+     "m": 2.908,
+     "share": 57.4
+    },
+    {
+     "label": "Credit cards",
+     "m": 1.699,
+     "share": 33.6
+    },
+    {
+     "label": "Other unsecured",
+     "m": 0.336,
+     "share": 6.6
+    },
+    {
+     "label": "Everything else",
+     "m": 0.074,
+     "share": 1.5
+    },
+    {
+     "label": "Student",
+     "m": 0.034,
+     "share": 0.7
+    },
+    {
+     "label": "Other real estate",
+     "m": 0.011,
+     "share": 0.2
+    }
+   ],
+   "indirect_share": 0.0,
+   "participation_share": 0.0,
+   "quarter": "Q3 2025"
+  },
+  "loan_mix_first": {
+   "total_m": 4.48,
+   "rows": [
+    {
+     "label": "Vehicle",
+     "m": 2.613,
+     "share": 58.3
+    },
+    {
+     "label": "Other unsecured",
+     "m": 0.892,
+     "share": 19.9
+    },
+    {
+     "label": "Credit cards",
+     "m": 0.679,
+     "share": 15.2
+    },
+    {
+     "label": "Everything else",
+     "m": 0.133,
+     "share": 3.0
+    },
+    {
+     "label": "Business",
+     "m": 0.092,
+     "share": 2.1
+    },
+    {
+     "label": "First mortgages",
+     "m": 0.07,
+     "share": 1.6
+    }
+   ],
+   "indirect_share": 0.0,
+   "participation_share": 0.0,
+   "quarter": "Q2 2021"
+  },
+  "net_worth": [
+   {
+    "quarter": "Q2 2021",
+    "value": 11.03
+   },
+   {
+    "quarter": "Q3 2021",
+    "value": 11.51
+   },
+   {
+    "quarter": "Q4 2021",
+    "value": 10.38
+   },
+   {
+    "quarter": "Q1 2022",
+    "value": 10.03
+   },
+   {
+    "quarter": "Q2 2022",
+    "value": 9.85
+   },
+   {
+    "quarter": "Q3 2022",
+    "value": 9.94
+   },
+   {
+    "quarter": "Q4 2022",
+    "value": 9.97
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 10.49
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 10.89
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 10.7
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 11.53
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 11.14
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 10.98
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 10.44
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 10.79
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 10.01
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 10.72
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 10.42
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": -53.77
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": -62.25
+   }
+  ],
+  "fund": {
+   "as_of": "Q3 2026",
+   "total_assets_m": 24400,
+   "q3_losses_m": 106.9,
+   "q3_failures": 2,
+   "ytd_failures": 8,
+   "ytd_losses_m": 119,
+   "q3_net_income_m": 120,
+   "normal_operating_level": "1.33%",
+   "premium_floor": "1.20%",
+   "url": "https://ncua.gov/newsroom/press-release/2026/ncua-board-briefed-2027-2028-budget-share-insurance-fund-regulatory-updates-and-agency",
+   "url_equity": "https://ncua.gov/support-services/share-insurance-fund/equity-ratio-normal-operating-level/projecting-equity-ratio"
+  },
+  "mergers": [
+   {
+    "credit_union": "WeDevelopment Federal Credit Union",
+    "closed": "2026-09-01",
+    "acquirer": "CommunityAmerica Federal Credit Union",
+    "cost_m": null,
+    "source": "https://ncua.gov/newsroom/press-release/2026/wedevelopment-federal-credit-union-merges-communityamerica-federal-credit-union"
+   },
+   {
+    "credit_union": "Beverly Hills City Employees Federal Credit Union",
+    "closed": "2026-06-01",
+    "acquirer": "Nuvision Federal Credit Union",
+    "cost_m": null,
+    "source": "https://ncua.gov/newsroom/press-release/2026/beverly-hills-city-employees-federal-credit-union-merges-nuvision-federal-credit-union"
+   },
+   {
+    "credit_union": "Noteworthy Federal Credit Union",
+    "closed": "2026-04-21",
+    "acquirer": "Cardinal Credit Union",
+    "cost_m": 0.275,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf"
+   },
+   {
+    "credit_union": "North Bay Credit Union",
+    "closed": "2026-03-02",
+    "acquirer": "Alero Financial Credit Union",
+    "cost_m": 4.24,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Teamsters Local 92 Federal Credit Union",
+    "closed": "2025-12-29",
+    "acquirer": "Seven Seventeen Credit Union",
+    "cost_m": 0.787,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Team Financial Federal Credit Union",
+    "closed": "2025-12-23",
+    "acquirer": "Cy-Fair Federal Credit Union",
+    "cost_m": 0.699,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Eastern Kentucky Federal Credit Union",
+    "closed": "2025-06-05",
+    "acquirer": "Commonwealth Federal Credit Union",
+    "cost_m": 1.472,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-september-2025.pdf"
+   },
+   {
+    "credit_union": "Total Community Action Federal Credit Union",
+    "closed": "2025-03-18",
+    "acquirer": "New Orleans Firemen's Federal Credit Union",
+    "cost_m": 0.00537985,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2025.pdf"
+   }
+  ]
+ },
+ "checks": [
+  {
+   "id": "quarters",
+   "status": "info",
+   "detail": "20 quarters of 5300 call reports."
+  },
+  {
+   "id": "net_worth_ratio",
+   "status": "info",
+   "detail": "Computed net worth ratio matches the ratio filed every quarter."
+  },
+  {
+   "id": "texas_gap",
+   "status": "warn",
+   "detail": "The CU Texas ratio is not shown for Q4 2025, Q1 2026, when net worth plus loan loss reserves, less intangibles, was zero or negative; the ratio has no meaning there."
+  },
+  {
+   "id": "assets_two_sources",
+   "status": "warn",
+   "detail": "Total assets: about $5 million in the NCUA announcement, $4.7 million in the Q1 2026 call report."
+  }
+ ],
+ "sources": [
+  {
+   "label": "NCUA 5300 call report data, Q2 2021 to Q1 2026",
+   "url": "https://ncua.gov/analysis/credit-union-corporate-call-report-data/quarterly-data"
+  },
+  {
+   "label": "NCUA announcement",
+   "url": "https://ncua.gov/newsroom/press-release/2026/copper-glass-closes-omega-federal-credit-union-assumes-loans-assets-shares"
+  },
+  {
+   "label": "NCUA Office of Inspector General semiannual report",
+   "url": "https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf"
+  }
+ ]
+}

@@ -1,0 +1,548 @@
+{
+ "generated": "2026-12-18T01:51:10+00:00",
+ "basis": "NCUA 5300 call report, whole dollars as filed; shown in $ millions",
+ "credit_union": {
+  "name": "Soul Community Federal Credit Union",
+  "charter": 24968,
+  "city": "Austell",
+  "state": "GA",
+  "name_in_call_report": "SOUL COMMUNITY"
+ },
+ "failure": {
+  "credit_union": "Soul Community Federal Credit Union",
+  "charter": 24968,
+  "city": "Austell",
+  "state": "GA",
+  "closed": "2025-06-20",
+  "kind": "closure",
+  "slug": "soul-community-federal-credit-union",
+  "last_call_report": "2025-03",
+  "est_loss_m": 0.091,
+  "assets_m": null,
+  "cause": "Insolvent and run in an unsafe and unsound manner",
+  "source": "https://ncua.gov/newsroom/press-release/2025/soul-community-federal-credit-union-closes",
+  "source2": "https://ncua.gov/files/oig/semiannual-report-congress-september-2025.pdf",
+  "ncua_confirmed": true,
+  "acquirer": null
+ },
+ "prior_period": "2024-12",
+ "prior_raw": {
+  "ACCT_AS0009": 297000.0,
+  "ACCT_AS0013": 0.0,
+  "ACCT_AS0032": 0.0,
+  "ACCT_AS0048": 0.0,
+  "ACCT_IS0017": 0.0,
+  "ACCT_703A": 0.0,
+  "ACCT_386A": 0.0,
+  "ACCT_386B": 0.0,
+  "ACCT_400T1": 0.0,
+  "ACCT_397A": 0.0,
+  "ACCT_698A": 0.0,
+  "ACCT_009D2": 0.0,
+  "ACCT_619": 0.0,
+  "ACCT_997": 350000.0,
+  "ACCT_998": 10000.0,
+  "ACCT_115": 0.0,
+  "ACCT_350": 0.0,
+  "ACCT_117": 0.0,
+  "ACCT_661A": 0.0,
+  "ACCT_798A": 0.0,
+  "ACCT_730A": 0.0,
+  "ACCT_730B": 297000.0,
+  "ACCT_385": 0.0,
+  "ACCT_370": 0.0,
+  "ACCT_396": 0.0,
+  "ACCT_397": 0.0,
+  "ACCT_618A": 0.0,
+  "ACCT_010": 350000.0,
+  "ACCT_018": 0.0,
+  "ACCT_025B": 0.0,
+  "ACCT_041B": 0.0,
+  "ACCT_719": 0.0,
+  "ACCT_671": 0.0,
+  "ACCT_300": 0.0,
+  "ACCT_550": 0.0,
+  "ACCT_551": 0.0,
+  "ACCT_083": 5.0,
+  "ACCT_860C": 0.0,
+  "ACCT_880": 0.0,
+  "ACCT_902": 0.0,
+  "ACCT_068": 0.0,
+  "ACCT_703": 0.0,
+  "ACCT_400A": 0.0,
+  "name": "SOUL COMMUNITY",
+  "city": "Austell",
+  "state": "GA",
+  "cu_type": "1",
+  "tom_code": "00",
+  "limited_inc": "1",
+  "ismdi": "False",
+  "year_opened": "2024"
+ },
+ "quarters": [
+  {
+   "quarter": "Q1 2025",
+   "period": "2025-03",
+   "prev_period": "2024-12",
+   "raw": {
+    "name": "SOUL COMMUNITY",
+    "city": "Austell",
+    "state": "GA",
+    "cu_type": "1",
+    "tom_code": "00",
+    "limited_inc": "1",
+    "ismdi": "False",
+    "year_opened": "2024",
+    "ACCT_010": 308500.0,
+    "ACCT_018": 500.0,
+    "ACCT_025B": 0.0,
+    "ACCT_041B": 0.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 0.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 21.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 300.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 308000.0,
+    "ACCT_998": 9984.0,
+    "ACCT_115": 0.0,
+    "ACCT_350": 0.0,
+    "ACCT_117": 0.0,
+    "ACCT_661A": 0.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 500.0,
+    "ACCT_730B": 308000.0,
+    "ACCT_385": 0.0,
+    "ACCT_370": 0.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 0.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 308500.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 0.0,
+    "ACCT_350": 0.0,
+    "ACCT_117": 0.0,
+    "ACCT_671": 0.0,
+    "ACCT_661A": 0.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 0.0,
+    "delinquent_m": 0.0,
+    "allowance_m": 0.0,
+    "intangibles_m": 0.0,
+    "reserve_coverage": null,
+    "delinquency_rate": null,
+    "nim": 0.0,
+    "cost_of_funds": 0.0,
+    "asset_yield": 0.0,
+    "checking_share": 60.0,
+    "outside_share": 0.0,
+    "net_income_m": 0.0,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.0,
+    "net_worth_ratio": 99.84,
+    "net_worth_m": 0.308,
+    "assets_m": 0.308,
+    "loans_m": 0.0,
+    "shares_m": 0.001,
+    "cash_m": 0.308,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 21
+   }
+  }
+ ],
+ "series": {
+  "texas_ratio": [
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   }
+  ],
+  "delinquent_m": [
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   }
+  ],
+  "allowance_m": [
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   }
+  ],
+  "intangibles_m": [
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   }
+  ],
+  "reserve_coverage": [
+   {
+    "quarter": "Q1 2025",
+    "value": null
+   }
+  ],
+  "delinquency_rate": [
+   {
+    "quarter": "Q1 2025",
+    "value": null
+   }
+  ],
+  "nim": [
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   }
+  ],
+  "cost_of_funds": [
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   }
+  ],
+  "asset_yield": [
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   }
+  ],
+  "checking_share": [
+   {
+    "quarter": "Q1 2025",
+    "value": 60.0
+   }
+  ],
+  "outside_share": [
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   }
+  ],
+  "net_income_m": [
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   }
+  ],
+  "provision_m": [
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   }
+  ],
+  "noninterest_expense_m": [
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   }
+  ],
+  "net_worth_ratio": [
+   {
+    "quarter": "Q1 2025",
+    "value": 99.84
+   }
+  ],
+  "net_worth_m": [
+   {
+    "quarter": "Q1 2025",
+    "value": 0.308
+   }
+  ],
+  "assets_m": [
+   {
+    "quarter": "Q1 2025",
+    "value": 0.308
+   }
+  ],
+  "loans_m": [
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   }
+  ],
+  "shares_m": [
+   {
+    "quarter": "Q1 2025",
+    "value": 0.001
+   }
+  ],
+  "cash_m": [
+   {
+    "quarter": "Q1 2025",
+    "value": 0.308
+   }
+  ],
+  "nonmember_m": [
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   }
+  ],
+  "borrowings_m": [
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   }
+  ],
+  "members": [
+   {
+    "quarter": "Q1 2025",
+    "value": 21
+   }
+  ]
+ },
+ "facts": {
+  "first_quarter": "Q1 2025",
+  "last_quarter": "Q1 2025",
+  "n_quarters": 1,
+  "texas_first": 0.0,
+  "texas_last": 0.0,
+  "delinquent_first_m": 0.0,
+  "delinquent_last_m": 0.0,
+  "allowance_first_m": 0.0,
+  "allowance_last_m": 0.0,
+  "coverage_first": null,
+  "coverage_last": null,
+  "delinquency_rate_first": null,
+  "delinquency_rate_last": null,
+  "nim_first": 0.0,
+  "nim_last": 0.0,
+  "cof_first": 0.0,
+  "cof_last": 0.0,
+  "yield_first": 0.0,
+  "yield_last": 0.0,
+  "checking_first": 60.0,
+  "checking_last": 60.0,
+  "outside_first": 0.0,
+  "outside_last": 0.0,
+  "nwr_first": 99.84,
+  "nwr_last": 99.84,
+  "net_worth_first_m": 0.308,
+  "net_worth_last_m": 0.308,
+  "assets_first_m": 0.308,
+  "assets_last_m": 0.308,
+  "loans_first_m": 0.0,
+  "loans_last_m": 0.0,
+  "shares_first_m": 0.001,
+  "shares_last_m": 0.001,
+  "cash_first_m": 0.308,
+  "cash_last_m": 0.308,
+  "nonmember_first_m": 0.0,
+  "nonmember_last_m": 0.0,
+  "borrowings_first_m": 0.0,
+  "borrowings_last_m": 0.0,
+  "members_first": 21,
+  "members_last": 21,
+  "texas_peak": 0.0,
+  "texas_peak_quarter": "Q1 2025",
+  "outside_peak": 0.0,
+  "outside_peak_quarter": "Q1 2025",
+  "nwr_peak": 99.84,
+  "nwr_peak_quarter": "Q1 2025",
+  "assets_peak_m": 0.308,
+  "assets_peak_quarter": "Q1 2025",
+  "cash_peak_m": 0.308,
+  "cash_peak_quarter": "Q1 2025",
+  "texas_cross_100": null,
+  "texas_last_defined_quarter": "Q1 2025",
+  "worst_quarter": "Q1 2025",
+  "worst_net_income_m": 0.0,
+  "cum_net_income_m": 0.0,
+  "before_worst_quarter": "Q1 2025",
+  "expense_worst_m": 0.0,
+  "expense_before_m": 0.0,
+  "cash_before_m": 0.308,
+  "cash_worst_m": 0.308,
+  "cash_drop_m": 0.0,
+  "loans_before_m": 0.0,
+  "loans_worst_m": 0.0,
+  "assets_before_m": 0.308,
+  "assets_worst_m": 0.308,
+  "nwr_before": 99.84,
+  "nwr_worst": 99.84,
+  "net_worth_before_m": 0.308,
+  "net_worth_worst_m": 0.308,
+  "delinquency_rate_before": null,
+  "texas_before": 0.0,
+  "outside_before": 0.0,
+  "nonmember_before_m": 0.0,
+  "members_before": 21,
+  "loss_quarters": 0,
+  "profit_quarters_before_worst": 0,
+  "closed": "2025-06-20",
+  "est_loss_m": 0.091,
+  "ncua_assets_m": null,
+  "acquirer": null,
+  "kind": "closure",
+  "loss_to_assets": 0.3,
+  "tom_label": "community",
+  "year_opened": "2024",
+  "quarters_well": 1,
+  "nwr_first_below7": null,
+  "nwr_first_below2": null,
+  "nwr_min": 99.84,
+  "top_loan_label": null,
+  "top_loan_share": null,
+  "indirect_share_before": null,
+  "participation_share_before": null,
+  "loans_mix_total_m": 0.0,
+  "fund_assets_m": 24400,
+  "fund_q3_losses_m": 106.9,
+  "fund_ytd_losses_m": 119,
+  "fund_ytd_failures": 8,
+  "fund_q3_net_income_m": 120,
+  "merger_count": 8,
+  "merger_cost_m": 7.478,
+  "loss_share_of_fund": 0.0
+ },
+ "lenses": {
+  "fom": {
+   "tom_code": "00",
+   "tom_label": "community",
+   "low_income": true,
+   "mdi": false,
+   "year_opened": "2024"
+  },
+  "loan_mix_before": {
+   "total_m": 0.0,
+   "rows": [],
+   "indirect_share": null,
+   "participation_share": null,
+   "quarter": "Q1 2025"
+  },
+  "loan_mix_first": {
+   "total_m": 0.0,
+   "rows": [],
+   "indirect_share": null,
+   "participation_share": null,
+   "quarter": "Q1 2025"
+  },
+  "net_worth": [
+   {
+    "quarter": "Q1 2025",
+    "value": 99.84
+   }
+  ],
+  "fund": {
+   "as_of": "Q3 2026",
+   "total_assets_m": 24400,
+   "q3_losses_m": 106.9,
+   "q3_failures": 2,
+   "ytd_failures": 8,
+   "ytd_losses_m": 119,
+   "q3_net_income_m": 120,
+   "normal_operating_level": "1.33%",
+   "premium_floor": "1.20%",
+   "url": "https://ncua.gov/newsroom/press-release/2026/ncua-board-briefed-2027-2028-budget-share-insurance-fund-regulatory-updates-and-agency",
+   "url_equity": "https://ncua.gov/support-services/share-insurance-fund/equity-ratio-normal-operating-level/projecting-equity-ratio"
+  },
+  "mergers": [
+   {
+    "credit_union": "WeDevelopment Federal Credit Union",
+    "closed": "2026-09-01",
+    "acquirer": "CommunityAmerica Federal Credit Union",
+    "cost_m": null,
+    "source": "https://ncua.gov/newsroom/press-release/2026/wedevelopment-federal-credit-union-merges-communityamerica-federal-credit-union"
+   },
+   {
+    "credit_union": "Beverly Hills City Employees Federal Credit Union",
+    "closed": "2026-06-01",
+    "acquirer": "Nuvision Federal Credit Union",
+    "cost_m": null,
+    "source": "https://ncua.gov/newsroom/press-release/2026/beverly-hills-city-employees-federal-credit-union-merges-nuvision-federal-credit-union"
+   },
+   {
+    "credit_union": "Noteworthy Federal Credit Union",
+    "closed": "2026-04-21",
+    "acquirer": "Cardinal Credit Union",
+    "cost_m": 0.275,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf"
+   },
+   {
+    "credit_union": "North Bay Credit Union",
+    "closed": "2026-03-02",
+    "acquirer": "Alero Financial Credit Union",
+    "cost_m": 4.24,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Teamsters Local 92 Federal Credit Union",
+    "closed": "2025-12-29",
+    "acquirer": "Seven Seventeen Credit Union",
+    "cost_m": 0.787,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Team Financial Federal Credit Union",
+    "closed": "2025-12-23",
+    "acquirer": "Cy-Fair Federal Credit Union",
+    "cost_m": 0.699,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Eastern Kentucky Federal Credit Union",
+    "closed": "2025-06-05",
+    "acquirer": "Commonwealth Federal Credit Union",
+    "cost_m": 1.472,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-september-2025.pdf"
+   },
+   {
+    "credit_union": "Total Community Action Federal Credit Union",
+    "closed": "2025-03-18",
+    "acquirer": "New Orleans Firemen's Federal Credit Union",
+    "cost_m": 0.00537985,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2025.pdf"
+   }
+  ]
+ },
+ "checks": [
+  {
+   "id": "quarters",
+   "status": "fail",
+   "detail": "1 quarters of 5300 call reports."
+  },
+  {
+   "id": "net_worth_ratio",
+   "status": "info",
+   "detail": "Computed net worth ratio matches the ratio filed every quarter."
+  }
+ ],
+ "sources": [
+  {
+   "label": "NCUA 5300 call report data, Q1 2025 to Q1 2025",
+   "url": "https://ncua.gov/analysis/credit-union-corporate-call-report-data/quarterly-data"
+  },
+  {
+   "label": "NCUA announcement",
+   "url": "https://ncua.gov/newsroom/press-release/2025/soul-community-federal-credit-union-closes"
+  },
+  {
+   "label": "NCUA Office of Inspector General semiannual report",
+   "url": "https://ncua.gov/files/oig/semiannual-report-congress-september-2025.pdf"
+  }
+ ]
+}

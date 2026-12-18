@@ -1,0 +1,1128 @@
+{
+ "generated": "2026-12-18T01:51:40+00:00",
+ "basis": "NCUA 5300 call report, whole dollars as filed; shown in $ millions",
+ "credit_union": {
+  "name": "African Diaspora Federal Credit Union",
+  "charter": 24975,
+  "city": "Saint Ann",
+  "state": "MO",
+  "name_in_call_report": "AFRICAN DIASPORA"
+ },
+ "failure": {
+  "credit_union": "African Diaspora Federal Credit Union",
+  "charter": 24975,
+  "city": "Saint Ann",
+  "state": "MO",
+  "closed": "2026-08-06",
+  "kind": "closure",
+  "slug": "african-diaspora-federal-credit-union",
+  "last_call_report": "2026-06",
+  "est_loss_m": 0.153,
+  "assets_m": 0.547,
+  "cause": "Insolvent about a year after it was chartered",
+  "source": "https://ncua.gov/newsroom/press-release/2026/african-diaspora-federal-credit-union-closes",
+  "source2": "https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf",
+  "ncua_confirmed": true,
+  "acquirer": null
+ },
+ "prior_period": "2025-06",
+ "prior_raw": {
+  "name": "AFRICAN DIASPORA",
+  "city": "St. Louis",
+  "state": "MO",
+  "cu_type": "1",
+  "tom_code": "03",
+  "limited_inc": "0",
+  "ismdi": "True",
+  "year_opened": "2025",
+  "ACCT_010": 100000.0,
+  "ACCT_018": 0.0,
+  "ACCT_025B": 0.0,
+  "ACCT_041B": 0.0,
+  "ACCT_719": 0.0,
+  "ACCT_671": 0.0,
+  "ACCT_300": 0.0,
+  "ACCT_550": 0.0,
+  "ACCT_551": 0.0,
+  "ACCT_083": 1.0,
+  "ACCT_860C": 0.0,
+  "ACCT_880": 0.0,
+  "ACCT_902": 0.0,
+  "ACCT_068": 0.0,
+  "ACCT_703": 0.0,
+  "ACCT_400A": 0.0,
+  "ACCT_997": 100000.0,
+  "ACCT_998": 10000.0,
+  "ACCT_115": 0.0,
+  "ACCT_350": 0.0,
+  "ACCT_117": 0.0,
+  "ACCT_661A": 0.0,
+  "ACCT_798A": 0.0,
+  "ACCT_730A": 0.0,
+  "ACCT_730B": 100000.0,
+  "ACCT_385": 0.0,
+  "ACCT_370": 0.0,
+  "ACCT_396": 0.0,
+  "ACCT_397": 0.0,
+  "ACCT_618A": 0.0,
+  "ACCT_619": 0.0,
+  "ACCT_009D2": 0.0,
+  "ACCT_397A": 0.0,
+  "ACCT_698A": 0.0,
+  "ACCT_703A": 0.0,
+  "ACCT_386A": 0.0,
+  "ACCT_386B": 0.0,
+  "ACCT_400T1": 0.0,
+  "ACCT_AS0048": 0.0,
+  "ACCT_IS0017": 0.0,
+  "ACCT_AS0009": 100000.0,
+  "ACCT_AS0013": 0.0,
+  "ACCT_AS0032": 0.0
+ },
+ "quarters": [
+  {
+   "quarter": "Q3 2025",
+   "period": "2025-09",
+   "prev_period": "2025-06",
+   "raw": {
+    "name": "AFRICAN DIASPORA",
+    "city": "Saint Louis",
+    "state": "MO",
+    "cu_type": "1",
+    "tom_code": "03",
+    "limited_inc": "0",
+    "ismdi": "True",
+    "year_opened": "2025",
+    "ACCT_010": 100000.0,
+    "ACCT_018": 0.0,
+    "ACCT_025B": 0.0,
+    "ACCT_041B": 0.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 0.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 1.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 0.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 100000.0,
+    "ACCT_998": 10000.0,
+    "ACCT_115": 0.0,
+    "ACCT_350": 0.0,
+    "ACCT_117": 0.0,
+    "ACCT_661A": 0.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 0.0,
+    "ACCT_730B": 100000.0,
+    "ACCT_385": 0.0,
+    "ACCT_370": 0.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 0.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 100000.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 0.0,
+    "ACCT_350": 0.0,
+    "ACCT_117": 0.0,
+    "ACCT_671": 0.0,
+    "ACCT_661A": 0.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 0.0,
+    "delinquent_m": 0.0,
+    "allowance_m": 0.0,
+    "intangibles_m": 0.0,
+    "reserve_coverage": null,
+    "delinquency_rate": null,
+    "nim": 0.0,
+    "cost_of_funds": null,
+    "asset_yield": 0.0,
+    "checking_share": null,
+    "outside_share": null,
+    "net_income_m": 0.0,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.0,
+    "net_worth_ratio": 100.0,
+    "net_worth_m": 0.1,
+    "assets_m": 0.1,
+    "loans_m": 0.0,
+    "shares_m": 0.0,
+    "cash_m": 0.1,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1
+   }
+  },
+  {
+   "quarter": "Q4 2025",
+   "period": "2025-12",
+   "prev_period": "2025-09",
+   "raw": {
+    "name": "AFRICAN DIASPORA",
+    "city": "Saint Louis",
+    "state": "MO",
+    "cu_type": "1",
+    "tom_code": "03",
+    "limited_inc": "1",
+    "ismdi": "True",
+    "year_opened": "2025",
+    "ACCT_010": 117264.0,
+    "ACCT_018": 105596.0,
+    "ACCT_025B": 0.0,
+    "ACCT_041B": 0.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 0.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 378.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 100058.0,
+    "ACCT_902": 90.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 12968.0,
+    "ACCT_998": 1106.0,
+    "ACCT_115": 26.0,
+    "ACCT_350": 58.0,
+    "ACCT_117": 13000.0,
+    "ACCT_661A": 12968.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 5238.0,
+    "ACCT_730B": 112026.0,
+    "ACCT_385": 0.0,
+    "ACCT_370": 0.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 0.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 117264.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 26.0,
+    "ACCT_350": 58.0,
+    "ACCT_117": 13000.0,
+    "ACCT_671": 0.0,
+    "ACCT_661A": 12968.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 0.0,
+    "delinquent_m": 0.0,
+    "allowance_m": 0.0,
+    "intangibles_m": 0.0,
+    "reserve_coverage": null,
+    "delinquency_rate": null,
+    "nim": -0.12,
+    "cost_of_funds": 0.44,
+    "asset_yield": 0.1,
+    "checking_share": 0.09,
+    "outside_share": 94.76,
+    "net_income_m": 0.013,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.0,
+    "net_worth_ratio": 11.06,
+    "net_worth_m": 0.013,
+    "assets_m": 0.117,
+    "loans_m": 0.0,
+    "shares_m": 0.106,
+    "cash_m": 0.117,
+    "nonmember_m": 0.1,
+    "borrowings_m": 0.0,
+    "members": 378
+   }
+  },
+  {
+   "quarter": "Q1 2026",
+   "period": "2026-03",
+   "prev_period": "2025-12",
+   "raw": {
+    "name": "AFRICAN DIASPORA",
+    "city": "Saint Ann",
+    "state": "MO",
+    "cu_type": "1",
+    "tom_code": "03",
+    "limited_inc": "1",
+    "ismdi": "True",
+    "year_opened": "2025",
+    "ACCT_010": 325661.0,
+    "ACCT_018": 406578.0,
+    "ACCT_025B": 0.0,
+    "ACCT_041B": 0.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 0.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 522.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 350429.0,
+    "ACCT_902": 34724.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 12578.0,
+    "ACCT_998": 386.0,
+    "ACCT_115": 0.0,
+    "ACCT_350": 376.0,
+    "ACCT_117": 43.0,
+    "ACCT_661A": -333.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 1382.0,
+    "ACCT_730B": 324279.0,
+    "ACCT_385": 0.0,
+    "ACCT_370": 0.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 0.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 325661.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 0.0,
+    "ACCT_350": 376.0,
+    "ACCT_117": 43.0,
+    "ACCT_671": 0.0,
+    "ACCT_661A": -333.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 0.0,
+    "delinquent_m": 0.0,
+    "allowance_m": 0.0,
+    "intangibles_m": 0.0,
+    "reserve_coverage": null,
+    "delinquency_rate": null,
+    "nim": -0.68,
+    "cost_of_funds": 0.59,
+    "asset_yield": 0.0,
+    "checking_share": 8.54,
+    "outside_share": 86.19,
+    "net_income_m": -0.0,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.0,
+    "net_worth_ratio": 3.86,
+    "net_worth_m": 0.013,
+    "assets_m": 0.326,
+    "loans_m": 0.0,
+    "shares_m": 0.407,
+    "cash_m": 0.326,
+    "nonmember_m": 0.35,
+    "borrowings_m": 0.0,
+    "members": 522
+   }
+  },
+  {
+   "quarter": "Q2 2026",
+   "period": "2026-06",
+   "prev_period": "2026-03",
+   "raw": {
+    "name": "AFRICAN DIASPORA",
+    "city": "Saint Ann",
+    "state": "MO",
+    "cu_type": "1",
+    "tom_code": "03",
+    "limited_inc": "1",
+    "ismdi": "True",
+    "year_opened": "2025",
+    "ACCT_010": 547479.0,
+    "ACCT_018": 492312.0,
+    "ACCT_025B": 34755.0,
+    "ACCT_041B": 0.0,
+    "ACCT_719": 2820.0,
+    "ACCT_671": 68333.0,
+    "ACCT_300": 2820.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 183.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 450815.0,
+    "ACCT_902": 5210.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": -12458.0,
+    "ACCT_998": -228.0,
+    "ACCT_115": 5285.0,
+    "ACCT_350": 783.0,
+    "ACCT_117": 17959.0,
+    "ACCT_661A": -48692.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 4118.0,
+    "ACCT_730B": 444859.0,
+    "ACCT_385": 0.0,
+    "ACCT_370": 0.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 34754.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 448977.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 5285.0,
+    "ACCT_350": 407.0,
+    "ACCT_117": 17916.0,
+    "ACCT_671": 68333.0,
+    "ACCT_661A": -48359.0,
+    "ACCT_300": 2820.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": null,
+    "delinquent_m": 0.0,
+    "allowance_m": 0.003,
+    "intangibles_m": 0.0,
+    "reserve_coverage": null,
+    "delinquency_rate": 0.0,
+    "nim": 4.47,
+    "cost_of_funds": 0.36,
+    "asset_yield": 4.84,
+    "checking_share": 1.06,
+    "outside_share": 91.57,
+    "net_income_m": -0.048,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.068,
+    "net_worth_ratio": -2.28,
+    "net_worth_m": -0.012,
+    "assets_m": 0.547,
+    "loans_m": 0.035,
+    "shares_m": 0.492,
+    "cash_m": 0.449,
+    "nonmember_m": 0.451,
+    "borrowings_m": 0.0,
+    "members": 183
+   }
+  }
+ ],
+ "series": {
+  "texas_ratio": [
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": null
+   }
+  ],
+  "delinquent_m": [
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 0.0
+   }
+  ],
+  "allowance_m": [
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 0.003
+   }
+  ],
+  "intangibles_m": [
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 0.0
+   }
+  ],
+  "reserve_coverage": [
+   {
+    "quarter": "Q3 2025",
+    "value": null
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": null
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": null
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": null
+   }
+  ],
+  "delinquency_rate": [
+   {
+    "quarter": "Q3 2025",
+    "value": null
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": null
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": null
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 0.0
+   }
+  ],
+  "nim": [
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": -0.12
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": -0.68
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 4.47
+   }
+  ],
+  "cost_of_funds": [
+   {
+    "quarter": "Q3 2025",
+    "value": null
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.44
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.59
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 0.36
+   }
+  ],
+  "asset_yield": [
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.1
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 4.84
+   }
+  ],
+  "checking_share": [
+   {
+    "quarter": "Q3 2025",
+    "value": null
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.09
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 8.54
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 1.06
+   }
+  ],
+  "outside_share": [
+   {
+    "quarter": "Q3 2025",
+    "value": null
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 94.76
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 86.19
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 91.57
+   }
+  ],
+  "net_income_m": [
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.013
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": -0.0
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": -0.048
+   }
+  ],
+  "provision_m": [
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 0.0
+   }
+  ],
+  "noninterest_expense_m": [
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 0.068
+   }
+  ],
+  "net_worth_ratio": [
+   {
+    "quarter": "Q3 2025",
+    "value": 100.0
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 11.06
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 3.86
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": -2.28
+   }
+  ],
+  "net_worth_m": [
+   {
+    "quarter": "Q3 2025",
+    "value": 0.1
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.013
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.013
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": -0.012
+   }
+  ],
+  "assets_m": [
+   {
+    "quarter": "Q3 2025",
+    "value": 0.1
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.117
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.326
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 0.547
+   }
+  ],
+  "loans_m": [
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 0.035
+   }
+  ],
+  "shares_m": [
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.106
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.407
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 0.492
+   }
+  ],
+  "cash_m": [
+   {
+    "quarter": "Q3 2025",
+    "value": 0.1
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.117
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.326
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 0.449
+   }
+  ],
+  "nonmember_m": [
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.1
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.35
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 0.451
+   }
+  ],
+  "borrowings_m": [
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 0.0
+   }
+  ],
+  "members": [
+   {
+    "quarter": "Q3 2025",
+    "value": 1
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 378
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 522
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 183
+   }
+  ]
+ },
+ "facts": {
+  "first_quarter": "Q3 2025",
+  "last_quarter": "Q2 2026",
+  "n_quarters": 4,
+  "texas_first": 0.0,
+  "texas_last": 0.0,
+  "delinquent_first_m": 0.0,
+  "delinquent_last_m": 0.0,
+  "allowance_first_m": 0.0,
+  "allowance_last_m": 0.003,
+  "coverage_first": null,
+  "coverage_last": null,
+  "delinquency_rate_first": 0.0,
+  "delinquency_rate_last": 0.0,
+  "nim_first": 0.0,
+  "nim_last": 4.47,
+  "cof_first": 0.44,
+  "cof_last": 0.36,
+  "yield_first": 0.0,
+  "yield_last": 4.84,
+  "checking_first": 0.09,
+  "checking_last": 1.06,
+  "outside_first": 94.76,
+  "outside_last": 91.57,
+  "nwr_first": 100.0,
+  "nwr_last": -2.28,
+  "net_worth_first_m": 0.1,
+  "net_worth_last_m": -0.012,
+  "assets_first_m": 0.1,
+  "assets_last_m": 0.547,
+  "loans_first_m": 0.0,
+  "loans_last_m": 0.035,
+  "shares_first_m": 0.0,
+  "shares_last_m": 0.492,
+  "cash_first_m": 0.1,
+  "cash_last_m": 0.449,
+  "nonmember_first_m": 0.0,
+  "nonmember_last_m": 0.451,
+  "borrowings_first_m": 0.0,
+  "borrowings_last_m": 0.0,
+  "members_first": 1,
+  "members_last": 183,
+  "texas_peak": 0.0,
+  "texas_peak_quarter": "Q4 2025",
+  "outside_peak": 94.76,
+  "outside_peak_quarter": "Q4 2025",
+  "nwr_peak": 100.0,
+  "nwr_peak_quarter": "Q3 2025",
+  "assets_peak_m": 0.547,
+  "assets_peak_quarter": "Q2 2026",
+  "cash_peak_m": 0.449,
+  "cash_peak_quarter": "Q2 2026",
+  "texas_cross_100": null,
+  "texas_last_defined_quarter": "Q1 2026",
+  "worst_quarter": "Q2 2026",
+  "worst_net_income_m": -0.048,
+  "cum_net_income_m": -0.035,
+  "before_worst_quarter": "Q1 2026",
+  "expense_worst_m": 0.068,
+  "expense_before_m": 0.0,
+  "cash_before_m": 0.326,
+  "cash_worst_m": 0.449,
+  "cash_drop_m": -0.123,
+  "loans_before_m": 0.0,
+  "loans_worst_m": 0.035,
+  "assets_before_m": 0.326,
+  "assets_worst_m": 0.547,
+  "nwr_before": 3.86,
+  "nwr_worst": -2.28,
+  "net_worth_before_m": 0.013,
+  "net_worth_worst_m": -0.012,
+  "delinquency_rate_before": null,
+  "texas_before": 0.0,
+  "outside_before": 86.19,
+  "nonmember_before_m": 0.35,
+  "members_before": 522,
+  "loss_quarters": 1,
+  "profit_quarters_before_worst": 3,
+  "closed": "2026-08-06",
+  "est_loss_m": 0.153,
+  "ncua_assets_m": 0.547,
+  "acquirer": null,
+  "kind": "closure",
+  "loss_to_assets": 0.28,
+  "tom_label": "associational, other",
+  "year_opened": "2025",
+  "quarters_well": 2,
+  "nwr_first_below7": "Q1 2026",
+  "nwr_first_below2": "Q2 2026",
+  "nwr_min": -2.28,
+  "top_loan_label": null,
+  "top_loan_share": null,
+  "indirect_share_before": null,
+  "participation_share_before": null,
+  "loans_mix_total_m": 0.0,
+  "fund_assets_m": 24400,
+  "fund_q3_losses_m": 106.9,
+  "fund_ytd_losses_m": 119,
+  "fund_ytd_failures": 8,
+  "fund_q3_net_income_m": 120,
+  "merger_count": 8,
+  "merger_cost_m": 7.478,
+  "loss_share_of_fund": 0.0
+ },
+ "lenses": {
+  "fom": {
+   "tom_code": "03",
+   "tom_label": "associational, other",
+   "low_income": true,
+   "mdi": true,
+   "year_opened": "2025"
+  },
+  "loan_mix_before": {
+   "total_m": 0.0,
+   "rows": [],
+   "indirect_share": null,
+   "participation_share": null,
+   "quarter": "Q1 2026"
+  },
+  "loan_mix_first": {
+   "total_m": 0.0,
+   "rows": [],
+   "indirect_share": null,
+   "participation_share": null,
+   "quarter": "Q3 2025"
+  },
+  "net_worth": [
+   {
+    "quarter": "Q3 2025",
+    "value": 100.0
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 11.06
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 3.86
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": -2.28
+   }
+  ],
+  "fund": {
+   "as_of": "Q3 2026",
+   "total_assets_m": 24400,
+   "q3_losses_m": 106.9,
+   "q3_failures": 2,
+   "ytd_failures": 8,
+   "ytd_losses_m": 119,
+   "q3_net_income_m": 120,
+   "normal_operating_level": "1.33%",
+   "premium_floor": "1.20%",
+   "url": "https://ncua.gov/newsroom/press-release/2026/ncua-board-briefed-2027-2028-budget-share-insurance-fund-regulatory-updates-and-agency",
+   "url_equity": "https://ncua.gov/support-services/share-insurance-fund/equity-ratio-normal-operating-level/projecting-equity-ratio"
+  },
+  "mergers": [
+   {
+    "credit_union": "WeDevelopment Federal Credit Union",
+    "closed": "2026-09-01",
+    "acquirer": "CommunityAmerica Federal Credit Union",
+    "cost_m": null,
+    "source": "https://ncua.gov/newsroom/press-release/2026/wedevelopment-federal-credit-union-merges-communityamerica-federal-credit-union"
+   },
+   {
+    "credit_union": "Beverly Hills City Employees Federal Credit Union",
+    "closed": "2026-06-01",
+    "acquirer": "Nuvision Federal Credit Union",
+    "cost_m": null,
+    "source": "https://ncua.gov/newsroom/press-release/2026/beverly-hills-city-employees-federal-credit-union-merges-nuvision-federal-credit-union"
+   },
+   {
+    "credit_union": "Noteworthy Federal Credit Union",
+    "closed": "2026-04-21",
+    "acquirer": "Cardinal Credit Union",
+    "cost_m": 0.275,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf"
+   },
+   {
+    "credit_union": "North Bay Credit Union",
+    "closed": "2026-03-02",
+    "acquirer": "Alero Financial Credit Union",
+    "cost_m": 4.24,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Teamsters Local 92 Federal Credit Union",
+    "closed": "2025-12-29",
+    "acquirer": "Seven Seventeen Credit Union",
+    "cost_m": 0.787,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Team Financial Federal Credit Union",
+    "closed": "2025-12-23",
+    "acquirer": "Cy-Fair Federal Credit Union",
+    "cost_m": 0.699,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Eastern Kentucky Federal Credit Union",
+    "closed": "2025-06-05",
+    "acquirer": "Commonwealth Federal Credit Union",
+    "cost_m": 1.472,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-september-2025.pdf"
+   },
+   {
+    "credit_union": "Total Community Action Federal Credit Union",
+    "closed": "2025-03-18",
+    "acquirer": "New Orleans Firemen's Federal Credit Union",
+    "cost_m": 0.00537985,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2025.pdf"
+   }
+  ]
+ },
+ "checks": [
+  {
+   "id": "quarters",
+   "status": "fail",
+   "detail": "4 quarters of 5300 call reports."
+  },
+  {
+   "id": "net_worth_ratio",
+   "status": "info",
+   "detail": "Computed net worth ratio matches the ratio filed every quarter."
+  },
+  {
+   "id": "texas_gap",
+   "status": "warn",
+   "detail": "The CU Texas ratio is not shown for Q2 2026, when net worth plus loan loss reserves, less intangibles, was zero or negative; the ratio has no meaning there."
+  },
+  {
+   "id": "assets_two_sources",
+   "status": "info",
+   "detail": "Total assets: about $1 million in the NCUA announcement, $0.5 million in the Q2 2026 call report."
+  }
+ ],
+ "sources": [
+  {
+   "label": "NCUA 5300 call report data, Q3 2025 to Q2 2026",
+   "url": "https://ncua.gov/analysis/credit-union-corporate-call-report-data/quarterly-data"
+  },
+  {
+   "label": "NCUA announcement",
+   "url": "https://ncua.gov/newsroom/press-release/2026/african-diaspora-federal-credit-union-closes"
+  },
+  {
+   "label": "NCUA Office of Inspector General semiannual report",
+   "url": "https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf"
+  }
+ ]
+}

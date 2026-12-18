@@ -1,0 +1,3234 @@
+{
+ "generated": "2026-12-18T01:57:51+00:00",
+ "basis": "NCUA 5300 call report, whole dollars as filed; shown in $ millions",
+ "credit_union": {
+  "name": "WeDevelopment Federal Credit Union",
+  "charter": 24937,
+  "city": "Kansas City",
+  "state": "MO",
+  "name_in_call_report": "WEDEVELOPMENT"
+ },
+ "failure": {
+  "credit_union": "WeDevelopment Federal Credit Union",
+  "charter": 24937,
+  "city": "Kansas City",
+  "state": "MO",
+  "closed": "2026-09-01",
+  "kind": "merger",
+  "slug": "wedevelopment-federal-credit-union",
+  "last_call_report": "2026-06",
+  "est_loss_m": null,
+  "assets_m": 2.4,
+  "cause": "Unsafe and unsound practices; conserved July 10, 2026",
+  "source": "https://ncua.gov/newsroom/press-release/2026/wedevelopment-federal-credit-union-merges-communityamerica-federal-credit-union",
+  "source2": "https://ncua.gov/newsroom/press-release/2026/wedevelopment-federal-credit-union-conserved",
+  "ncua_confirmed": true,
+  "acquirer": "CommunityAmerica Federal Credit Union"
+ },
+ "prior_period": "2022-09",
+ "prior_raw": {
+  "name": "WEDEVELOPMENT",
+  "city": "Kansas City",
+  "state": "MO",
+  "cu_type": "1",
+  "tom_code": "00",
+  "limited_inc": "1",
+  "ismdi": "0",
+  "year_opened": "2022",
+  "ACCT_010": 446107.0,
+  "ACCT_018": 0.0,
+  "ACCT_025B": 0.0,
+  "ACCT_041B": 0.0,
+  "ACCT_719": 0.0,
+  "ACCT_671": 52039.0,
+  "ACCT_300": 0.0,
+  "ACCT_550": 0.0,
+  "ACCT_551": 0.0,
+  "ACCT_083": 1.0,
+  "ACCT_860C": 0.0,
+  "ACCT_880": 0.0,
+  "ACCT_902": 0.0,
+  "ACCT_068": 0.0,
+  "ACCT_703": 0.0,
+  "ACCT_400A": 0.0,
+  "ACCT_997": 446107.0,
+  "ACCT_998": 10000.0,
+  "ACCT_115": 0.0,
+  "ACCT_350": 0.0,
+  "ACCT_117": 525812.0,
+  "ACCT_661A": 473773.0,
+  "ACCT_798A": 0.0,
+  "ACCT_730A": 1.0,
+  "ACCT_730B": 278305.0,
+  "ACCT_385": 0.0,
+  "ACCT_370": 0.0,
+  "ACCT_396": 0.0,
+  "ACCT_397": 0.0,
+  "ACCT_618A": 0.0,
+  "ACCT_619": 0.0,
+  "ACCT_009D2": 0.0,
+  "ACCT_397A": 0.0,
+  "ACCT_698A": 0.0,
+  "ACCT_703A": 0.0,
+  "ACCT_386A": 0.0,
+  "ACCT_386B": 0.0,
+  "ACCT_400T1": 0.0,
+  "ACCT_AS0048": 0.0,
+  "ACCT_IS0017": 0.0,
+  "ACCT_AS0009": 278311.0,
+  "ACCT_AS0013": 0.0,
+  "ACCT_AS0032": 0.0
+ },
+ "quarters": [
+  {
+   "quarter": "Q4 2022",
+   "period": "2022-12",
+   "prev_period": "2022-09",
+   "raw": {
+    "name": "WEDEVELOPMENT",
+    "city": "Kansas City",
+    "state": "MO",
+    "cu_type": "1",
+    "tom_code": "00",
+    "limited_inc": "1",
+    "ismdi": "1",
+    "year_opened": "2022",
+    "ACCT_010": 1431776.0,
+    "ACCT_018": 0.0,
+    "ACCT_025B": 0.0,
+    "ACCT_041B": 0.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 192772.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 1.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 0.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 1038522.0,
+    "ACCT_998": 7253.0,
+    "ACCT_115": 2644.0,
+    "ACCT_350": 0.0,
+    "ACCT_117": 1053650.0,
+    "ACCT_661A": 863522.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 101000.0,
+    "ACCT_730B": 593032.0,
+    "ACCT_385": 0.0,
+    "ACCT_370": 0.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 0.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 694032.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 27190.0
+   },
+   "flows": {
+    "ACCT_115": 2644.0,
+    "ACCT_350": 0.0,
+    "ACCT_117": 527838.0,
+    "ACCT_671": 140733.0,
+    "ACCT_661A": 389749.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 0.0,
+    "delinquent_m": 0.0,
+    "allowance_m": 0.0,
+    "intangibles_m": 0.027,
+    "reserve_coverage": null,
+    "delinquency_rate": null,
+    "nim": 1.13,
+    "cost_of_funds": null,
+    "asset_yield": 1.13,
+    "checking_share": null,
+    "outside_share": null,
+    "net_income_m": 0.39,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.141,
+    "net_worth_ratio": 72.53,
+    "net_worth_m": 1.039,
+    "assets_m": 1.432,
+    "loans_m": 0.0,
+    "shares_m": 0.0,
+    "cash_m": 0.694,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 1
+   }
+  },
+  {
+   "quarter": "Q1 2023",
+   "period": "2023-03",
+   "prev_period": "2022-12",
+   "raw": {
+    "name": "WEDEVELOPMENT",
+    "city": "Kansas City",
+    "state": "MO",
+    "cu_type": "1",
+    "tom_code": "00",
+    "limited_inc": "1",
+    "ismdi": "1",
+    "year_opened": "2022",
+    "ACCT_010": 2974087.0,
+    "ACCT_018": 2054822.0,
+    "ACCT_025B": 96671.0,
+    "ACCT_041B": 0.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 120766.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 93.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 1502994.0,
+    "ACCT_902": 2662.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 922830.0,
+    "ACCT_998": 3103.0,
+    "ACCT_115": 2918.0,
+    "ACCT_350": 893.0,
+    "ACCT_117": 0.0,
+    "ACCT_661A": -118741.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 146032.0,
+    "ACCT_730B": 2472896.0,
+    "ACCT_385": 0.0,
+    "ACCT_370": 51249.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 24041.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 2618928.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 2918.0,
+    "ACCT_350": 893.0,
+    "ACCT_117": 0.0,
+    "ACCT_671": 120766.0,
+    "ACCT_661A": -118741.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 0.0,
+    "delinquent_m": 0.0,
+    "allowance_m": 0.0,
+    "intangibles_m": 0.0,
+    "reserve_coverage": null,
+    "delinquency_rate": 0.0,
+    "nim": 0.37,
+    "cost_of_funds": 0.35,
+    "asset_yield": 0.53,
+    "checking_share": 0.13,
+    "outside_share": 73.14,
+    "net_income_m": -0.119,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.121,
+    "net_worth_ratio": 31.03,
+    "net_worth_m": 0.923,
+    "assets_m": 2.974,
+    "loans_m": 0.097,
+    "shares_m": 2.055,
+    "cash_m": 2.619,
+    "nonmember_m": 1.503,
+    "borrowings_m": 0.0,
+    "members": 93
+   }
+  },
+  {
+   "quarter": "Q2 2023",
+   "period": "2023-06",
+   "prev_period": "2023-03",
+   "raw": {
+    "name": "WEDEVELOPMENT",
+    "city": "Kansas City",
+    "state": "MO",
+    "cu_type": "1",
+    "tom_code": "00",
+    "limited_inc": "1",
+    "ismdi": "1",
+    "year_opened": "2022",
+    "ACCT_010": 2784923.0,
+    "ACCT_018": 1957305.0,
+    "ACCT_025B": 312863.0,
+    "ACCT_041B": 0.0,
+    "ACCT_719": 0.0,
+    "ACCT_671": 238878.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 195.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 1506541.0,
+    "ACCT_902": 14407.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 768493.0,
+    "ACCT_998": 2759.0,
+    "ACCT_115": 19017.0,
+    "ACCT_350": 6658.0,
+    "ACCT_117": 1263.0,
+    "ACCT_661A": -225256.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 216755.0,
+    "ACCT_730B": 496484.0,
+    "ACCT_385": 0.0,
+    "ACCT_370": 163151.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 124769.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 1891.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1813239.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 16099.0,
+    "ACCT_350": 5765.0,
+    "ACCT_117": 1263.0,
+    "ACCT_671": 118112.0,
+    "ACCT_661A": -106515.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 0.0,
+    "delinquent_m": 0.0,
+    "allowance_m": 0.0,
+    "intangibles_m": 0.0,
+    "reserve_coverage": null,
+    "delinquency_rate": 0.0,
+    "nim": 1.44,
+    "cost_of_funds": 1.15,
+    "asset_yield": 2.24,
+    "checking_share": 0.74,
+    "outside_share": 76.97,
+    "net_income_m": -0.107,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.118,
+    "net_worth_ratio": 27.59,
+    "net_worth_m": 0.768,
+    "assets_m": 2.785,
+    "loans_m": 0.313,
+    "shares_m": 1.957,
+    "cash_m": 1.813,
+    "nonmember_m": 1.507,
+    "borrowings_m": 0.0,
+    "members": 195
+   }
+  },
+  {
+   "quarter": "Q3 2023",
+   "period": "2023-09",
+   "prev_period": "2023-06",
+   "raw": {
+    "name": "WEDEVELOPMENT",
+    "city": "Kansas City",
+    "state": "MO",
+    "cu_type": "1",
+    "tom_code": "00",
+    "limited_inc": "1",
+    "ismdi": "1",
+    "year_opened": "2022",
+    "ACCT_010": 3033854.0,
+    "ACCT_018": 2243076.0,
+    "ACCT_025B": 555457.0,
+    "ACCT_041B": 25239.0,
+    "ACCT_719": 4836.0,
+    "ACCT_671": 250863.0,
+    "ACCT_300": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 271.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 1504427.0,
+    "ACCT_902": 32196.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 787578.0,
+    "ACCT_998": 2596.0,
+    "ACCT_115": 47516.0,
+    "ACCT_350": 13277.0,
+    "ACCT_117": 8563.0,
+    "ACCT_661A": -208061.0,
+    "ACCT_798A": 13500.0,
+    "ACCT_730A": 238532.0,
+    "ACCT_730B": 464338.0,
+    "ACCT_385": 27941.0,
+    "ACCT_370": 273358.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 203670.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 2184.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1802870.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 28499.0,
+    "ACCT_350": 6619.0,
+    "ACCT_117": 7300.0,
+    "ACCT_671": 11985.0,
+    "ACCT_661A": 17195.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 4.89,
+    "delinquent_m": 0.025,
+    "allowance_m": 0.005,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 19.16,
+    "delinquency_rate": 4.54,
+    "nim": 3.01,
+    "cost_of_funds": 1.26,
+    "asset_yield": 3.92,
+    "checking_share": 1.44,
+    "outside_share": 67.07,
+    "net_income_m": 0.017,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.012,
+    "net_worth_ratio": 25.96,
+    "net_worth_m": 0.788,
+    "assets_m": 3.034,
+    "loans_m": 0.555,
+    "shares_m": 2.243,
+    "cash_m": 1.803,
+    "nonmember_m": 1.504,
+    "borrowings_m": 0.0,
+    "members": 271
+   }
+  },
+  {
+   "quarter": "Q4 2023",
+   "period": "2023-12",
+   "prev_period": "2023-09",
+   "raw": {
+    "name": "WEDEVELOPMENT",
+    "city": "Kansas City",
+    "state": "MO",
+    "cu_type": "1",
+    "tom_code": "00",
+    "limited_inc": "1",
+    "ismdi": "1",
+    "year_opened": "2022",
+    "ACCT_010": 3086656.0,
+    "ACCT_018": 2392753.0,
+    "ACCT_025B": 616884.0,
+    "ACCT_041B": 2917.0,
+    "ACCT_719": 21964.0,
+    "ACCT_671": 486332.0,
+    "ACCT_300": 31744.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 306.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 1505577.0,
+    "ACCT_902": 36956.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 690410.0,
+    "ACCT_998": 2237.0,
+    "ACCT_115": 79840.0,
+    "ACCT_350": 20862.0,
+    "ACCT_117": 159442.0,
+    "ACCT_661A": -299656.0,
+    "ACCT_798A": 7116.0,
+    "ACCT_730A": 267983.0,
+    "ACCT_730B": 865948.0,
+    "ACCT_385": 27081.0,
+    "ACCT_370": 328428.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 230032.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 2131.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1833931.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 13003.0
+   },
+   "flows": {
+    "ACCT_115": 32324.0,
+    "ACCT_350": 7585.0,
+    "ACCT_117": 150879.0,
+    "ACCT_671": 235469.0,
+    "ACCT_661A": -91595.0,
+    "ACCT_300": 31744.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 1.43,
+    "delinquent_m": 0.003,
+    "allowance_m": 0.022,
+    "intangibles_m": 0.013,
+    "reserve_coverage": 752.97,
+    "delinquency_rate": 0.47,
+    "nim": 3.23,
+    "cost_of_funds": 1.31,
+    "asset_yield": 4.23,
+    "checking_share": 1.54,
+    "outside_share": 62.92,
+    "net_income_m": -0.092,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.235,
+    "net_worth_ratio": 22.37,
+    "net_worth_m": 0.69,
+    "assets_m": 3.087,
+    "loans_m": 0.617,
+    "shares_m": 2.393,
+    "cash_m": 1.834,
+    "nonmember_m": 1.506,
+    "borrowings_m": 0.0,
+    "members": 306
+   }
+  },
+  {
+   "quarter": "Q1 2024",
+   "period": "2024-03",
+   "prev_period": "2023-12",
+   "raw": {
+    "name": "WEDEVELOPMENT",
+    "city": "Kansas City",
+    "state": "MO",
+    "cu_type": "1",
+    "tom_code": "00",
+    "limited_inc": "1",
+    "ismdi": "1",
+    "year_opened": "2022",
+    "ACCT_010": 2987748.0,
+    "ACCT_018": 2437647.0,
+    "ACCT_025B": 658385.0,
+    "ACCT_041B": 47291.0,
+    "ACCT_719": 50957.0,
+    "ACCT_671": 134568.0,
+    "ACCT_300": 28992.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 350.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 40887.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 571636.0,
+    "ACCT_998": 1913.0,
+    "ACCT_115": 30027.0,
+    "ACCT_350": 8281.0,
+    "ACCT_117": 23040.0,
+    "ACCT_661A": -118774.0,
+    "ACCT_798A": 7116.0,
+    "ACCT_730A": 232265.0,
+    "ACCT_730B": 810441.0,
+    "ACCT_385": 25189.0,
+    "ACCT_370": 346583.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 256695.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 1382.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1742706.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 30027.0,
+    "ACCT_350": 8281.0,
+    "ACCT_117": 23040.0,
+    "ACCT_671": 134568.0,
+    "ACCT_661A": -118774.0,
+    "ACCT_300": 28992.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 8.74,
+    "delinquent_m": 0.047,
+    "allowance_m": 0.051,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 107.75,
+    "delinquency_rate": 7.18,
+    "nim": 2.86,
+    "cost_of_funds": 1.37,
+    "asset_yield": 3.95,
+    "checking_share": 1.68,
+    "outside_share": 0.0,
+    "net_income_m": -0.119,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.135,
+    "net_worth_ratio": 19.13,
+    "net_worth_m": 0.572,
+    "assets_m": 2.988,
+    "loans_m": 0.658,
+    "shares_m": 2.438,
+    "cash_m": 1.743,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 350
+   }
+  },
+  {
+   "quarter": "Q2 2024",
+   "period": "2024-06",
+   "prev_period": "2024-03",
+   "raw": {
+    "name": "WEDEVELOPMENT",
+    "city": "Kansas City",
+    "state": "MO",
+    "cu_type": "1",
+    "tom_code": "00",
+    "limited_inc": "1",
+    "ismdi": "1",
+    "year_opened": "2022",
+    "ACCT_010": 2699136.0,
+    "ACCT_018": 2398686.0,
+    "ACCT_025B": 808980.0,
+    "ACCT_041B": 36464.0,
+    "ACCT_719": 72632.0,
+    "ACCT_671": 337746.0,
+    "ACCT_300": 117615.0,
+    "ACCT_550": 66497.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 402.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 0.0,
+    "ACCT_902": 37401.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 316104.0,
+    "ACCT_998": 1171.0,
+    "ACCT_115": 64822.0,
+    "ACCT_350": 16589.0,
+    "ACCT_117": 32822.0,
+    "ACCT_661A": -374306.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 154471.0,
+    "ACCT_730B": 801247.0,
+    "ACCT_385": 24293.0,
+    "ACCT_370": 528533.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 228274.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1355718.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 34795.0,
+    "ACCT_350": 8308.0,
+    "ACCT_117": 9782.0,
+    "ACCT_671": 203178.0,
+    "ACCT_661A": -255532.0,
+    "ACCT_300": 88623.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 66497.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 9.38,
+    "delinquent_m": 0.036,
+    "allowance_m": 0.073,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 199.19,
+    "delinquency_rate": 4.51,
+    "nim": 3.73,
+    "cost_of_funds": 1.37,
+    "asset_yield": 4.89,
+    "checking_share": 1.56,
+    "outside_share": 0.0,
+    "net_income_m": -0.256,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.203,
+    "net_worth_ratio": 11.71,
+    "net_worth_m": 0.316,
+    "assets_m": 2.699,
+    "loans_m": 0.809,
+    "shares_m": 2.399,
+    "cash_m": 1.356,
+    "nonmember_m": 0.0,
+    "borrowings_m": 0.0,
+    "members": 402
+   }
+  },
+  {
+   "quarter": "Q3 2024",
+   "period": "2024-09",
+   "prev_period": "2024-06",
+   "raw": {
+    "name": "WEDEVELOPMENT",
+    "city": "Kansas City",
+    "state": "MO",
+    "cu_type": "1",
+    "tom_code": "00",
+    "limited_inc": "1",
+    "ismdi": "1",
+    "year_opened": "2022",
+    "ACCT_010": 2981940.0,
+    "ACCT_018": 2705951.0,
+    "ACCT_025B": 1190937.0,
+    "ACCT_041B": 112501.0,
+    "ACCT_719": 83318.0,
+    "ACCT_671": 536297.0,
+    "ACCT_300": 146311.0,
+    "ACCT_550": 85113.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 453.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 1513210.0,
+    "ACCT_902": 193721.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 266219.0,
+    "ACCT_998": 893.0,
+    "ACCT_115": 99908.0,
+    "ACCT_350": 24961.0,
+    "ACCT_117": 66195.0,
+    "ACCT_661A": -541466.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 158866.0,
+    "ACCT_730B": 1195049.0,
+    "ACCT_385": 65736.0,
+    "ACCT_370": 770397.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 327503.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 756.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1353915.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 35086.0,
+    "ACCT_350": 8372.0,
+    "ACCT_117": 33373.0,
+    "ACCT_671": 198551.0,
+    "ACCT_661A": -167160.0,
+    "ACCT_300": 28696.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 18616.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 32.19,
+    "delinquent_m": 0.113,
+    "allowance_m": 0.083,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 74.06,
+    "delinquency_rate": 9.45,
+    "nim": 3.76,
+    "cost_of_funds": 1.31,
+    "asset_yield": 4.94,
+    "checking_share": 7.16,
+    "outside_share": 55.92,
+    "net_income_m": -0.167,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.199,
+    "net_worth_ratio": 8.93,
+    "net_worth_m": 0.266,
+    "assets_m": 2.982,
+    "loans_m": 1.191,
+    "shares_m": 2.706,
+    "cash_m": 1.354,
+    "nonmember_m": 1.513,
+    "borrowings_m": 0.0,
+    "members": 453
+   }
+  },
+  {
+   "quarter": "Q4 2024",
+   "period": "2024-12",
+   "prev_period": "2024-09",
+   "raw": {
+    "ACCT_AS0009": 1538791.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_397A": 345.0,
+    "ACCT_698A": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_997": 476783.0,
+    "ACCT_998": 1509.0,
+    "ACCT_115": 140422.0,
+    "ACCT_350": 33301.0,
+    "ACCT_117": 543467.0,
+    "ACCT_661A": -330901.0,
+    "ACCT_798A": 0.0,
+    "ACCT_730A": 124584.0,
+    "ACCT_730B": 1414207.0,
+    "ACCT_385": 63872.0,
+    "ACCT_370": 867387.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 312558.0,
+    "ACCT_618A": 0.0,
+    "ACCT_010": 3160125.0,
+    "ACCT_018": 2683095.0,
+    "ACCT_025B": 1270381.0,
+    "ACCT_041B": 162437.0,
+    "ACCT_719": 151069.0,
+    "ACCT_671": 712138.0,
+    "ACCT_300": 269351.0,
+    "ACCT_550": 140245.0,
+    "ACCT_551": 0.0,
+    "ACCT_083": 500.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 1516783.0,
+    "ACCT_902": 121671.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "name": "WEDEVELOPMENT",
+    "city": "Kansas City",
+    "state": "MO",
+    "cu_type": "1",
+    "tom_code": "00",
+    "limited_inc": "1",
+    "ismdi": "True",
+    "year_opened": "2022"
+   },
+   "flows": {
+    "ACCT_115": 40514.0,
+    "ACCT_350": 8340.0,
+    "ACCT_117": 477272.0,
+    "ACCT_671": 175841.0,
+    "ACCT_661A": 210565.0,
+    "ACCT_300": 123040.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 55132.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 25.87,
+    "delinquent_m": 0.162,
+    "allowance_m": 0.151,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 93.0,
+    "delinquency_rate": 12.79,
+    "nim": 4.19,
+    "cost_of_funds": 1.24,
+    "asset_yield": 5.28,
+    "checking_share": 4.53,
+    "outside_share": 56.53,
+    "net_income_m": 0.211,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.176,
+    "net_worth_ratio": 15.09,
+    "net_worth_m": 0.477,
+    "assets_m": 3.16,
+    "loans_m": 1.27,
+    "shares_m": 2.683,
+    "cash_m": 1.539,
+    "nonmember_m": 1.517,
+    "borrowings_m": 0.0,
+    "members": 500
+   }
+  },
+  {
+   "quarter": "Q1 2025",
+   "period": "2025-03",
+   "prev_period": "2024-12",
+   "raw": {
+    "name": "WEDEVELOPMENT",
+    "city": "Kansas City",
+    "state": "MO",
+    "cu_type": "1",
+    "tom_code": "00",
+    "limited_inc": "1",
+    "ismdi": "True",
+    "year_opened": "2022",
+    "ACCT_010": 2967470.0,
+    "ACCT_018": 2688904.0,
+    "ACCT_025B": 1301949.0,
+    "ACCT_041B": 232195.0,
+    "ACCT_719": 165975.0,
+    "ACCT_671": 160711.0,
+    "ACCT_300": 38757.0,
+    "ACCT_550": 65033.0,
+    "ACCT_551": 41181.0,
+    "ACCT_083": 553.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 1518202.0,
+    "ACCT_902": 122199.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 269185.0,
+    "ACCT_998": 907.0,
+    "ACCT_115": 40560.0,
+    "ACCT_350": 8126.0,
+    "ACCT_117": 6339.0,
+    "ACCT_661A": -160695.0,
+    "ACCT_798A": 5500.0,
+    "ACCT_730A": 113422.0,
+    "ACCT_730B": 1223342.0,
+    "ACCT_385": 62319.0,
+    "ACCT_370": 885102.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 329363.0,
+    "ACCT_618A": 0.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1336764.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 40560.0,
+    "ACCT_350": 8126.0,
+    "ACCT_117": 6339.0,
+    "ACCT_671": 160711.0,
+    "ACCT_661A": -160695.0,
+    "ACCT_300": 38757.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 65033.0,
+    "ACCT_551": 41181.0
+   },
+   "metrics": {
+    "texas_ratio": 54.62,
+    "delinquent_m": 0.232,
+    "allowance_m": 0.166,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 71.48,
+    "delinquency_rate": 17.83,
+    "nim": 4.23,
+    "cost_of_funds": 1.21,
+    "asset_yield": 5.3,
+    "checking_share": 4.54,
+    "outside_share": 56.46,
+    "net_income_m": -0.161,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.161,
+    "net_worth_ratio": 9.07,
+    "net_worth_m": 0.269,
+    "assets_m": 2.967,
+    "loans_m": 1.302,
+    "shares_m": 2.689,
+    "cash_m": 1.337,
+    "nonmember_m": 1.518,
+    "borrowings_m": 0.0,
+    "members": 553
+   }
+  },
+  {
+   "quarter": "Q2 2025",
+   "period": "2025-06",
+   "prev_period": "2025-03",
+   "raw": {
+    "name": "WEDEVELOPMENT",
+    "city": "Kansas City",
+    "state": "MO",
+    "cu_type": "1",
+    "tom_code": "00",
+    "limited_inc": "1",
+    "ismdi": "True",
+    "year_opened": "2022",
+    "ACCT_010": 2752058.0,
+    "ACCT_018": 2623121.0,
+    "ACCT_025B": 1623052.0,
+    "ACCT_041B": 314281.0,
+    "ACCT_719": 199274.0,
+    "ACCT_671": 314278.0,
+    "ACCT_300": 72057.0,
+    "ACCT_550": 65033.0,
+    "ACCT_551": 41181.0,
+    "ACCT_083": 611.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 1520827.0,
+    "ACCT_902": 152973.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 121408.0,
+    "ACCT_998": 441.0,
+    "ACCT_115": 81633.0,
+    "ACCT_350": 17468.0,
+    "ACCT_117": 13889.0,
+    "ACCT_661A": -308281.0,
+    "ACCT_798A": 5500.0,
+    "ACCT_730A": 93233.0,
+    "ACCT_730B": 762077.0,
+    "ACCT_385": 75120.0,
+    "ACCT_370": 1192647.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 330176.0,
+    "ACCT_618A": 278324.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 855310.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 41073.0,
+    "ACCT_350": 9342.0,
+    "ACCT_117": 7550.0,
+    "ACCT_671": 153567.0,
+    "ACCT_661A": -147586.0,
+    "ACCT_300": 33300.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 99.72,
+    "delinquent_m": 0.314,
+    "allowance_m": 0.199,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 63.41,
+    "delinquency_rate": 19.36,
+    "nim": 4.44,
+    "cost_of_funds": 1.41,
+    "asset_yield": 5.74,
+    "checking_share": 5.83,
+    "outside_share": 57.98,
+    "net_income_m": -0.148,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.154,
+    "net_worth_ratio": 4.41,
+    "net_worth_m": 0.121,
+    "assets_m": 2.752,
+    "loans_m": 1.623,
+    "shares_m": 2.623,
+    "cash_m": 0.855,
+    "nonmember_m": 1.521,
+    "borrowings_m": 0.0,
+    "members": 611
+   }
+  },
+  {
+   "quarter": "Q3 2025",
+   "period": "2025-09",
+   "prev_period": "2025-06",
+   "raw": {
+    "name": "WEDEVELOPMENT",
+    "city": "Kansas City",
+    "state": "MO",
+    "cu_type": "1",
+    "tom_code": "00",
+    "limited_inc": "1",
+    "ismdi": "True",
+    "year_opened": "2022",
+    "ACCT_010": 2809135.0,
+    "ACCT_018": 2705096.0,
+    "ACCT_025B": 1589095.0,
+    "ACCT_041B": 332746.0,
+    "ACCT_719": 178684.0,
+    "ACCT_671": 437503.0,
+    "ACCT_300": 50592.0,
+    "ACCT_550": 65033.0,
+    "ACCT_551": 41181.0,
+    "ACCT_083": 698.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 1523407.0,
+    "ACCT_902": 210993.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 98452.0,
+    "ACCT_998": 350.0,
+    "ACCT_115": 118818.0,
+    "ACCT_350": 26654.0,
+    "ACCT_117": 71204.0,
+    "ACCT_661A": -324727.0,
+    "ACCT_798A": 5500.0,
+    "ACCT_730A": 94345.0,
+    "ACCT_730B": 803085.0,
+    "ACCT_385": 66874.0,
+    "ACCT_370": 1173445.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 324803.0,
+    "ACCT_618A": 206095.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 897430.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 37185.0,
+    "ACCT_350": 9186.0,
+    "ACCT_117": 57315.0,
+    "ACCT_671": 123225.0,
+    "ACCT_661A": -16446.0,
+    "ACCT_300": -21465.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 0.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": 122.05,
+    "delinquent_m": 0.333,
+    "allowance_m": 0.179,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 53.7,
+    "delinquency_rate": 20.94,
+    "nim": 4.03,
+    "cost_of_funds": 1.38,
+    "asset_yield": 5.35,
+    "checking_share": 7.8,
+    "outside_share": 56.32,
+    "net_income_m": -0.016,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.123,
+    "net_worth_ratio": 3.5,
+    "net_worth_m": 0.098,
+    "assets_m": 2.809,
+    "loans_m": 1.589,
+    "shares_m": 2.705,
+    "cash_m": 0.897,
+    "nonmember_m": 1.523,
+    "borrowings_m": 0.0,
+    "members": 698
+   }
+  },
+  {
+   "quarter": "Q4 2025",
+   "period": "2025-12",
+   "prev_period": "2025-09",
+   "raw": {
+    "name": "WEDEVELOPMENT",
+    "city": "Kansas City",
+    "state": "MO",
+    "cu_type": "1",
+    "tom_code": "00",
+    "limited_inc": "1",
+    "ismdi": "True",
+    "year_opened": "2022",
+    "ACCT_010": 2915726.0,
+    "ACCT_018": 2801399.0,
+    "ACCT_025B": 1565725.0,
+    "ACCT_041B": 391687.0,
+    "ACCT_719": 154498.0,
+    "ACCT_671": 548571.0,
+    "ACCT_300": 50592.0,
+    "ACCT_550": 94553.0,
+    "ACCT_551": 42055.0,
+    "ACCT_083": 828.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 1525947.0,
+    "ACCT_902": 255530.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": 108767.0,
+    "ACCT_998": 373.0,
+    "ACCT_115": 151895.0,
+    "ACCT_350": 35911.0,
+    "ACCT_117": 178219.0,
+    "ACCT_661A": -304960.0,
+    "ACCT_798A": 5500.0,
+    "ACCT_730A": 82811.0,
+    "ACCT_730B": 938609.0,
+    "ACCT_385": 61070.0,
+    "ACCT_370": 1101782.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 387466.0,
+    "ACCT_618A": 149097.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1021420.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 33077.0,
+    "ACCT_350": 9257.0,
+    "ACCT_117": 107015.0,
+    "ACCT_671": 111068.0,
+    "ACCT_661A": 19767.0,
+    "ACCT_300": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 29520.0,
+    "ACCT_551": 874.0
+   },
+   "metrics": {
+    "texas_ratio": 150.87,
+    "delinquent_m": 0.392,
+    "allowance_m": 0.154,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 39.44,
+    "delinquency_rate": 25.02,
+    "nim": 3.33,
+    "cost_of_funds": 1.34,
+    "asset_yield": 4.62,
+    "checking_share": 9.12,
+    "outside_share": 54.47,
+    "net_income_m": 0.02,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.111,
+    "net_worth_ratio": 3.73,
+    "net_worth_m": 0.109,
+    "assets_m": 2.916,
+    "loans_m": 1.566,
+    "shares_m": 2.801,
+    "cash_m": 1.021,
+    "nonmember_m": 1.526,
+    "borrowings_m": 0.0,
+    "members": 828
+   }
+  },
+  {
+   "quarter": "Q1 2026",
+   "period": "2026-03",
+   "prev_period": "2025-12",
+   "raw": {
+    "name": "WEDEVELOPMENT",
+    "city": "Kansas City",
+    "state": "MO",
+    "cu_type": "1",
+    "tom_code": "00",
+    "limited_inc": "1",
+    "ismdi": "True",
+    "year_opened": "2022",
+    "ACCT_010": 2625969.0,
+    "ACCT_018": 2813705.0,
+    "ACCT_025B": 1339467.0,
+    "ACCT_041B": 204146.0,
+    "ACCT_719": 233792.0,
+    "ACCT_671": 135409.0,
+    "ACCT_300": 179738.0,
+    "ACCT_550": 144060.0,
+    "ACCT_551": 43616.0,
+    "ACCT_083": 933.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 1528391.0,
+    "ACCT_902": 237720.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": -191511.0,
+    "ACCT_998": -729.0,
+    "ACCT_115": 34006.0,
+    "ACCT_350": 8392.0,
+    "ACCT_117": 34657.0,
+    "ACCT_661A": -254876.0,
+    "ACCT_798A": 11145.0,
+    "ACCT_730A": 73763.0,
+    "ACCT_730B": 981477.0,
+    "ACCT_385": 57080.0,
+    "ACCT_370": 991008.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 277034.0,
+    "ACCT_618A": 96259.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 1055240.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 34006.0,
+    "ACCT_350": 8392.0,
+    "ACCT_117": 34657.0,
+    "ACCT_671": 135409.0,
+    "ACCT_661A": -254876.0,
+    "ACCT_300": 179738.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 144060.0,
+    "ACCT_551": 43616.0
+   },
+   "metrics": {
+    "texas_ratio": 509.19,
+    "delinquent_m": 0.204,
+    "allowance_m": 0.234,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 114.52,
+    "delinquency_rate": 15.24,
+    "nim": 3.7,
+    "cost_of_funds": 1.2,
+    "asset_yield": 4.91,
+    "checking_share": 8.45,
+    "outside_share": 54.32,
+    "net_income_m": -0.255,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.135,
+    "net_worth_ratio": -7.29,
+    "net_worth_m": -0.192,
+    "assets_m": 2.626,
+    "loans_m": 1.339,
+    "shares_m": 2.814,
+    "cash_m": 1.055,
+    "nonmember_m": 1.528,
+    "borrowings_m": 0.0,
+    "members": 933
+   }
+  },
+  {
+   "quarter": "Q2 2026",
+   "period": "2026-06",
+   "prev_period": "2026-03",
+   "raw": {
+    "name": "WEDEVELOPMENT",
+    "city": "Kansas City",
+    "state": "MO",
+    "cu_type": "1",
+    "tom_code": "00",
+    "limited_inc": "1",
+    "ismdi": "True",
+    "year_opened": "2022",
+    "ACCT_010": 2403756.0,
+    "ACCT_018": 2684041.0,
+    "ACCT_025B": 1500167.0,
+    "ACCT_041B": 187122.0,
+    "ACCT_719": 232643.0,
+    "ACCT_671": 251670.0,
+    "ACCT_300": 180708.0,
+    "ACCT_550": 146178.0,
+    "ACCT_551": 43616.0,
+    "ACCT_083": 1015.0,
+    "ACCT_860C": 0.0,
+    "ACCT_880": 1530976.0,
+    "ACCT_902": 196685.0,
+    "ACCT_068": 0.0,
+    "ACCT_703": 0.0,
+    "ACCT_400A": 0.0,
+    "ACCT_997": -280341.0,
+    "ACCT_998": -1166.0,
+    "ACCT_115": 65393.0,
+    "ACCT_350": 16591.0,
+    "ACCT_117": 43667.0,
+    "ACCT_661A": -339909.0,
+    "ACCT_798A": 5645.0,
+    "ACCT_730A": 128456.0,
+    "ACCT_730B": 568715.0,
+    "ACCT_385": 107748.0,
+    "ACCT_370": 1112560.0,
+    "ACCT_396": 0.0,
+    "ACCT_397": 266607.0,
+    "ACCT_618A": 285554.0,
+    "ACCT_619": 0.0,
+    "ACCT_009D2": 0.0,
+    "ACCT_397A": 0.0,
+    "ACCT_698A": 0.0,
+    "ACCT_703A": 0.0,
+    "ACCT_386A": 0.0,
+    "ACCT_386B": 0.0,
+    "ACCT_400T1": 0.0,
+    "ACCT_AS0048": 0.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_AS0009": 697171.0,
+    "ACCT_AS0013": 0.0,
+    "ACCT_AS0032": 0.0
+   },
+   "flows": {
+    "ACCT_115": 31387.0,
+    "ACCT_350": 8199.0,
+    "ACCT_117": 9010.0,
+    "ACCT_671": 116261.0,
+    "ACCT_661A": -85033.0,
+    "ACCT_300": 970.0,
+    "ACCT_IS0017": 0.0,
+    "ACCT_550": 2118.0,
+    "ACCT_551": 0.0
+   },
+   "metrics": {
+    "texas_ratio": null,
+    "delinquent_m": 0.187,
+    "allowance_m": 0.233,
+    "intangibles_m": 0.0,
+    "reserve_coverage": 124.33,
+    "delinquency_rate": 12.47,
+    "nim": 3.69,
+    "cost_of_funds": 1.19,
+    "asset_yield": 4.99,
+    "checking_share": 7.33,
+    "outside_share": 57.04,
+    "net_income_m": -0.085,
+    "provision_m": 0.0,
+    "noninterest_expense_m": 0.116,
+    "net_worth_ratio": -11.66,
+    "net_worth_m": -0.28,
+    "assets_m": 2.404,
+    "loans_m": 1.5,
+    "shares_m": 2.684,
+    "cash_m": 0.697,
+    "nonmember_m": 1.531,
+    "borrowings_m": 0.0,
+    "members": 1015
+   }
+  }
+ ],
+ "series": {
+  "texas_ratio": [
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 4.89
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 1.43
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 8.74
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 9.38
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 32.19
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 25.87
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 54.62
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 99.72
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 122.05
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 150.87
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 509.19
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": null
+   }
+  ],
+  "delinquent_m": [
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.025
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.003
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.047
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.036
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.113
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.162
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.232
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.314
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.333
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.392
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.204
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 0.187
+   }
+  ],
+  "allowance_m": [
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.005
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.022
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.051
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.073
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.083
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.151
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.166
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.199
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.179
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.154
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.234
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 0.233
+   }
+  ],
+  "intangibles_m": [
+   {
+    "quarter": "Q4 2022",
+    "value": 0.027
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.013
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 0.0
+   }
+  ],
+  "reserve_coverage": [
+   {
+    "quarter": "Q4 2022",
+    "value": null
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": null
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": null
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 19.16
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 752.97
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 107.75
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 199.19
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 74.06
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 93.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 71.48
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 63.41
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 53.7
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 39.44
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 114.52
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 124.33
+   }
+  ],
+  "delinquency_rate": [
+   {
+    "quarter": "Q4 2022",
+    "value": null
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 4.54
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.47
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 7.18
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 4.51
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 9.45
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 12.79
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 17.83
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 19.36
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 20.94
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 25.02
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 15.24
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 12.47
+   }
+  ],
+  "nim": [
+   {
+    "quarter": "Q4 2022",
+    "value": 1.13
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.37
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 1.44
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 3.01
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 3.23
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 2.86
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 3.73
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 3.76
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 4.19
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 4.23
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 4.44
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 4.03
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 3.33
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 3.7
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 3.69
+   }
+  ],
+  "cost_of_funds": [
+   {
+    "quarter": "Q4 2022",
+    "value": null
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.35
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 1.15
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 1.26
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 1.31
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 1.37
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 1.37
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 1.31
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 1.24
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 1.21
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 1.41
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 1.38
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 1.34
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 1.2
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 1.19
+   }
+  ],
+  "asset_yield": [
+   {
+    "quarter": "Q4 2022",
+    "value": 1.13
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.53
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 2.24
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 3.92
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 4.23
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 3.95
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 4.89
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 4.94
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 5.28
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 5.3
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 5.74
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 5.35
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 4.62
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 4.91
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 4.99
+   }
+  ],
+  "checking_share": [
+   {
+    "quarter": "Q4 2022",
+    "value": null
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.13
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.74
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 1.44
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 1.54
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 1.68
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 1.56
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 7.16
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 4.53
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 4.54
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 5.83
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 7.8
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 9.12
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 8.45
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 7.33
+   }
+  ],
+  "outside_share": [
+   {
+    "quarter": "Q4 2022",
+    "value": null
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 73.14
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 76.97
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 67.07
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 62.92
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 55.92
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 56.53
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 56.46
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 57.98
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 56.32
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 54.47
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 54.32
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 57.04
+   }
+  ],
+  "net_income_m": [
+   {
+    "quarter": "Q4 2022",
+    "value": 0.39
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": -0.119
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": -0.107
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.017
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": -0.092
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": -0.119
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": -0.256
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": -0.167
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.211
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": -0.161
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": -0.148
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": -0.016
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.02
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": -0.255
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": -0.085
+   }
+  ],
+  "provision_m": [
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 0.0
+   }
+  ],
+  "noninterest_expense_m": [
+   {
+    "quarter": "Q4 2022",
+    "value": 0.141
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.121
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.118
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.012
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.235
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.135
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.203
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.199
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.176
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.161
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.154
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.123
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.111
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.135
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 0.116
+   }
+  ],
+  "net_worth_ratio": [
+   {
+    "quarter": "Q4 2022",
+    "value": 72.53
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 31.03
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 27.59
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 25.96
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 22.37
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 19.13
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 11.71
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 8.93
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 15.09
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 9.07
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 4.41
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 3.5
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 3.73
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": -7.29
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": -11.66
+   }
+  ],
+  "net_worth_m": [
+   {
+    "quarter": "Q4 2022",
+    "value": 1.039
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.923
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.768
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.788
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.69
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.572
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.316
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.266
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.477
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.269
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.121
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.098
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.109
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": -0.192
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": -0.28
+   }
+  ],
+  "assets_m": [
+   {
+    "quarter": "Q4 2022",
+    "value": 1.432
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 2.974
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 2.785
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 3.034
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 3.087
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 2.988
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 2.699
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 2.982
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 3.16
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 2.967
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 2.752
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 2.809
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 2.916
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 2.626
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 2.404
+   }
+  ],
+  "loans_m": [
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.097
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.313
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.555
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.617
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.658
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.809
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 1.191
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 1.27
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 1.302
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 1.623
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 1.589
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 1.566
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 1.339
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 1.5
+   }
+  ],
+  "shares_m": [
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 2.055
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 1.957
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 2.243
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 2.393
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 2.438
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 2.399
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 2.706
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 2.683
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 2.689
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 2.623
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 2.705
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 2.801
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 2.814
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 2.684
+   }
+  ],
+  "cash_m": [
+   {
+    "quarter": "Q4 2022",
+    "value": 0.694
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 2.619
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 1.813
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 1.803
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 1.834
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 1.743
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 1.356
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 1.354
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 1.539
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 1.337
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.855
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.897
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 1.021
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 1.055
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 0.697
+   }
+  ],
+  "nonmember_m": [
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 1.503
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 1.507
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 1.504
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 1.506
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 1.513
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 1.517
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 1.518
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 1.521
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 1.523
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 1.526
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 1.528
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 1.531
+   }
+  ],
+  "borrowings_m": [
+   {
+    "quarter": "Q4 2022",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 0.0
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 0.0
+   }
+  ],
+  "members": [
+   {
+    "quarter": "Q4 2022",
+    "value": 1
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 93
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 195
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 271
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 306
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 350
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 402
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 453
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 500
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 553
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 611
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 698
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 828
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": 933
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": 1015
+   }
+  ]
+ },
+ "facts": {
+  "first_quarter": "Q4 2022",
+  "last_quarter": "Q2 2026",
+  "n_quarters": 15,
+  "texas_first": 0.0,
+  "texas_last": 509.19,
+  "delinquent_first_m": 0.0,
+  "delinquent_last_m": 0.187,
+  "allowance_first_m": 0.0,
+  "allowance_last_m": 0.233,
+  "coverage_first": 19.16,
+  "coverage_last": 124.33,
+  "delinquency_rate_first": 0.0,
+  "delinquency_rate_last": 12.47,
+  "nim_first": 1.13,
+  "nim_last": 3.69,
+  "cof_first": 0.35,
+  "cof_last": 1.19,
+  "yield_first": 1.13,
+  "yield_last": 4.99,
+  "checking_first": 0.13,
+  "checking_last": 7.33,
+  "outside_first": 73.14,
+  "outside_last": 57.04,
+  "nwr_first": 72.53,
+  "nwr_last": -11.66,
+  "net_worth_first_m": 1.039,
+  "net_worth_last_m": -0.28,
+  "assets_first_m": 1.432,
+  "assets_last_m": 2.404,
+  "loans_first_m": 0.0,
+  "loans_last_m": 1.5,
+  "shares_first_m": 0.0,
+  "shares_last_m": 2.684,
+  "cash_first_m": 0.694,
+  "cash_last_m": 0.697,
+  "nonmember_first_m": 0.0,
+  "nonmember_last_m": 1.531,
+  "borrowings_first_m": 0.0,
+  "borrowings_last_m": 0.0,
+  "members_first": 1,
+  "members_last": 1015,
+  "texas_peak": 509.19,
+  "texas_peak_quarter": "Q1 2026",
+  "outside_peak": 76.97,
+  "outside_peak_quarter": "Q2 2023",
+  "nwr_peak": 72.53,
+  "nwr_peak_quarter": "Q4 2022",
+  "assets_peak_m": 3.16,
+  "assets_peak_quarter": "Q4 2024",
+  "cash_peak_m": 2.619,
+  "cash_peak_quarter": "Q1 2023",
+  "texas_cross_100": "Q3 2025",
+  "texas_last_defined_quarter": "Q1 2026",
+  "worst_quarter": "Q2 2024",
+  "worst_net_income_m": -0.256,
+  "cum_net_income_m": -0.887,
+  "before_worst_quarter": "Q1 2024",
+  "expense_worst_m": 0.203,
+  "expense_before_m": 0.135,
+  "cash_before_m": 1.743,
+  "cash_worst_m": 1.356,
+  "cash_drop_m": 0.387,
+  "loans_before_m": 0.658,
+  "loans_worst_m": 0.809,
+  "assets_before_m": 2.988,
+  "assets_worst_m": 2.699,
+  "nwr_before": 19.13,
+  "nwr_worst": 11.71,
+  "net_worth_before_m": 0.572,
+  "net_worth_worst_m": 0.316,
+  "delinquency_rate_before": 7.18,
+  "texas_before": 8.74,
+  "outside_before": 0.0,
+  "nonmember_before_m": 0.0,
+  "members_before": 350,
+  "loss_quarters": 11,
+  "profit_quarters_before_worst": 2,
+  "closed": "2026-09-01",
+  "est_loss_m": null,
+  "ncua_assets_m": 2.4,
+  "acquirer": "CommunityAmerica Federal Credit Union",
+  "kind": "merger",
+  "tom_label": "community",
+  "year_opened": "2022",
+  "quarters_well": 10,
+  "nwr_first_below7": "Q2 2025",
+  "nwr_first_below2": "Q1 2026",
+  "nwr_min": -11.66,
+  "top_loan_label": "vehicle",
+  "top_loan_share": 56.5,
+  "indirect_share_before": 0.0,
+  "participation_share_before": 0.0,
+  "loans_mix_total_m": 0.658,
+  "fund_assets_m": 24400,
+  "fund_q3_losses_m": 106.9,
+  "fund_ytd_losses_m": 119,
+  "fund_ytd_failures": 8,
+  "fund_q3_net_income_m": 120,
+  "year_failures": 8,
+  "year_losses_m": 107.522,
+  "merger_count": 8,
+  "merger_cost_m": 7.478
+ },
+ "lenses": {
+  "fom": {
+   "tom_code": "00",
+   "tom_label": "community",
+   "low_income": true,
+   "mdi": true,
+   "year_opened": "2022"
+  },
+  "loan_mix_before": {
+   "total_m": 0.658,
+   "rows": [
+    {
+     "label": "Vehicle",
+     "m": 0.372,
+     "share": 56.5
+    },
+    {
+     "label": "Other unsecured",
+     "m": 0.258,
+     "share": 39.2
+    },
+    {
+     "label": "Everything else",
+     "m": 0.029,
+     "share": 4.3
+    }
+   ],
+   "indirect_share": 0.0,
+   "participation_share": 0.0,
+   "quarter": "Q1 2024"
+  },
+  "loan_mix_first": {
+   "total_m": 0.0,
+   "rows": [],
+   "indirect_share": null,
+   "participation_share": null,
+   "quarter": "Q4 2022"
+  },
+  "net_worth": [
+   {
+    "quarter": "Q4 2022",
+    "value": 72.53
+   },
+   {
+    "quarter": "Q1 2023",
+    "value": 31.03
+   },
+   {
+    "quarter": "Q2 2023",
+    "value": 27.59
+   },
+   {
+    "quarter": "Q3 2023",
+    "value": 25.96
+   },
+   {
+    "quarter": "Q4 2023",
+    "value": 22.37
+   },
+   {
+    "quarter": "Q1 2024",
+    "value": 19.13
+   },
+   {
+    "quarter": "Q2 2024",
+    "value": 11.71
+   },
+   {
+    "quarter": "Q3 2024",
+    "value": 8.93
+   },
+   {
+    "quarter": "Q4 2024",
+    "value": 15.09
+   },
+   {
+    "quarter": "Q1 2025",
+    "value": 9.07
+   },
+   {
+    "quarter": "Q2 2025",
+    "value": 4.41
+   },
+   {
+    "quarter": "Q3 2025",
+    "value": 3.5
+   },
+   {
+    "quarter": "Q4 2025",
+    "value": 3.73
+   },
+   {
+    "quarter": "Q1 2026",
+    "value": -7.29
+   },
+   {
+    "quarter": "Q2 2026",
+    "value": -11.66
+   }
+  ],
+  "fund": {
+   "as_of": "Q3 2026",
+   "total_assets_m": 24400,
+   "q3_losses_m": 106.9,
+   "q3_failures": 2,
+   "ytd_failures": 8,
+   "ytd_losses_m": 119,
+   "q3_net_income_m": 120,
+   "normal_operating_level": "1.33%",
+   "premium_floor": "1.20%",
+   "url": "https://ncua.gov/newsroom/press-release/2026/ncua-board-briefed-2027-2028-budget-share-insurance-fund-regulatory-updates-and-agency",
+   "url_equity": "https://ncua.gov/support-services/share-insurance-fund/equity-ratio-normal-operating-level/projecting-equity-ratio"
+  },
+  "mergers": [
+   {
+    "credit_union": "WeDevelopment Federal Credit Union",
+    "closed": "2026-09-01",
+    "acquirer": "CommunityAmerica Federal Credit Union",
+    "cost_m": null,
+    "source": "https://ncua.gov/newsroom/press-release/2026/wedevelopment-federal-credit-union-merges-communityamerica-federal-credit-union"
+   },
+   {
+    "credit_union": "Beverly Hills City Employees Federal Credit Union",
+    "closed": "2026-06-01",
+    "acquirer": "Nuvision Federal Credit Union",
+    "cost_m": null,
+    "source": "https://ncua.gov/newsroom/press-release/2026/beverly-hills-city-employees-federal-credit-union-merges-nuvision-federal-credit-union"
+   },
+   {
+    "credit_union": "Noteworthy Federal Credit Union",
+    "closed": "2026-04-21",
+    "acquirer": "Cardinal Credit Union",
+    "cost_m": 0.275,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf"
+   },
+   {
+    "credit_union": "North Bay Credit Union",
+    "closed": "2026-03-02",
+    "acquirer": "Alero Financial Credit Union",
+    "cost_m": 4.24,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Teamsters Local 92 Federal Credit Union",
+    "closed": "2025-12-29",
+    "acquirer": "Seven Seventeen Credit Union",
+    "cost_m": 0.787,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Team Financial Federal Credit Union",
+    "closed": "2025-12-23",
+    "acquirer": "Cy-Fair Federal Credit Union",
+    "cost_m": 0.699,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2026.pdf"
+   },
+   {
+    "credit_union": "Eastern Kentucky Federal Credit Union",
+    "closed": "2025-06-05",
+    "acquirer": "Commonwealth Federal Credit Union",
+    "cost_m": 1.472,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-september-2025.pdf"
+   },
+   {
+    "credit_union": "Total Community Action Federal Credit Union",
+    "closed": "2025-03-18",
+    "acquirer": "New Orleans Firemen's Federal Credit Union",
+    "cost_m": 0.00537985,
+    "source": "https://ncua.gov/files/oig/semiannual-report-congress-march-2025.pdf"
+   }
+  ]
+ },
+ "checks": [
+  {
+   "id": "quarters",
+   "status": "info",
+   "detail": "15 quarters of 5300 call reports."
+  },
+  {
+   "id": "net_worth_ratio",
+   "status": "info",
+   "detail": "Computed net worth ratio matches the ratio filed every quarter."
+  },
+  {
+   "id": "texas_gap",
+   "status": "warn",
+   "detail": "The CU Texas ratio is not shown for Q2 2026, when net worth plus loan loss reserves, less intangibles, was zero or negative; the ratio has no meaning there."
+  },
+  {
+   "id": "assets_two_sources",
+   "status": "info",
+   "detail": "Total assets: about $2 million in the NCUA announcement, $2.4 million in the Q2 2026 call report."
+  }
+ ],
+ "sources": [
+  {
+   "label": "NCUA 5300 call report data, Q4 2022 to Q2 2026",
+   "url": "https://ncua.gov/analysis/credit-union-corporate-call-report-data/quarterly-data"
+  },
+  {
+   "label": "NCUA announcement",
+   "url": "https://ncua.gov/newsroom/press-release/2026/wedevelopment-federal-credit-union-merges-communityamerica-federal-credit-union"
+  },
+  {
+   "label": "NCUA Office of Inspector General semiannual report",
+   "url": "https://ncua.gov/newsroom/press-release/2026/wedevelopment-federal-credit-union-conserved"
+  }
+ ]
+}
