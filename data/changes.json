@@ -1,0 +1,155 @@
+[
+  {
+    "date": "2026-12-19",
+    "time": "11:39 AM",
+    "type": "Design",
+    "text": "Added this Changes page and a link to it in the footer of every page. Every change to the site now gets a dated line here, including small ones like typography.",
+    "links": [
+      {
+        "label": "Changes",
+        "path": "changes/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "time": "1:00 AM",
+    "approx": true,
+    "type": "Process",
+    "text": "Started a weekday check of NCUA notices and inspector general reviews for new credit union failures. A report on a new failure is reviewed before it's published."
+  },
+  {
+    "date": "2026-12-18",
+    "time": "12:58 AM",
+    "type": "Launch",
+    "text": "The site went live with 15 reports: 8 on credit unions that failed in 2025 and 7 on ones that failed in 2026. The home page lists all 17 failures, 9 in 2025 and 8 in 2026. Soul Community FCU and African Diaspora FCU are listed without reports, because they filed too few call reports for the charts.",
+    "links": [
+      {
+        "label": "Home page",
+        "path": ""
+      },
+      {
+        "label": "2025",
+        "path": "2025/"
+      },
+      {
+        "label": "2026",
+        "path": "2026/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "time": "11:14 PM",
+    "draft": true,
+    "type": "Fix",
+    "text": "Fixed three problems on the share images. Small losses showed as \"$0.0M\" or \"$0.2M\" and now read as \"$5,380\" or \"$193K\". The \"7% well capitalized\" label got a dark box behind it, so the chart line no longer runs through it. The Beverly Hills City Employees card said its net worth ratio was \"up from 13%\" when it was still 13%; it now says \"about where it was 5 years earlier.\"",
+    "links": [
+      {
+        "label": "Total Community Action",
+        "path": "2025/total-community-action-federal-credit-union/"
+      },
+      {
+        "label": "Butler Heritage",
+        "path": "2025/butler-heritage-federal-credit-union/"
+      },
+      {
+        "label": "Beverly Hills City Employees",
+        "path": "2026/beverly-hills-city-employees-federal-credit-union/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "time": "10:38 PM",
+    "draft": true,
+    "type": "Wording",
+    "text": "Changed a Jackson Area heading from \"Funding got dearer, but the margin held\" to \"Funding costs rose, but the margin held,\" since \"dearer\" is British usage. Checked all 15 reports and the site pages for other British words and spellings and found none.",
+    "links": [
+      {
+        "label": "Jackson Area",
+        "path": "2026/jackson-area-federal-credit-union/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "time": "9:00 PM",
+    "approx": true,
+    "draft": true,
+    "type": "New reports",
+    "text": "Added reports on the other 14 credit unions, for 15 in all. Every report was checked by recomputing its figures from the call report data.",
+    "links": [
+      {
+        "label": "2025",
+        "path": "2025/"
+      },
+      {
+        "label": "2026",
+        "path": "2026/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "time": "9:00 PM",
+    "approx": true,
+    "draft": true,
+    "type": "Fix",
+    "text": "Fixed number formatting and wording found while building the reports. Zero dollars shows as $0, not $0,000. Amounts under $1 million show in thousands or dollars. \"A\" and \"an\" now match the figure that follows. A credit union with no non-member deposits or borrowings says so in words. A loss share under 0.01% reads as less than one hundredth of a percent. The 2025 reports compare each loss with the 2025 total for the failures on this site ($19.9 million estimated), not the NCUA's 2026 year-to-date figure."
+  },
+  {
+    "date": "2026-12-17",
+    "time": "8:52 PM",
+    "draft": true,
+    "type": "Method",
+    "text": "Switched every report to a Texas ratio built for credit unions: loans two or more months delinquent plus foreclosed and repossessed assets, divided by net worth plus the allowance for loan losses, minus goodwill and other intangible assets. It keeps the two-month delinquency measure credit unions report, not the 90-day one used for banks. Only four of the credit unions report any goodwill or intangibles, all under $100,000."
+  },
+  {
+    "date": "2026-12-17",
+    "time": "8:49 PM",
+    "draft": true,
+    "type": "Method",
+    "text": "Kept all six credit union measures in every report: net worth ratio over time, fraud flag, field of membership, cost to the Share Insurance Fund, forced mergers and their cost, and loan concentration."
+  },
+  {
+    "date": "2026-12-17",
+    "time": "7:21 PM",
+    "draft": true,
+    "type": "Data",
+    "text": "Added two 2026 failures the NCUA counts that the list was missing: Beverly Hills City Employees FCU and WeDevelopment FCU, both mergers the NCUA arranged after a conservatorship. The 2026 count went from 6 to 8, matching the NCUA. Neither merger's cost has been published. Also capitalized \"NCUA-arranged merger\" in the lists, and the mergers table now says \"Not yet published\" where there's no cost."
+  },
+  {
+    "date": "2026-12-17",
+    "time": "7:16 PM",
+    "draft": true,
+    "type": "Data",
+    "text": "Added six credit union measures to the Jackson Area report, each tagged by how well it's sourced. Also corrected People Trust Community's city to North Little Rock, set Total Community Action's loss to $5,380, and added each acquirer the inspector general confirmed.",
+    "links": [
+      {
+        "label": "Jackson Area",
+        "path": "2026/jackson-area-federal-credit-union/"
+      }
+    ],
+    "approx": true
+  },
+  {
+    "date": "2026-12-17",
+    "time": "6:50 PM",
+    "draft": true,
+    "type": "First draft",
+    "text": "First draft: the home page, the 2025 and 2026 pages, and a sample report on Jackson Area FCU. It uses the same six charts as the U.S. bank failures site, dark by default, with a Method and sources section on every page. A failure here is an NCUA liquidation or a merger the NCUA arranged; voluntary mergers are left out."
+  },
+  {
+    "date": "2026-12-19",
+    "time": "11:39 AM",
+    "type": "Wording",
+    "text": "Replaced leftover draft wording in the Jackson Area report. The measures section heading read \"Six credit union measures, drafted for you to choose from,\" with \"Each measure below is a candidate for every report\" under it. It now reads \"Credit union measures,\" with the same intro as the other 14 reports.",
+    "links": [
+      {
+        "label": "Jackson Area",
+        "path": "2026/jackson-area-federal-credit-union/"
+      }
+    ]
+  }
+]

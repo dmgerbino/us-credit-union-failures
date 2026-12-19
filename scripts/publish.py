@@ -16,7 +16,17 @@ Rebuild every page and the home and year indexes from what is in the repo:
   python3 scripts/publish.py build
 
 Re-render share cards (all, or one) and rebuild:
-  python3 scripts/publish.py og [--slug 2026/nano-banc]
+  python3 scripts/publish.py og --change "What changed and why" [--slug 2026/nano-banc]
+
+Log a change on the public Changes page (changes/index.html) and rebuild:
+  python3 scripts/publish.py log --type Typography --text "Made report headings slightly smaller." \
+      [--page 2026/nano-banc] [--date 2026-12-19 --time "9:15 PM"]
+
+Every change that reaches the site gets a dated line in data/changes.json, however
+small (typography, wording, a fixed number, a new source). "add" logs new and
+updated reports by itself; "og" needs --change; anything else needs "log" before
+it is committed. "build" warns when the working tree has changes and the log has
+no new line. Write each line in plain American English for a reader, not a developer.
 
 data/failures.json is the list of every U.S. failure (with or without a report).
 It sets the home card's count, so add each new closing there first, even before
@@ -34,6 +44,11 @@ SITE_DESC = "Every U.S. credit union the NCUA liquidated or merged away with Sha
 AUTHOR = "David Gerbino"
 AUTHOR_URL = "https://dmgerbino.com"
 CARDS = os.path.join(ROOT, "data", "cards.json")
+CHANGES = os.path.join(ROOT, "data", "changes.json")
+REPO_URL = "https://github.com/dmgerbino/us-credit-union-failures"
+TZ = "America/New_York"
+CHANGE_TYPES = ("Launch", "First draft", "New report", "New reports", "Report update", "Data", "Method", "Wording",
+                "Design", "Typography", "Fix", "Share images", "Process")
 OG_MARK = ("<!-- pub:og -->", "<!-- /pub:og -->")
 METHOD_TEMPLATE = os.path.join(ROOT, "templates", "method-and-sources.html")
 METHOD_MARK = ("<!-- pub:method -->", "<!-- /pub:method -->")
@@ -185,6 +200,8 @@ PUB_CSS = """<style>
 .pub-pre{max-width:760px;margin:8px auto 0;padding:0 16px;font:.875rem/1.5 var(--sans,system-ui,sans-serif);color:var(--color-warning,#7A4F00)}
 .pub-pre span{display:block;background:var(--color-warning-lt,#FFF4DC);border:1px solid var(--color-border,#E2DFD8);border-radius:8px;padding:8px 16px}
 .pub-dl{font-size:.875rem}
+.pub-chg{font-size:.875rem;margin:var(--space-md,24px) 0 0}
+.pub-chg a{display:inline-block;padding:10px 0;color:var(--color-secondary,#2C4A6E)}
 </style>"""
 
 
@@ -209,6 +226,9 @@ def build_page(slug, row):
     k = src.find(METHOD_MARK[0])
     if k >= 0:
         src = src[:k] + dl + "\n" + src[k:]
+    chg = f'<p class="pub-chg"><a href="{depth}changes/">Changes to this site</a></p>'
+    k = src.rfind("</footer>")
+    src = (src[:k] + chg + "\n" + src[k:]) if k >= 0 else src.replace("</body>", chg + "\n</body>")
     open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(src)
 
 
@@ -258,6 +278,16 @@ a.it .nm{color:var(--accent);text-decoration:underline;text-underline-offset:2px
 .none{color:var(--muted);font-size:.875rem}
 footer{margin-top:2.5rem;color:var(--muted);font-size:.875rem}
 footer a{color:var(--accent)}
+footer .chg{display:inline-block;margin-top:8px;padding:10px 0}
+.cg-day{margin:2rem 0 .5rem}
+.cg-day h2{margin:0}
+.cg-note{color:var(--muted);font-size:.875rem;margin:.25rem 0 0;max-width:60ch}
+.cg .it{gap:6px}
+.cg-top{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;font-size:.875rem;color:var(--muted)}
+.cg-type{font-weight:650;color:var(--fg);border:1px solid var(--rule);border-radius:999px;padding:1px 10px}
+.cg-txt{line-height:1.5;max-width:65ch}
+.cg-links{font-size:.875rem;display:flex;flex-wrap:wrap;gap:4px 16px}
+.cg-links a{color:var(--accent);display:inline-block;padding:4px 0}
 .def{font-size:.875rem;color:var(--muted);max-width:60ch;margin:0 0 1rem}
 .sb{margin:1rem 0 .5rem;display:flex;flex-direction:column;gap:8px}
 .sb-key{display:flex;gap:16px;font-size:.875rem;color:var(--muted)}
@@ -322,7 +352,7 @@ def stacked_bars(fails, years):
             '<span><i class="sb-m"></i>NCUA-arranged merger</span></div>' + "".join(rows) + '</section>')
 
 
-def page(title, desc, url, image, body, stamp, kind="website"):
+def page(title, desc, url, image, body, stamp, kind="website", prefix=""):
     ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": title,
           "description": desc, "url": url, "image": image.split("?")[0],
           "datePublished": stamp, "dateModified": stamp,
@@ -340,7 +370,7 @@ def page(title, desc, url, image, body, stamp, kind="website"):
 <div class="top"><span id="theme-label" aria-live="polite">Dark mode</span>
 <label class="toggle" for="theme-toggle"><input type="checkbox" id="theme-toggle" role="switch" aria-label="Dark mode" aria-checked="true" checked><span class="toggle-track"></span></label></div>
 {body}
-<footer>By <a href="https://dmgerbino.com">dmgerbino.com</a>. Failure list from the NCUA and its inspector general; reports built from 5300 call report data. Not investment advice.</footer>
+<footer>By <a href="https://dmgerbino.com">dmgerbino.com</a>. Failure list from the NCUA and its inspector general; reports built from 5300 call report data. Not investment advice.<br><a class="chg" href="{prefix}changes/">Changes to this site</a></footer>
 </main>
 <script>(function(){{var r=document.documentElement,t=document.getElementById("theme-toggle"),l=document.getElementById("theme-label");
 function a(d){{r.setAttribute("data-theme",d?"dark":"light");t.checked=d;t.setAttribute("aria-checked",String(d));l.textContent=d?"Dark mode":"Light mode"}}
@@ -391,8 +421,101 @@ def build_index(rows):
         d = f"All {len(yf)} U.S. credit union failures in {y}, with reports charting the data behind each."
         body = (f'<nav class="yr"><a href="../">← All years</a></nav><h1>{t}</h1>'
                 + year_section(y, yf, rows, "../", heading_link=False))
-        open(os.path.join(ROOT, y, "index.html"), "w", encoding="utf-8").write(page(t, d, f"{SITE_URL}{y}/", image, body, stamp))
+        open(os.path.join(ROOT, y, "index.html"), "w", encoding="utf-8").write(page(t, d, f"{SITE_URL}{y}/", image, body, stamp, prefix="../"))
+    build_changes(image, stamp)
     open(os.path.join(ROOT, ".nojekyll"), "w").close()
+
+
+# ------------------------------------------------------------- changes log
+def load_changes():
+    return load(CHANGES)
+
+
+def change_key(e):
+    """Sort key: date, then clock time (12-hour, Eastern), newest first when reversed."""
+    from datetime import datetime
+    t = e.get("time") or "11:59 PM"
+    return (e["date"], datetime.strptime(t, "%I:%M %p").time())
+
+
+def build_changes(image, stamp):
+    """changes/index.html: every change to the site, grouped by day, newest first."""
+    entries = sorted(load_changes(), key=change_key, reverse=True)
+    days, out = [], []
+    for e in entries:
+        if not days or days[-1][0] != e["date"]:
+            days.append((e["date"], []))
+        days[-1][1].append(e)
+    for day, es in days:
+        draft_only = all(x.get("draft") for x in es)
+        note = ('<p class="cg-note">Made in the private draft, before the site went public.</p>'
+                if draft_only else "")
+        items = []
+        for e in es:
+            when = ("about " if e.get("approx") else "") + e["time"] if e.get("time") else ""
+            links = "".join(f'<a href="../{html.escape(l["path"])}">{html.escape(l["label"])}</a>'
+                            for l in e.get("links", []))
+            items.append(f'<li><div class="it"><div class="cg-top"><span class="cg-type">{html.escape(e["type"])}</span>'
+                         + (f'<span>{when}</span>' if when else "") + '</div>'
+                         f'<span class="cg-txt">{html.escape(e["text"])}</span>'
+                         + (f'<span class="cg-links">{links}</span>' if links else "") + '</div></li>')
+        out.append(f'<section class="cg" aria-labelledby="d{day}"><div class="cg-day"><h2 id="d{day}">{fmt_date(day)}</h2>{note}</div>'
+                   f'<ul>{"".join(items)}</ul></section>')
+    t = f"Changes to {SITE_TITLE}"
+    d = "Every change to this site, newest first, including small ones like typography."
+    body = (f'<nav class="yr"><a href="../">← All years</a></nav><h1>Changes</h1>'
+            f'<p class="sub">Every change to this site, newest first, including small ones like typography. '
+            f'Times are Eastern, taken from when each change was made or reported in the work log; '
+            f'"about" marks a time that isn\'t recorded exactly.</p>' + "".join(out)
+            + f'<p class="cg-note" style="margin-top:2rem">Every file change is also in the '
+              f'<a href="{REPO_URL}/commits/main">site\'s history on GitHub</a>.</p>')
+    os.makedirs(os.path.join(ROOT, "changes"), exist_ok=True)
+    open(os.path.join(ROOT, "changes", "index.html"), "w", encoding="utf-8").write(
+        page(t, d, f"{SITE_URL}changes/", image, body, stamp, prefix="../"))
+
+
+def log_change(text, kind, pages=(), when=None, approx=False):
+    """Append one dated line to data/changes.json (Eastern time, now unless given)."""
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    if kind not in CHANGE_TYPES:
+        sys.exit(f"--type must be one of: {', '.join(CHANGE_TYPES)}")
+    now = datetime.now(ZoneInfo(TZ))
+    day, clock = when if when else (now.date().isoformat(), now.strftime("%-I:%M %p"))
+    rows = [r for r in load_rows_for_links()]
+    links = []
+    for p in pages:
+        p = p.strip("/")
+        r = next((x for x in rows if x["slug"] == p), None)
+        label = r["credit_union"].replace(" Federal Credit Union", "").replace(" Credit Union", "") if r else p
+        links.append({"label": label, "path": p + "/" if p else ""})
+    e = {"date": day, "time": clock, "type": kind, "text": " ".join(text.split())}
+    if approx:
+        e["approx"] = True
+    if links:
+        e["links"] = links
+    entries = load_changes() + [e]
+    with open(CHANGES, "w", encoding="utf-8") as f:
+        json.dump(entries, f, indent=2, ensure_ascii=False)
+        f.write("\n")
+    print(f"Logged: {day} {clock} [{kind}] {e['text']}")
+
+
+def load_rows_for_links():
+    return load()
+
+
+def check_logged():
+    """Warn when files changed since the last commit but data/changes.json did not."""
+    import subprocess
+    try:
+        out = subprocess.run(["git", "-C", ROOT, "status", "--porcelain"], capture_output=True, text=True, check=True).stdout
+    except Exception:
+        return
+    changed = [l[3:] for l in out.splitlines() if l.strip()]
+    if changed and not any(c.endswith("data/changes.json") for c in changed):
+        print("Reminder: files changed but data/changes.json has no new line. "
+              "Log it with: python3 scripts/publish.py log --type <type> --text \"...\"")
 
 
 def check_sizes():
@@ -488,11 +611,19 @@ def cmd_add(a):
             row["updated"] = today
     rows = [r for r in rows if r["slug"] != slug] + [row]
     save(rows)
+    if a.change:
+        log_change(a.change, "Report update" if old else "New report", [slug])
+    elif old:
+        log_change(f"Updated the report on {bank['name']}.", "Report update", [slug])
+    else:
+        log_change(f"Added a report on {bank['name']}, {KIND[fail['kind']].replace('Liquidated', 'liquidated')} "
+                   f"{fmt_date(fail['closed'])}.", "New report", [slug])
     render_cards(rows, slugs=[slug])
     cmd_build(None)
 
 
 def cmd_og(a):
+    log_change(a.change, "Share images", a.slug)
     rows = load()
     render_cards(rows, slugs=a.slug, force=not a.slug)
     cmd_build(None)
@@ -504,7 +635,16 @@ def cmd_build(_):
         build_page(r["slug"], r)
     build_index(rows)
     check_sizes()
-    print(f"Built {len(rows)} report page(s), the home page and the year pages")
+    print(f"Built {len(rows)} report page(s), the home page, the year pages and the Changes page")
+    check_logged()
+
+
+def cmd_log(a):
+    when = (a.date, a.time) if a.date and a.time else None
+    if bool(a.date) != bool(a.time):
+        sys.exit("Give --date and --time together, or neither")
+    log_change(a.text, a.type, a.page, when, a.approx)
+    cmd_build(None)
 
 
 if __name__ == "__main__":
@@ -514,10 +654,20 @@ if __name__ == "__main__":
     p.add_argument("--slug", required=True)
     p.add_argument("--dir", required=True)
     p.add_argument("--preliminary", action="store_true")
+    p.add_argument("--change", help="Line for the Changes page (default: Added/Updated the report on ...)")
     p.set_defaults(fn=cmd_add)
     sp.add_parser("build").set_defaults(fn=cmd_build)
     o = sp.add_parser("og")
     o.add_argument("--slug", action="append", default=[])
+    o.add_argument("--change", required=True, help="Line for the Changes page: what changed on the cards and why")
     o.set_defaults(fn=cmd_og)
+    g = sp.add_parser("log", help="Add a dated line to the public Changes page and rebuild")
+    g.add_argument("--text", required=True)
+    g.add_argument("--type", required=True, help=", ".join(CHANGE_TYPES))
+    g.add_argument("--page", action="append", default=[], help="Page it touched, e.g. 2026/nano-banc (repeatable)")
+    g.add_argument("--date", help="YYYY-MM-DD, Eastern (default today)")
+    g.add_argument("--time", help='e.g. "9:15 PM", Eastern (default now)')
+    g.add_argument("--approx", action="store_true", help="The time is approximate")
+    g.set_defaults(fn=cmd_log)
     a = ap.parse_args()
     a.fn(a)
