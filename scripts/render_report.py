@@ -134,7 +134,8 @@ def chart_meta(d):
     }
     readout = {
         "texas": f"Tap or hover a chart for any quarter. {F['n_quarters']} quarters of call reports, {F['first_quarter']} to {F['last_quarter']}.",
-        "credit": f"Reserves covered {p1(F['coverage_last'])} of delinquent loans in {F['last_quarter']}.",
+        "credit": (f"Reserves covered {p1(F['coverage_last'])} of delinquent loans in {F['last_quarter']}."
+                   if F.get("coverage_last") is not None else f"No loans were delinquent in {F['last_quarter']}."),
         "margin": f"Assets yielded {p1(F['yield_last'])} in {F['last_quarter']}.",
         "funding": f"Outside money peaked at {p1(F['outside_peak'])} of funding in {F['outside_peak_quarter']}.",
         "income": f"Cumulative net income, {F['first_quarter']} to {F['last_quarter']}: {u(F['cum_net_income_m'])}.",

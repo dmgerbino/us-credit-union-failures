@@ -175,5 +175,17 @@
         "path": "2026/african-diaspora-federal-credit-union/"
       }
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "time": "5:51 PM",
+    "type": "Fix",
+    "text": "Fixed the African Diaspora report's dollar charts, whose axes read $0.0M on every line because the credit union was so small. Charts for credit unions whose dollar figures stay under $1 million now label them in thousands, such as $35K. Also removed a label that overlapped the income chart, and the reserves note now says no loans were delinquent instead of n/a.",
+    "links": [
+      {
+        "label": "African Diaspora",
+        "path": "2026/african-diaspora-federal-credit-union/"
+      }
+    ]
   }
 ]

@@ -40,14 +40,6 @@
       "dx": 16,
       "dy": -16,
       "anchor": "start"
-    },
-    {
-      "chart": "income",
-      "quarter": "Q2 2026",
-      "text": "First expenses booked",
-      "dx": -16,
-      "dy": 8,
-      "anchor": "end"
     }
   ],
   "timeline_h2": "How regulators responded",
