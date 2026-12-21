@@ -187,5 +187,53 @@
         "path": "2026/african-diaspora-federal-credit-union/"
       }
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "time": "6:02 PM",
+    "type": "Fix",
+    "text": "Relabeled the dollar charts in 10 reports on smaller credit unions in thousands, such as $40K, where the axes and labels read $0.0M or $0.1M. Only the chart labels changed; every figure and all the text stay the same. These are the reports whose delinquent loans, reserves and quarterly net income all stay under $1 million, the same fix made to African Diaspora earlier today.",
+    "links": [
+      {
+        "label": "Butler Heritage",
+        "path": "2025/butler-heritage-federal-credit-union/"
+      },
+      {
+        "label": "Eastern Kentucky",
+        "path": "2025/eastern-kentucky-federal-credit-union/"
+      },
+      {
+        "label": "Members First of Maryland",
+        "path": "2025/members-first-of-maryland-federal-credit-union/"
+      },
+      {
+        "label": "Teamsters Local 92",
+        "path": "2025/teamsters-local-92-federal-credit-union/"
+      },
+      {
+        "label": "Total Community Action",
+        "path": "2025/total-community-action-federal-credit-union/"
+      },
+      {
+        "label": "Unilever",
+        "path": "2025/unilever-federal-credit-union/"
+      },
+      {
+        "label": "Beverly Hills City Employees",
+        "path": "2026/beverly-hills-city-employees-federal-credit-union/"
+      },
+      {
+        "label": "Noteworthy",
+        "path": "2026/noteworthy-federal-credit-union/"
+      },
+      {
+        "label": "People Trust Community",
+        "path": "2026/people-trust-community-federal-credit-union/"
+      },
+      {
+        "label": "WeDevelopment",
+        "path": "2026/wedevelopment-federal-credit-union/"
+      }
+    ]
   }
 ]

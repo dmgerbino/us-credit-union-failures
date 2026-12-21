@@ -198,9 +198,15 @@ footer li + li { margin-top: var(--space-xs); }
 
   var fmtPct = function(d){ return function(v){ return v == null ? 'n/a' : v.toFixed(d) + '%'; }; };
   var pct0 = fmtPct(0), pct1 = fmtPct(1), pct2 = fmtPct(2);
+  // Under $1 million (very small credit unions) money shows in thousands, e.g. $35K, so axes don't read $0.0M.
+  function usdK(a, s){ return a === 0 ? '$0' : s + (a * 1000).toFixed(0) + 'K'; }
   function usd(v){ if (v == null) return 'n/a'; var a = Math.abs(v), s = v < 0 ? '−$' : '$';
+    if (a < 1 && (SMALL || a === 0)) return usdK(a, s);
     return a >= 1000 ? s + (a/1000).toFixed(2) + 'B' : a >= 100 ? s + a.toFixed(0) + 'M' : s + a.toFixed(1) + 'M'; }
-  function usd0(v){ var a = Math.abs(v), s = v < 0 ? "−$" : "$"; return a >= 1000 ? s + (a/1000).toFixed(1) + "B" : a < 10 && a > 0 ? s + a.toFixed(1) + "M" : s + a.toFixed(0) + "M"; }
+  function usd0(v){ var a = Math.abs(v), s = v < 0 ? "−$" : "$"; if (a < 1 && (SMALL || a === 0)) return usdK(a, s); return a >= 1000 ? s + (a/1000).toFixed(1) + "B" : a < 10 && a > 0 ? s + a.toFixed(1) + "M" : s + a.toFixed(0) + "M"; }
+  // A credit union whose dollar series all stay under $1 million gets thousands on its axes.
+  var SMALL = ['delinquent_m', 'allowance_m', 'net_income_m'].every(function(k){
+    return (R.series[k] || []).every(function(v){ return v == null || Math.abs(v) < 1; }); });
   var FMT = { pct0: pct0, pct1: pct1, pct2: pct2, usd: usd, usd0: usd0 };
   function narrow(){ return window.innerWidth < 520; }
 
