@@ -1,0 +1,213 @@
+{
+  "title": "How African Diaspora Federal Credit Union failed",
+  "headline": "African Diaspora Federal Credit Union failed less than eight months after it opened: its sponsor paid {ext.sponsor_paid} of the {ext.sponsor_pledged} it pledged, and its net worth ratio fell from {nwr_first:pct0} to {nwr_last:pct1}.",
+  "dek": "The NCUA liquidated African Diaspora Federal Credit Union of Saint Ann, Missouri on {closed:date}, less than eight months after it opened its doors, and no other credit union took it over. The NCUA's inspector general puts the loss to the Share Insurance Fund at {est_loss_m:usdd}, or {loss_pct_of_assets:pct0} of its last reported assets. This is a shorter report than the others here: the credit union was chartered in {year_opened} and filed only {n_quarters:int} quarters of call reports after its first.",
+  "sections": {
+    "texas": {
+      "p": "This is a failure the CU Texas ratio could not see. The credit union had no delinquent loans, so the ratio stayed at {texas_last:pct0} through {texas_last_defined_quarter}. By {last_quarter}, net worth plus reserves had fallen below zero, so the ratio has no meaning there. It ran out of capital, not out of good loans."
+    },
+    "credit": {
+      "h2": "It barely lent, and no loans went bad",
+      "p": "It reported no loans at all until {last_quarter}, when it had about {loans_last_m:usdk} on the books and none delinquent. It set aside about {allowance_last_m:usdk} in reserves against them. When it applied for its charter, regional managers flagged that its draft agreement with the NCUA did not require credit reports to set loan limits, but bad loans were not what sank it."
+    },
+    "margin": {
+      "h2": "With almost nothing lent, it earned almost nothing",
+      "p": "Most of its assets sat in cash: about {cash_last_m:usdk} of its {assets_last_exact_m:usdd} in {last_quarter}. Its net interest margin went from {nim_first:pct2} to {nim_last:pct2}, and its assets yielded {yield_last:pct2} only in {last_quarter}, its first quarter with loans. On a balance sheet this small, the margin could not cover the cost of running a credit union."
+    },
+    "funding": {
+      "h2": "Non-members supplied {outside_last:pct0} of its funding",
+      "p": "Members' shares grew to {shares_last_m:usdk} by {last_quarter}, but about {nonmember_last_m:usdk} of that came from non-member deposits, which low-income credit unions may accept. Outside money was {outside_first:pct1} of funding in Q4 2025, its first quarter with deposits, and {outside_last:pct1} at the end. Membership peaked at {members_peak:int} in {before_worst_quarter} and was {members_last:int} in its last call report. The call reports do not say who the non-member depositors were."
+    },
+    "income": {
+      "h2": "Expenses showed up all at once in {worst_quarter}",
+      "p": "It reported no operating expenses until {worst_quarter}, when it booked about {expense_worst_m:usdk} for the year so far and lost about {worst_net_income_m:usdkabs} that quarter. The inspector general says it had high operating costs and little revenue, partly because its sponsor never provided the free office space it pledged. The NCUA's first exam found material problems with its accounting and record keeping."
+    },
+    "capital": {
+      "h2": "The net worth ratio fell from {nwr_first:pct0} to {nwr_last:pct1}",
+      "p": "Its net worth went from {nw_drop_before_m:usdd} in {nw_drop_prev_quarter} to {nw_drop_after_m:usdd} in {nw_drop_quarter}, even though it reported a profit of {nw_drop_net_income_m:usdd} that quarter. The call reports do not say why. The inspector general says its sponsor paid only {ext.sponsor_paid} of the {ext.sponsor_pledged} it pledged as start-up capital, and lists accounting adjustments among the reasons net worth shrank. It fell below the 7% well capitalized line in {nwr_first_below7} and below zero in {last_quarter}."
+    },
+    "resolution": {
+      "h2": "The fund lost {est_loss_m:usdd}, about {loss_pct_of_assets:pct0} of its assets",
+      "p": "The NCUA liquidated the credit union on {closed:date}, finding it insolvent with no reasonable way to raise new capital, and no other credit union took it over. Members' insured deposits were covered by the Share Insurance Fund. The inspector general estimates the fund's loss at {est_loss_m:usdd} and found no unusual circumstances that would call for an in-depth review."
+    }
+  },
+  "annotations": [
+    {
+      "chart": "capital",
+      "series": "net_worth_ratio",
+      "quarter": "Q4 2025",
+      "text": "Net worth fell to {nw_drop_after_m:usdd}",
+      "dx": 16,
+      "dy": -16,
+      "anchor": "start"
+    },
+    {
+      "chart": "income",
+      "quarter": "Q2 2026",
+      "text": "First expenses booked",
+      "dx": -16,
+      "dy": 8,
+      "anchor": "end"
+    }
+  ],
+  "timeline_h2": "How regulators responded",
+  "timeline": [
+    {
+      "date": "2025-05",
+      "text": "The NCUA charters the credit union and signs a Letter of Understanding and Agreement with it, a list of problems to fix and steps to take, for two years. Regional managers had held off on approving the charter over unrealistic budget assumptions in its business plan and weaknesses in the draft agreement.",
+      "url": "https://ncua.gov/files/audit-reports/oig-26-12-limited-review-african-diaspora-fcu.pdf"
+    },
+    {
+      "date": "2025-12-15",
+      "text": "The credit union opens its doors.",
+      "url": "https://ncua.gov/files/audit-reports/oig-26-12-limited-review-african-diaspora-fcu.pdf"
+    },
+    {
+      "date": "2025-12-31",
+      "text": "Effective date of the NCUA's first on-site exam. The examiner finds material problems with accounting and record keeping, net worth and policies, and designates the credit union as in troubled condition. Concerns about falling net worth continue in formal findings, letters from the regional director and the last exam.",
+      "url": "https://ncua.gov/files/audit-reports/oig-26-12-limited-review-african-diaspora-fcu.pdf"
+    },
+    {
+      "date": "2026-08-06",
+      "text": "The NCUA liquidates the credit union, finding it insolvent and in violation of the Federal Credit Union Act and NCUA rules, including operating in an unsafe and unsound manner.",
+      "url": "https://ncua.gov/newsroom/press-release/2026/african-diaspora-federal-credit-union-closes"
+    },
+    {
+      "date": "2026-12-10",
+      "text": "The inspector general's limited review puts the fund's loss at {est_loss_m:usdd} and blames too little capital and failure to follow the agreement signed at chartering.",
+      "url": "https://ncua.gov/files/audit-reports/oig-26-12-limited-review-african-diaspora-fcu.pdf"
+    }
+  ],
+  "notes": [
+    "The inspector general's review gives August 3, 2026 as the liquidation date in one place and August 6, 2026 in another. The NCUA's announcement says August 6, which is the date used here.",
+    "Net income for {before_worst_quarter} was a loss of less than a thousand dollars, which shows as zero in the income chart."
+  ],
+  "external": {
+    "sponsor_paid": {
+      "value": "$10,000",
+      "label": "Start-up capital the sponsor paid, NCUA inspector general limited review OIG-26-12",
+      "url": "https://ncua.gov/files/audit-reports/oig-26-12-limited-review-african-diaspora-fcu.pdf"
+    },
+    "sponsor_pledged": {
+      "value": "$100,000",
+      "label": "Start-up capital the sponsor pledged, NCUA inspector general limited review OIG-26-12",
+      "url": "https://ncua.gov/files/audit-reports/oig-26-12-limited-review-african-diaspora-fcu.pdf"
+    },
+    "premium_floor": {
+      "value": "1.20%",
+      "label": "Equity ratio below which the NCUA must charge a premium or adopt a restoration plan",
+      "url": "https://ncua.gov/support-services/share-insurance-fund/equity-ratio-normal-operating-level/projecting-equity-ratio"
+    },
+    "new_cu_rules": {
+      "value": "new credit union",
+      "label": "NCUA prompt corrective action FAQs, capital classifications for new credit unions",
+      "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/net-worth-ratio-plan-and-prompt-corrective-action-resources/prompt-corrective-action-faqs"
+    }
+  },
+  "lenses_h2": "Credit union measures",
+  "lenses_intro": "Six measures that matter for credit unions in particular. The tag on each says how well sourced it is here.",
+  "lenses": [
+    {
+      "key": "nwr",
+      "widget": "nwr",
+      "trust": "Call report, checked against the filed ratio",
+      "h3": "Net worth ratio over time",
+      "p": "Credit unions build capital only from retained earnings, so the net worth ratio is their core health measure. African Diaspora was well capitalized, at 7% or more, in {quarters_well:int} of {n_quarters:int} quarters, first fell below 7% in {nwr_first_below7}, and bottomed at {nwr_min:pct1} in {last_quarter}. As a {ext.new_cu_rules}, under ten years old and small, it fell under the NCUA's separate capital bands for new credit unions: at {nwr_before:pct1} in {before_worst_quarter} it was moderately capitalized, and below zero it was uncapitalized, the lowest band. The strip below uses the standard bands shown on every report here.",
+      "sources": [
+        {
+          "label": "NCUA 5300 call reports",
+          "url": "https://ncua.gov/analysis/credit-union-corporate-call-report-data/quarterly-data"
+        },
+        {
+          "label": "NCUA prompt corrective action bands, including new credit unions",
+          "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/net-worth-ratio-plan-and-prompt-corrective-action-resources/prompt-corrective-action-faqs"
+        }
+      ]
+    },
+    {
+      "key": "fraud",
+      "widget": null,
+      "trust": "Inspector general review; none named",
+      "h3": "Fraud or insider misconduct: none named",
+      "p": "Neither the NCUA nor its inspector general names fraud or insider misconduct at African Diaspora. The inspector general's limited review puts the loss down to too little capital and failure to follow the agreement signed at chartering, and found no unusual circumstances that would call for an in-depth review. We checked their published text, not court records or news reports.",
+      "sources": [
+        {
+          "label": "NCUA inspector general limited review",
+          "url": "https://ncua.gov/files/audit-reports/oig-26-12-limited-review-african-diaspora-fcu.pdf"
+        },
+        {
+          "label": "NCUA announcement",
+          "url": "https://ncua.gov/newsroom/press-release/2026/african-diaspora-federal-credit-union-closes"
+        }
+      ]
+    },
+    {
+      "key": "fom",
+      "widget": "fom",
+      "trust": "Call report codes and NCUA text",
+      "h3": "Field of membership: one sponsor's members",
+      "p": "The call report lists African Diaspora's membership type as {tom_label}. It was chartered in {year_opened}, with a low-income designation and minority depository institution status. The NCUA says it served members of the African Diaspora Council, Inc., its sponsor. It leaned heavily on that sponsor, and the inspector general says the sponsor delivered neither most of the start-up capital nor the free office space it pledged.",
+      "sources": [
+        {
+          "label": "NCUA 5300 call reports",
+          "url": "https://ncua.gov/analysis/credit-union-corporate-call-report-data/quarterly-data"
+        },
+        {
+          "label": "NCUA announcement",
+          "url": "https://ncua.gov/newsroom/press-release/2026/african-diaspora-federal-credit-union-closes"
+        },
+        {
+          "label": "NCUA inspector general limited review",
+          "url": "https://ncua.gov/files/audit-reports/oig-26-12-limited-review-african-diaspora-fcu.pdf"
+        }
+      ]
+    },
+    {
+      "key": "fund",
+      "widget": "fund",
+      "trust": "Inspector general limited review; NCUA briefing",
+      "h3": "Cost to the credit unions' own insurance fund",
+      "p": "Losses come out of the National Credit Union Share Insurance Fund, which insured credit unions fund themselves. The inspector general estimates this failure cost it {est_loss_m:usdd}, a tiny share of the fund but more than a quarter of the credit union's own assets. The NCUA says {fund_ytd_failures:int} failures in 2026 so far cost the fund {fund_ytd_losses_m:usd}. If the fund's equity ratio falls below {ext.premium_floor}, the NCUA must charge every insured credit union a premium or adopt a restoration plan.",
+      "sources": [
+        {
+          "label": "NCUA inspector general limited review",
+          "url": "https://ncua.gov/files/audit-reports/oig-26-12-limited-review-african-diaspora-fcu.pdf"
+        },
+        {
+          "label": "NCUA Board briefing, Dec 17, 2026",
+          "url": "https://ncua.gov/newsroom/press-release/2026/ncua-board-briefed-2027-2028-budget-share-insurance-fund-regulatory-updates-and-agency"
+        },
+        {
+          "label": "NCUA, projecting the equity ratio",
+          "url": "https://ncua.gov/support-services/share-insurance-fund/equity-ratio-normal-operating-level/projecting-equity-ratio"
+        }
+      ]
+    },
+    {
+      "key": "mergers",
+      "widget": "mergers",
+      "trust": "Inspector general estimates; one source each",
+      "h3": "Forced mergers and what the NCUA paid",
+      "p": "African Diaspora was not one of them: no credit union took it over, so the NCUA closed it. Forced mergers are easy to miss because the credit union simply disappears into another. The NCUA and its inspector general list {merger_count:int} in 2025 and 2026, and the ones with a published cost come to {merger_cost_m:usd}.",
+      "sources": [
+        {
+          "label": "NCUA inspector general semiannual reports",
+          "url": "https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf"
+        }
+      ]
+    },
+    {
+      "key": "loans",
+      "widget": "loans",
+      "trust": "Call report",
+      "h3": "Loan concentration: almost no loans",
+      "p": "It had no loans on the books in {before_worst_quarter}, and about {loans_last_m:usdk} in {last_quarter}, its last call report. With so little lent, there was no loan concentration to speak of. Its risk was on the other side of the balance sheet: thin capital and costs it could not cover.",
+      "sources": [
+        {
+          "label": "NCUA 5300 call reports",
+          "url": "https://ncua.gov/analysis/credit-union-corporate-call-report-data/quarterly-data"
+        }
+      ]
+    }
+  ]
+}

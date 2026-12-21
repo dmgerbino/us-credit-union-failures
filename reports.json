@@ -194,5 +194,18 @@
     "headline": "WeDevelopment Federal Credit Union's CU Texas ratio passed the 100% warning line in Q3 2025, and its net worth ratio fell to -11.7% before the NCUA merged it away.",
     "added": "2026-12-18",
     "published_at": "2026-12-17T20:58:50-05:00"
+  },
+  {
+    "slug": "2026/african-diaspora-federal-credit-union",
+    "year": 2026,
+    "credit_union": "African Diaspora Federal Credit Union",
+    "city": "Saint Ann",
+    "state": "MO",
+    "closed": "2026-08-06",
+    "acquirer": null,
+    "kind": "closure",
+    "headline": "African Diaspora Federal Credit Union failed less than eight months after it opened: its sponsor paid $10,000 of the $100,000 it pledged, and its net worth ratio fell from 100% to -2.3%.",
+    "added": "2026-12-21",
+    "published_at": "2026-12-21T17:45:11-05:00"
   }
 ]

@@ -91,7 +91,18 @@ def run_checks(qs, fail, name_seen):
     checks = []
     add = lambda cid, status, detail: checks.append({"id": cid, "status": status, "detail": detail})
     n = len(qs)
-    add("quarters", "fail" if n < 8 else "info", f"{n} quarters of 5300 call reports.")
+    opened = (qs[-1]["raw"].get("year_opened") or "").strip()
+    # A credit union chartered inside the window has had no more quarters to file. With 4 or
+    # more charted quarters it gets a shorter report, with a data note saying why.
+    young = opened.isdigit() and int(opened) >= int(qs[0]["prev_period"][:4])
+    if n >= 8:
+        add("quarters", "info", f"{n} quarters of 5300 call reports.")
+    elif young and n >= 4:
+        add("quarters", "warn", f"This is a shorter report: the credit union was chartered in {opened}, so it filed only "
+            f"{n} quarters of call reports after its first, {qs[0]['quarter']} to {qs[-1]['quarter']}, not the five years "
+            "charted for older credit unions.")
+    else:
+        add("quarters", "fail", f"{n} quarters of 5300 call reports.")
     bad = []
     for q in qs:
         rep = q["raw"].get("ACCT_998")
@@ -109,8 +120,9 @@ def run_checks(qs, fail, name_seen):
     if fail.get("assets_m"):
         a, b = fail["assets_m"], last["metrics"]["assets_m"]
         status = "info" if abs(a - b) / max(a, b) <= 0.1 else "warn"
+        amt = lambda m: f"${m:.1f} million" if m >= 1 else f"${round(m * 1000):,},000"
         add("assets_two_sources", status,
-            f"Total assets: about ${a:.0f} million in the NCUA announcement, ${b:.1f} million in the {last['quarter']} call report.")
+            f"Total assets: about {amt(a)} in the NCUA announcement, {amt(b)} in the {last['quarter']} call report.")
     if name_seen.upper() not in fail["credit_union"].upper():
         add("name", "warn", f"Call report name {name_seen!r} differs from the NCUA name; matched by charter number.")
     return checks
@@ -171,6 +183,17 @@ def facts_from(qs, fail):
              acquirer=fail.get("acquirer"), kind=fail["kind"])
     if fail.get("est_loss_m") and F["assets_last_m"]:
         F["loss_to_assets"] = round(fail["est_loss_m"] / F["assets_last_m"], 2)
+        F["loss_pct_of_assets"] = round(100 * fail["est_loss_m"] / (g(qs[-1]["raw"], "ACCT_010") / 1e6), 1)
+    # Largest one-quarter fall in net worth, in whole dollars as filed (not rounded to thousands)
+    drops = [(g(qs[i - 1]["raw"], "ACCT_997") - g(qs[i]["raw"], "ACCT_997"), i) for i in range(1, len(qs))]
+    if drops:
+        dv, di = max(drops)
+        if dv > 0:
+            F.update(nw_drop_quarter=qs[di]["quarter"], nw_drop_prev_quarter=qs[di - 1]["quarter"],
+                     nw_drop_before_m=g(qs[di - 1]["raw"], "ACCT_997") / 1e6, nw_drop_after_m=g(qs[di]["raw"], "ACCT_997") / 1e6,
+                     nw_drop_net_income_m=qs[di]["flows"]["ACCT_661A"] / 1e6)
+    F["assets_last_exact_m"] = g(qs[-1]["raw"], "ACCT_010") / 1e6
+    F["members_peak"] = max(q["metrics"]["members"] for q in qs)
     return F
 
 TOM = {"00": "community", "01": "associational, faith-based", "02": "associational, fraternal",
@@ -267,18 +290,23 @@ def main():
     ap.add_argument("--slug", required=True)
     ap.add_argument("--quarters", type=int, default=20)
     ap.add_argument("--out")
+    ap.add_argument("--from-json", help="reuse the call report rows saved in an existing data.json instead of downloading "
+                    "them again (to refresh facts after data/failures.json changes)")
     a = ap.parse_args()
     fails = json.load(open(os.path.join(ROOT, "data", "failures.json")))
     fail = next((f for f in fails if f["slug"] == a.slug), None)
     if not fail:
         sys.exit(f"{a.slug} is not in data/failures.json")
     last = fail["last_call_report"]
-    qlist = ncua.quarters_back(last, a.quarters + 1)
     rows = []
-    for q in qlist:
-        r = ncua.read_quarter(q, fail["charter"])
-        if r:
-            rows.append((q, r))
+    if a.from_json:
+        old = json.load(open(a.from_json))
+        rows = [(old["prior_period"], old["prior_raw"])] + [(q["period"], q["raw"]) for q in old["quarters"]]
+    else:
+        for q in ncua.quarters_back(last, a.quarters + 1):
+            r = ncua.read_quarter(q, fail["charter"])
+            if r:
+                rows.append((q, r))
     if len(rows) < 2:
         sys.exit("Fewer than two quarters of call reports found.")
     qs = compute(rows)
@@ -292,8 +320,11 @@ def main():
     if fail.get("source"):
         sources.append({"label": "NCUA announcement" if "press-release" in fail["source"] else "NCUA Office of Inspector General",
                         "url": fail["source"]})
-    if fail.get("source2"):
-        sources.append({"label": "NCUA Office of Inspector General semiannual report", "url": fail["source2"]})
+    for k in ("source2", "source3"):
+        if fail.get(k):
+            u = fail[k]
+            sources.append({"label": "NCUA Office of Inspector General limited review" if "/audit-reports/" in u
+                            else "NCUA Office of Inspector General semiannual report", "url": u})
     d = {"generated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
          "basis": "NCUA 5300 call report, whole dollars as filed; shown in $ millions",
          "credit_union": {"name": fail["credit_union"], "charter": fail["charter"], "city": fail["city"],

@@ -225,6 +225,9 @@ def bank_card(c, updated=None):
     b.append(text(W - PAD, my, f'{vals[-1]:.0f}%', 56, LOSS, 700, "end", -1))
     b.append(text(W - PAD, my + 38, "Net worth ratio,", 26, MUTED, 400, "end"))
     span = f'{years} years' if years != 1 else "a year"
+    if len(vals) < 8:  # shorter reports (young credit unions): say the real span, in months
+        span = f'{3 * (len(vals) - 1)} months'
+
     if round(vals[-1]) == round(vals[0]):
         b.append(text(W - PAD, my + 70, "about where it was", 26, MUTED, 400, "end"))
         b.append(text(W - PAD, my + 102, f'{span} earlier', 26, MUTED, 400, "end"))

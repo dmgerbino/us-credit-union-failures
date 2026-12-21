@@ -42,13 +42,14 @@
   "kind": "closure",
   "slug": "african-diaspora-federal-credit-union",
   "last_call_report": "2026-06",
-  "est_loss_m": 0.153,
+  "est_loss_m": 0.152877,
   "assets_m": 0.547,
-  "cause": "Insolvent about a year after it was chartered",
+  "cause": "Insolvent less than eight months after it opened; its sponsor paid $10,000 of the $100,000 it pledged",
   "source": "https://ncua.gov/newsroom/press-release/2026/african-diaspora-federal-credit-union-closes",
-  "source2": "https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf",
+  "source2": "https://ncua.gov/files/audit-reports/oig-26-12-limited-review-african-diaspora-fcu.pdf",
   "ncua_confirmed": true,
-  "acquirer": null
+  "acquirer": null,
+  "source3": "https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf"
  },
  {
   "credit_union": "Beverly Hills City Employees Federal Credit Union",

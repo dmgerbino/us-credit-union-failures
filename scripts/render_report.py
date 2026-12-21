@@ -73,8 +73,8 @@ def money(v):
     a = abs(float(v))
     if a < 0.01:
         return fmt_value(v, "usdd")
-    if a < 1:
-        return fmt_value(v, "usdk")
+    if a < 1:  # whole dollars when the figure is known to the dollar ($152,877), else thousands
+        return fmt_value(v, "usdd" if round(a * 1e6) % 1000 else "usdk")
     return fmt_value(v, "usd").replace(" million", "M").replace(" billion", "B")
 
 
@@ -162,7 +162,7 @@ def figure(key, meta, quarters):
 
 def resolution_block(d, fill_):
     F, fail = d["facts"], d["failure"]
-    assets, loss = F["assets_last_m"], F.get("est_loss_m")
+    assets, loss = F.get("assets_last_exact_m") or F["assets_last_m"], F.get("est_loss_m")
     u = money
     top = max(assets, loss or 0)
     rows = [f'<div class="split-row"><p class="split-title">Total assets, {F["last_quarter"]} call report</p>'
@@ -199,6 +199,8 @@ def lens_widget(kind, d, F):
                 f'<div class="bands-key">{key}</div>')
     if kind == "loans":
         m = L["loan_mix_before"]
+        if not m["rows"]:
+            return f'<p class="src">Share of loans, {esc(m["quarter"])} call report: no loans on the books</p>'
         rows = "".join(f'<span>{esc(r["label"])}</span><span class="track"><span class="fill" style="display:block;width:{max(r["share"],0.5)}%"></span></span>'
                        f'<span class="num">{r["share"]:.0f}%</span>' for r in m["rows"])
         return (f'<p class="src">Share of loans, {esc(m["quarter"])} call report, total {u(m["total_m"])}</p>'

@@ -1,0 +1,5 @@
+quarter,texas_ratio,delinquent_m,allowance_m,intangibles_m,reserve_coverage,delinquency_rate,nim,cost_of_funds,asset_yield,checking_share,outside_share,net_income_m,provision_m,noninterest_expense_m,net_worth_ratio,net_worth_m,assets_m,loans_m,shares_m,cash_m,nonmember_m,borrowings_m,members
+Q3 2025,0.0,0.0,0.0,0.0,,,0.0,,0.0,,,0.0,0.0,0.0,100.0,0.1,0.1,0.0,0.0,0.1,0.0,0.0,1
+Q4 2025,0.0,0.0,0.0,0.0,,,-0.12,0.44,0.1,0.09,94.76,0.013,0.0,0.0,11.06,0.013,0.117,0.0,0.106,0.117,0.1,0.0,378
+Q1 2026,0.0,0.0,0.0,0.0,,,-0.68,0.59,0.0,8.54,86.19,-0.0,0.0,0.0,3.86,0.013,0.326,0.0,0.407,0.326,0.35,0.0,522
+Q2 2026,,0.0,0.003,0.0,,0.0,4.47,0.36,4.84,1.06,91.57,-0.048,0.0,0.068,-2.28,-0.012,0.547,0.035,0.492,0.449,0.451,0.0,183

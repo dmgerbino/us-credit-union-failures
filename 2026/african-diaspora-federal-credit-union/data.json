@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T01:51:40+00:00",
+ "generated": "2026-12-21T22:43:49+00:00",
  "basis": "NCUA 5300 call report, whole dollars as filed; shown in $ millions",
  "credit_union": {
   "name": "African Diaspora Federal Credit Union",
@@ -17,13 +17,14 @@
   "kind": "closure",
   "slug": "african-diaspora-federal-credit-union",
   "last_call_report": "2026-06",
-  "est_loss_m": 0.153,
+  "est_loss_m": 0.152877,
   "assets_m": 0.547,
-  "cause": "Insolvent about a year after it was chartered",
+  "cause": "Insolvent less than eight months after it opened; its sponsor paid $10,000 of the $100,000 it pledged",
   "source": "https://ncua.gov/newsroom/press-release/2026/african-diaspora-federal-credit-union-closes",
-  "source2": "https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf",
+  "source2": "https://ncua.gov/files/audit-reports/oig-26-12-limited-review-african-diaspora-fcu.pdf",
   "ncua_confirmed": true,
-  "acquirer": null
+  "acquirer": null,
+  "source3": "https://ncua.gov/files/oig/semiannual-report-congress-september-2026.pdf"
  },
  "prior_period": "2025-06",
  "prior_raw": {
@@ -952,11 +953,19 @@
   "loss_quarters": 1,
   "profit_quarters_before_worst": 3,
   "closed": "2026-08-06",
-  "est_loss_m": 0.153,
+  "est_loss_m": 0.152877,
   "ncua_assets_m": 0.547,
   "acquirer": null,
   "kind": "closure",
   "loss_to_assets": 0.28,
+  "loss_pct_of_assets": 27.9,
+  "nw_drop_quarter": "Q4 2025",
+  "nw_drop_prev_quarter": "Q3 2025",
+  "nw_drop_before_m": 0.1,
+  "nw_drop_after_m": 0.012968,
+  "nw_drop_net_income_m": 0.012968,
+  "assets_last_exact_m": 0.547479,
+  "members_peak": 522,
   "tom_label": "associational, other",
   "year_opened": "2025",
   "quarters_well": 2,
@@ -973,6 +982,8 @@
   "fund_ytd_losses_m": 119,
   "fund_ytd_failures": 8,
   "fund_q3_net_income_m": 120,
+  "year_failures": 8,
+  "year_losses_m": 107.522,
   "merger_count": 8,
   "merger_cost_m": 7.478,
   "loss_share_of_fund": 0.0
@@ -1092,8 +1103,8 @@
  "checks": [
   {
    "id": "quarters",
-   "status": "fail",
-   "detail": "4 quarters of 5300 call reports."
+   "status": "warn",
+   "detail": "This is a shorter report: the credit union was chartered in 2025, so it filed only 4 quarters of call reports after its first, Q3 2025 to Q2 2026, not the five years charted for older credit unions."
   },
   {
    "id": "net_worth_ratio",
@@ -1108,7 +1119,7 @@
   {
    "id": "assets_two_sources",
    "status": "info",
-   "detail": "Total assets: about $1 million in the NCUA announcement, $0.5 million in the Q2 2026 call report."
+   "detail": "Total assets: about $547,000 in the NCUA announcement, $547,000 in the Q2 2026 call report."
   }
  ],
  "sources": [
@@ -1119,6 +1130,10 @@
   {
    "label": "NCUA announcement",
    "url": "https://ncua.gov/newsroom/press-release/2026/african-diaspora-federal-credit-union-closes"
+  },
+  {
+   "label": "NCUA Office of Inspector General limited review",
+   "url": "https://ncua.gov/files/audit-reports/oig-26-12-limited-review-african-diaspora-fcu.pdf"
   },
   {
    "label": "NCUA Office of Inspector General semiannual report",

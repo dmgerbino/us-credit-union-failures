@@ -151,5 +151,29 @@
         "path": "2026/jackson-area-federal-credit-union/"
       }
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "time": "5:49 PM",
+    "type": "New report",
+    "text": "Added a shorter report on African Diaspora Federal Credit Union, liquidated Aug 6, 2026. It covers the four quarters of call reports the credit union filed after it opened, plus the NCUA inspector general's limited review of Dec 10, 2026, which puts the loss to the Share Insurance Fund at $152,877. That loss was already counted, so the 2026 total is unchanged at 8 failures and $107.5 million.",
+    "links": [
+      {
+        "label": "African Diaspora",
+        "path": "2026/african-diaspora-federal-credit-union/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "time": "5:49 PM",
+    "type": "Method",
+    "text": "Credit unions chartered too recently to have five years of call reports can now get a shorter report, as long as they filed at least four quarters after their first. The report says so in its opening and in Data notes. The loan concentration measure now says plainly when a credit union had no loans. Small figures known to the dollar, like this report's loss estimate, now show in whole dollars ($152,877) rather than rounded to the thousand.",
+    "links": [
+      {
+        "label": "African Diaspora",
+        "path": "2026/african-diaspora-federal-credit-union/"
+      }
+    ]
   }
 ]
