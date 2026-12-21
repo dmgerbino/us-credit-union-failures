@@ -1,7 +1,7 @@
 {
   "title": "How Total Community Action Federal Credit Union failed",
   "headline": "Total Community Action Federal Credit Union's CU Texas ratio passed the 100% warning line in {texas_cross_100}, and its net worth ratio fell to {nwr_last:pct1} before the NCUA merged it away.",
-  "dek": "The NCUA merged Total Community Action Federal Credit Union of New Orleans, Louisiana into {acquirer} on {closed:date} with cash assistance from the Share Insurance Fund. The inspector general cites weak leadership, high delinquencies and loan losses, severe record keeping problems and inaccurate books. The NCUA's inspector general estimates a {est_loss_m:usdk} loss to the Share Insurance Fund.",
+  "dek": "The NCUA merged Total Community Action Federal Credit Union of New Orleans, Louisiana into {acquirer} on {closed:date} with cash assistance from the Share Insurance Fund. The inspector general cites weak leadership, high delinquencies and loan losses, severe record keeping problems and inaccurate books. The NCUA's inspector general estimates a {est_loss_m:usdd} loss to the Share Insurance Fund.",
   "sections": {
     "texas": {
       "p": "The CU Texas ratio rose from {texas_first:pct1} in {first_quarter} past the 100% warning line in {texas_cross_100}, and peaked at {texas_peak:pct1} in {texas_peak_quarter}."
@@ -27,8 +27,8 @@
       "p": "The NCUA treats a credit union as well capitalized at a 7% net worth ratio and adequately capitalized at 6%. Total Community Action was at 7% or more in {quarters_well:int} of {n_quarters:int} quarters and first fell below it in {nwr_first_below7}. It fell below 2%, the NCUA's lowest band, in {nwr_first_below2}. Net worth went from {net_worth_first_m:usdk} to {net_worth_last_m:usdk}."
     },
     "resolution": {
-      "h2": "The estimated loss to the insurance fund is {est_loss_m:usdk}",
-      "p": "The NCUA approved Total Community Action's merger into {acquirer} on {closed:date} with cash assistance from the Share Insurance Fund. The inspector general puts the cost at {est_loss_m:usdk}. Members kept their insured accounts."
+      "h2": "The estimated loss to the insurance fund is {est_loss_m:usdd}",
+      "p": "The NCUA approved Total Community Action's merger into {acquirer} on {closed:date} with cash assistance from the Share Insurance Fund. The inspector general puts the cost at {est_loss_m:usdd}. Members kept their insured accounts."
     }
   },
   "annotations": [],
@@ -41,7 +41,7 @@
     },
     {
       "date": "2025",
-      "text": "The NCUA inspector general reports an estimated loss of {est_loss_m:usdk} to the Share Insurance Fund.",
+      "text": "The NCUA inspector general reports an estimated loss of {est_loss_m:usdd} to the Share Insurance Fund.",
       "url": "https://ncua.gov/files/oig/semiannual-report-congress-march-2025.pdf"
     }
   ],
@@ -110,7 +110,7 @@
       "widget": "fund",
       "trust": "Inspector general estimate plus NCUA briefing",
       "h3": "Cost to the credit unions' own insurance fund",
-      "p": "Losses come out of the National Credit Union Share Insurance Fund, which insured credit unions fund themselves. The estimated {est_loss_m:usdk} loss is less than one hundredth of a percent of the fund's {fund_assets_m:usd} in assets. The {year_failures:int} failures in 2025 listed here cost the fund an estimated {year_losses_m:usd} in all. If the fund's equity ratio falls below {ext.premium_floor}, the NCUA must charge every insured credit union a premium or adopt a restoration plan.",
+      "p": "Losses come out of the National Credit Union Share Insurance Fund, which insured credit unions fund themselves. The estimated {est_loss_m:usdd} loss is less than one hundredth of a percent of the fund's {fund_assets_m:usd} in assets. The {year_failures:int} failures in 2025 listed here cost the fund an estimated {year_losses_m:usd} in all. If the fund's equity ratio falls below {ext.premium_floor}, the NCUA must charge every insured credit union a premium or adopt a restoration plan.",
       "sources": [
         {
           "label": "NCUA Board briefing, Dec 17, 2026",
@@ -127,7 +127,7 @@
       "widget": "mergers",
       "trust": "Inspector general estimates; one source each",
       "h3": "Forced mergers and what the NCUA paid",
-      "p": "Total Community Action was one of them: rather than close it, the NCUA arranged its merger into {acquirer} and paid {est_loss_m:usdk} from the insurance fund to make the deal work. Forced mergers are easy to miss because the credit union simply disappears into another. The NCUA and its inspector general list {merger_count:int} in 2025 and 2026, and the ones with a published cost come to {merger_cost_m:usd}.",
+      "p": "Total Community Action was one of them: rather than close it, the NCUA arranged its merger into {acquirer} and paid {est_loss_m:usdd} from the insurance fund to make the deal work. Forced mergers are easy to miss because the credit union simply disappears into another. The NCUA and its inspector general list {merger_count:int} in 2025 and 2026, and the ones with a published cost come to {merger_cost_m:usd}.",
       "sources": [
         {
           "label": "NCUA inspector general semiannual reports",

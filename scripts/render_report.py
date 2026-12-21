@@ -174,10 +174,10 @@ def resolution_block(d, fill_):
                     f'<div class="bar"><div class="seg hatch" style="flex:{loss}"></div><div class="seg dim" style="flex:{top - loss}"></div></div>'
                     f'<div class="legend"><div>Est. loss<strong>{u(loss)}</strong></div></div></div>')
     label = f"Total assets {u(assets)}" + (f"; estimated loss to the Share Insurance Fund {u(loss)}" if loss else "")
-    src = "NCUA Office of Inspector General" if loss else "No loss estimate published yet"
+    src = "loss estimate from the NCUA Office of Inspector General" if loss else "no loss estimate published yet"
     return (f'<figure><figcaption>Resolution, $ millions</figcaption>'
             f'<div class="split" role="img" aria-label="{html.escape(label, quote=True)}.">{"".join(rows)}</div>'
-            f'<p class="readout">Source: {esc(F["last_quarter"])} call report; loss estimate from the {src}.</p></figure>')
+            f'<p class="readout">Source: {esc(F["last_quarter"])} call report; {src}.</p></figure>')
 
 
 BANDS = [(7, "b-well", "Well capitalized, 7% or more"), (6, "b-adequate", "Adequate, 6% to 7%"),

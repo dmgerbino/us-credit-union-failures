@@ -324,6 +324,8 @@ def main():
         if fail.get(k):
             u = fail[k]
             sources.append({"label": "NCUA Office of Inspector General limited review" if "/audit-reports/" in u
+                            else "NCUA conservatorship announcement" if "press-release" in u and "conserved" in u
+                            else "NCUA announcement" if "press-release" in u
                             else "NCUA Office of Inspector General semiannual report", "url": u})
     d = {"generated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
          "basis": "NCUA 5300 call report, whole dollars as filed; shown in $ millions",
